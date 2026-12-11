@@ -1,0 +1,6769 @@
+{
+"version": 1,
+"clips": {
+"000c4516e79ded90": {
+"f": "000c4516e79ded90.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.48,
+"t": "Glue each side of the house together and give it some time to dry."
+},
+"00cac9a9639ab09c": {
+"f": "00cac9a9639ab09c.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.44,
+"t": "Composting leftover food helps reduce what gets thrown away in the kitchen."
+},
+"00cde4d9a4824bb1": {
+"f": "00cde4d9a4824bb1.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 7.77,
+"t": "Thanks for taking part. Can you tell me about your educational background and wh"
+},
+"00fbcf5bd89cd2f8": {
+"f": "00fbcf5bd89cd2f8.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.64,
+"t": "Check all the equipment to ensure it works properly."
+},
+"00fd754fb653b16a": {
+"f": "00fd754fb653b16a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.58,
+"t": "The menu board lists drinks that include a range of herbal teas."
+},
+"011472794038e5a2": {
+"f": "011472794038e5a2.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 32.78,
+"t": "Learning art is really important, because it boosts your creative thinking, broa",
+"marks": [
+0.05,
+7.537,
+10.912,
+15.675,
+22.488,
+27.525
+]
+},
+"0116a64423cc8b3d": {
+"f": "0116a64423cc8b3d.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.82,
+"t": "You can use your student ID for any other services."
+},
+"0119af5913b38ed1": {
+"f": "0119af5913b38ed1.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.66,
+"t": "Welcome to the campus garden."
+},
+"0152af94b617723b": {
+"f": "0152af94b617723b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.75,
+"t": "Sew tightly through each of the holes between 3 and 5 times."
+},
+"015b2b7a82dbd69e": {
+"f": "015b2b7a82dbd69e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.58,
+"t": "Some students like to sit on the benches and read."
+},
+"01dcd1dd791a441c": {
+"f": "01dcd1dd791a441c.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 11.41,
+"t": "Great. Some people believe that setting and working towards individual goals is "
+},
+"01e3f8d204dd4bce": {
+"f": "01e3f8d204dd4bce.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.41,
+"t": "Tropical plants are housed in the greenhouse."
+},
+"023b2480fa7f0598": {
+"f": "023b2480fa7f0598.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.86,
+"t": "Stir the wet and dry ingredients into a soft dough."
+},
+"02ed5e49ea3e9610": {
+"f": "02ed5e49ea3e9610.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 15.02,
+"t": "Second, it's good for the environment, because it cuts down on trash. When old p",
+"marks": [
+0.05,
+3.925,
+9.188
+]
+},
+"037be36de0c710e8": {
+"f": "037be36de0c710e8.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.04,
+"t": "The lighting rig eliminates shadows."
+},
+"03b584f1fe8641d8": {
+"f": "03b584f1fe8641d8.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.48,
+"t": "Lightly sand the edges until they all feel smooth and clean."
+},
+"0429d50e472fba7e": {
+"f": "0429d50e472fba7e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.27,
+"t": "The library provides books, learning resources, and more."
+},
+"04391406d4c2191d": {
+"f": "04391406d4c2191d.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.22,
+"t": "Check your account online for updates on due dates and fines."
+},
+"04436dd9807995c1": {
+"f": "04436dd9807995c1.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.63,
+"t": "Focus on slow breathing to stay relaxed through each movement."
+},
+"046e0c3949ad172b": {
+"f": "046e0c3949ad172b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.52,
+"t": "Learn the menu items at your station before service begins."
+},
+"04b6900b0bfc880c": {
+"f": "04b6900b0bfc880c.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.37,
+"t": "Use a spoon to create latte art if you know how to do it."
+},
+"051d3f2f759196d9": {
+"f": "051d3f2f759196d9.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.22,
+"t": "Guests can check in or purchase tickets at the entrance desk."
+},
+"0524c17beeba4f59": {
+"f": "0524c17beeba4f59.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.42,
+"t": "Tourist maps and brochure were available for purchase at the information booth."
+},
+"0590deafc563c8f2": {
+"f": "0590deafc563c8f2.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.6,
+"t": "Position button on fabric."
+},
+"05a0cc8b7d07ce11": {
+"f": "05a0cc8b7d07ce11.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 19.94,
+"t": "Second, renewable energy will never run out. Fossil fuels like coal and oil are ",
+"marks": [
+0.05,
+3.562,
+8.037,
+11.625
+]
+},
+"05a13842c66808a5": {
+"f": "05a13842c66808a5.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 31.61,
+"t": "For example, my sister is studying at a top university, which gives her a great ",
+"marks": [
+0.05,
+7.875,
+16.913,
+20.837,
+24.988
+]
+},
+"0662cf3f8a519f9b": {
+"f": "0662cf3f8a519f9b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.38,
+"t": "Feel free to take a break and recharge with some refreshments."
+},
+"06abb89cf4e05003": {
+"f": "06abb89cf4e05003.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.79,
+"t": "Various exercise equipment is available here."
+},
+"06c9914b5674865c": {
+"f": "06c9914b5674865c.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.97,
+"t": "Add some greenery to enhance the overall fullness."
+},
+"06e5d7af7220ddf0": {
+"f": "06e5d7af7220ddf0.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.24,
+"t": "Fertilizer helps improve plant growth and soil quality."
+},
+"06f7923d44e23c8a": {
+"f": "06f7923d44e23c8a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.86,
+"t": "Ask any associate for assistance with locating our fine products."
+},
+"07480b03b1769f33": {
+"f": "07480b03b1769f33.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.05,
+"t": "The checkout for payment is by the exit when you're ready."
+},
+"074e5dd0f3124431": {
+"f": "074e5dd0f3124431.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.05,
+"t": "Use keywords when you look for any books."
+},
+"076ddd4e86584cd5": {
+"f": "076ddd4e86584cd5.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 5.97,
+"t": "First, have you ever considered working remotely? If you could, how many days pe"
+},
+"079594b9a02eafc3": {
+"f": "079594b9a02eafc3.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 13.38,
+"t": "Great. Some people believe that individual actions are not enough to address con"
+},
+"07c25fa85bd372cf": {
+"f": "07c25fa85bd372cf.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.94,
+"t": "The enrollment office is straight ahead."
+},
+"07f7a60dd83e2830": {
+"f": "07f7a60dd83e2830.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.86,
+"t": "We will begin our first session on workplace communication shortly."
+},
+"082746afebb260a5": {
+"f": "082746afebb260a5.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 18.29,
+"t": "Second, goals keep you motivated. When you hit a small goal, you get a real sens",
+"marks": [
+0.05,
+2.337,
+10.425
+]
+},
+"08ca07815b91387b": {
+"f": "08ca07815b91387b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.78,
+"t": "Be careful when using tools near delicate plant roots to avoid causing damage."
+},
+"0941f3510d1b0c04": {
+"f": "0941f3510d1b0c04.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.69,
+"t": "Wash your hands before cooking."
+},
+"096b0f1b40468ab4": {
+"f": "096b0f1b40468ab4.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.4,
+"t": "First, select the printer from your computer."
+},
+"099faf5f3ead8e62": {
+"f": "099faf5f3ead8e62.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.45,
+"t": "Study rooms can be reserved for group work."
+},
+"0a02699dfabde165": {
+"f": "0a02699dfabde165.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 21.02,
+"t": "The Palace Museum was built in the Ming Dynasty. It covers 720,000 square meters",
+"marks": [
+0.05,
+3.087,
+8.938,
+14.088
+]
+},
+"0a07c0b917cafae6": {
+"f": "0a07c0b917cafae6.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 9.4,
+"t": "I see. What changes have you noticed in the ways you or your friends interact so"
+},
+"0b7074dad805cc41": {
+"f": "0b7074dad805cc41.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.82,
+"t": "Guests are welcome to make use of the study areas."
+},
+"0bbc459e3fe3cd33": {
+"f": "0bbc459e3fe3cd33.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 6.68,
+"t": "Thank you. How important do you think social interactions are for maintaining a "
+},
+"0bc57c5b9584acc0": {
+"f": "0bc57c5b9584acc0.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 12.12,
+"t": "Good insights. History education is often debated in terms of its relevance in m"
+},
+"0bc611746e703686": {
+"f": "0bc611746e703686.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 26.33,
+"t": "I'm a student with endless things to get done — assignments, papers, and TOEFL p",
+"marks": [
+0.05,
+5.125,
+7.987,
+15.775,
+21.05
+]
+},
+"0c0873beafc2c618": {
+"f": "0c0873beafc2c618.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.93,
+"t": "Find tasty refreshments and healthy snacks at the basement cafe."
+},
+"0c61ed4e47664543": {
+"f": "0c61ed4e47664543.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.31,
+"t": "If you are free this afternoon, you can join one of the scheduled campus tours."
+},
+"0c722735f31895c8": {
+"f": "0c722735f31895c8.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.61,
+"t": "This dormitory complex is where most first-year students live."
+},
+"0c93c0153fa7b921": {
+"f": "0c93c0153fa7b921.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.33,
+"t": "Check your schedule to confirm your work time."
+},
+"0cb6ac177251983a": {
+"f": "0cb6ac177251983a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.27,
+"t": "Enjoy your swim or unwind in the water with your friends."
+},
+"0cbbbebb35646a0d": {
+"f": "0cbbbebb35646a0d.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.93,
+"t": "If you need more information, the visitor center is near the entrance."
+},
+"0d08e03931edaaa2": {
+"f": "0d08e03931edaaa2.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.65,
+"t": "If you need help, ask the instructor during class."
+},
+"0d0fe6d2f2835fb7": {
+"f": "0d0fe6d2f2835fb7.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 7.47,
+"t": "Thanks, that's useful. Now can you describe a movie you recently watched that yo"
+},
+"0d417ab89a6dadc6": {
+"f": "0d417ab89a6dadc6.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.56,
+"t": "Gardening tools like shovels and gloves can be found in the shed."
+},
+"0df409dcbcd248bf": {
+"f": "0df409dcbcd248bf.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.99,
+"t": "Laptops are located in this aisle."
+},
+"0df4a8a0f68b1b2d": {
+"f": "0df4a8a0f68b1b2d.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 18.79,
+"t": "First, countries are more connected than ever these days. Something that happens",
+"marks": [
+0.05,
+3.487,
+10.262
+]
+},
+"0e2f4f2fc8b750f1": {
+"f": "0e2f4f2fc8b750f1.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 20.14,
+"t": "Second, reading news from different countries helps us understand different cult",
+"marks": [
+0.05,
+6.763,
+13.238
+]
+},
+"0e6f49b40107a42d": {
+"f": "0e6f49b40107a42d.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.73,
+"t": "Apply thin layers to keep the paper from tearing."
+},
+"0e75e66a4674c3bf": {
+"f": "0e75e66a4674c3bf.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.61,
+"t": "Restrooms are located in the corner of the gallery near the exit."
+},
+"0ed6df98c919d744": {
+"f": "0ed6df98c919d744.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.99,
+"t": "Cut any extra thread, then repeat same steps if there are other buttons."
+},
+"0fbac4abd531c0e5": {
+"f": "0fbac4abd531c0e5.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 101.71,
+"t": "Listen to a talk in a business class. Today we're discussing the concept of dark"
+},
+"0fed178e2df4436c": {
+"f": "0fed178e2df4436c.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 23.09,
+"t": "Second, these events can open up more career opportunities. You never know who y",
+"marks": [
+0.05,
+4.15,
+11.425,
+17.9
+]
+},
+"103631eec0817807": {
+"f": "103631eec0817807.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.42,
+"t": "After the baking time is complete, cool the cookies on the rack for 5 minutes."
+},
+"1083600e532a57d1": {
+"f": "1083600e532a57d1.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.84,
+"t": "Lastly, please also remember to check the event schedule at the entrance."
+},
+"109e85c2ff484b3e": {
+"f": "109e85c2ff484b3e.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 8.42,
+"t": "Now, describe a time when you or someone you know tried to reduce energy use. Wh"
+},
+"11c5aad0dc6742e2": {
+"f": "11c5aad0dc6742e2.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.03,
+"t": "When you are finished reading them, please place all your books in the return bi"
+},
+"11e3486071cca365": {
+"f": "11e3486071cca365.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.97,
+"t": "Visitors can use the touch screen display to plan their day."
+},
+"12f0b52eccbbd202": {
+"f": "12f0b52eccbbd202.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.22,
+"t": "Parrots and eagles live in this habitat."
+},
+"130e922a7e4241c8": {
+"f": "130e922a7e4241c8.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 11.05,
+"t": "Some people believe that employers should offer more flexible working arrangemen"
+},
+"132fd1a096b68a4e": {
+"f": "132fd1a096b68a4e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.48,
+"t": "We also have a water fountain for guests to use when they want."
+},
+"1362b6f91a9515fb": {
+"f": "1362b6f91a9515fb.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 103.19,
+"t": "Listen to a talk in a chemistry class. Back in 1938, a chemist named Roy Plunket"
+},
+"137b740c9f4c2bbf": {
+"f": "137b740c9f4c2bbf.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.73,
+"t": "Edit your photos easily using the latest advanced software."
+},
+"13b25e044b4bc88a": {
+"f": "13b25e044b4bc88a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.46,
+"t": "Remember to upload your slides so you can display them with ease."
+},
+"13e66276c3c41613": {
+"f": "13e66276c3c41613.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.39,
+"t": "We highlight paintings from local artists."
+},
+"140fc27db741d815": {
+"f": "140fc27db741d815.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.58,
+"t": "Before satellites, these tools helped sailors navigate oceans."
+},
+"1463d96af6b46910": {
+"f": "1463d96af6b46910.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 93.98,
+"t": "Listen to a talk on a physics podcast. Have you ever wondered why ice floats on "
+},
+"1474a862d2c5e135": {
+"f": "1474a862d2c5e135.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.29,
+"t": "This class teaches basic woodworking techniques for beginners."
+},
+"14792ab9c617ba45": {
+"f": "14792ab9c617ba45.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.97,
+"t": "Ask the store associates if you need help locating specific items."
+},
+"147cf42242c64d7f": {
+"f": "147cf42242c64d7f.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.93,
+"t": "You can print all your documents here."
+},
+"1485d9c54e76e7c1": {
+"f": "1485d9c54e76e7c1.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.07,
+"t": "After you finish gardening, put the tools in the shed so others can use them."
+},
+"151d618e3517a93e": {
+"f": "151d618e3517a93e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.51,
+"t": "Hold your work firmly in place to avoid accidents while cutting."
+},
+"15a723e5d4936b75": {
+"f": "15a723e5d4936b75.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.18,
+"t": "Keep a record of each sighting to share with the group later."
+},
+"16082cfd7a13488a": {
+"f": "16082cfd7a13488a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.46,
+"t": "Pay attention to the instructor's words to learn proper form."
+},
+"161f9887e5ccd564": {
+"f": "161f9887e5ccd564.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.97,
+"t": "The university lecture halls are located over here."
+},
+"16c654a246a701c8": {
+"f": "16c654a246a701c8.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.61,
+"t": "Soaking the stems of herbs in water will help keep them fresh longer."
+},
+"178cf01ef493abf1": {
+"f": "178cf01ef493abf1.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.03,
+"t": "Interested in a deeper understanding? Guided tours are offered hourly."
+},
+"17a83bfa26d31e2e": {
+"f": "17a83bfa26d31e2e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.57,
+"t": "When you need a weather update, check out our new online app, now available all "
+},
+"17add04c19082c03": {
+"f": "17add04c19082c03.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 2.58,
+"t": "Did you enjoy your school experience as a child?"
+},
+"18338e737f4fb990": {
+"f": "18338e737f4fb990.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.93,
+"t": "Download our app and sign up for our newsletter to stay informed about upcoming "
+},
+"188c237cc57e4e42": {
+"f": "188c237cc57e4e42.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 21.26,
+"t": "Second, watching flowers grow gives me a strong sense of achievement. When I see",
+"marks": [
+0.05,
+4.688,
+10.075,
+14.363,
+18.288
+]
+},
+"18ba73b8374d875b": {
+"f": "18ba73b8374d875b.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 9.44,
+"t": "Fascinating. Now think about when you studied history in school. What was a hist"
+},
+"1981a33608436955": {
+"f": "1981a33608436955.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.43,
+"t": "Your equipment is ready."
+},
+"19f285bcac8eeccc": {
+"f": "19f285bcac8eeccc.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 8.55,
+"t": "I see. Would you prefer to live in a city with a mild, consistent climate or a c"
+},
+"1a1740eb684dd8ef": {
+"f": "1a1740eb684dd8ef.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.47,
+"t": "The tank contains various species of sharks."
+},
+"1a8738380a943ae8": {
+"f": "1a8738380a943ae8.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.08,
+"t": "Fitting rooms are available here for trying on clothes."
+},
+"1bb39c2bc72e9cc9": {
+"f": "1bb39c2bc72e9cc9.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.25,
+"t": "Draw a line with a pencil before cutting."
+},
+"1bbae8926b31dbd3": {
+"f": "1bbae8926b31dbd3.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.82,
+"t": "Collect the chopped vegetables and place them together."
+},
+"1bdb31429adedd5a": {
+"f": "1bdb31429adedd5a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.01,
+"t": "Use the schedule planner to organize your selections."
+},
+"1bf98ed300d6d00a": {
+"f": "1bf98ed300d6d00a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.07,
+"t": "If attendees need a quiet meeting area, it's upstairs."
+},
+"1c040f1ce46c398a": {
+"f": "1c040f1ce46c398a.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 28.25,
+"t": "Giving kids electronic devices can be like opening Pandora's box. Kids aren't ma",
+"marks": [
+0.05,
+4.263,
+13.238,
+22.05
+]
+},
+"1c3014179afa5899": {
+"f": "1c3014179afa5899.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.92,
+"t": "The theater hosts live performances every weekend."
+},
+"1c4f01fdd93a3bb7": {
+"f": "1c4f01fdd93a3bb7.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.46,
+"t": "Our rowing machines are best if you want a full-body workout."
+},
+"1c6ab7e8a47bdddc": {
+"f": "1c6ab7e8a47bdddc.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.01,
+"t": "We have a huge selection of fresh fruits and vegetables."
+},
+"1cde4179c94312ed": {
+"f": "1cde4179c94312ed.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.52,
+"t": "Carefully use restoration tools to repair damaged items."
+},
+"1d2ba424348c27b5": {
+"f": "1d2ba424348c27b5.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 4.15,
+"t": "Can you describe one of your favorite leisure activities and explain why you enj"
+},
+"1d4331ac315a0479": {
+"f": "1d4331ac315a0479.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.57,
+"t": "Basic tools are provided for all students."
+},
+"1d74e99028dffdc2": {
+"f": "1d74e99028dffdc2.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 11.62,
+"t": "Many parents worry about their teenage children getting enough sleep. Some high "
+},
+"1dba5184438702ba": {
+"f": "1dba5184438702ba.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.8,
+"t": "Take the cookies out after they are fully baked and let them cool down."
+},
+"1e3b89b5271bfd8b": {
+"f": "1e3b89b5271bfd8b.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 8.33,
+"t": "Got it. And in your view, do you think avoiding spending time outdoors in nature"
+},
+"1ecf7d1b069c520a": {
+"f": "1ecf7d1b069c520a.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 6.27,
+"t": "Tell me about a time when you had to manage multiple tasks or responsibilities a"
+},
+"1ee7f7855f476542": {
+"f": "1ee7f7855f476542.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.29,
+"t": "Our staff can help you choose the best option."
+},
+"1eec4eeb2242f289": {
+"f": "1eec4eeb2242f289.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.15,
+"t": "Place the dough on the baking tray with care."
+},
+"1f311b32c703a8da": {
+"f": "1f311b32c703a8da.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.41,
+"t": "Our computer lab has work stations with Internet access."
+},
+"1f5797279c06b176": {
+"f": "1f5797279c06b176.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.69,
+"t": "The instructor will demonstrate how to safely operate each machine."
+},
+"1f709e50bbbc1bb6": {
+"f": "1f709e50bbbc1bb6.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 15.43,
+"t": "In my household, we have a few simple recycling habits. First, we keep three sep",
+"marks": [
+0.05,
+4.025,
+11.325
+]
+},
+"1f74779ce99d2672": {
+"f": "1f74779ce99d2672.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.58,
+"t": "If you need translation assistance, ask a staff member for help."
+},
+"21594304e08c225d": {
+"f": "21594304e08c225d.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.65,
+"t": "You can select from merchandise like shirts, bags, and posters."
+},
+"215a38e8e5445799": {
+"f": "215a38e8e5445799.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.92,
+"t": "You can use the hose for filling buckets to water the plants."
+},
+"21bffc2b5feccb5d": {
+"f": "21bffc2b5feccb5d.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 7.65,
+"t": "If you were creating art or music, would you prefer sharing your work publicly o"
+},
+"21d9c2e67baf0cee": {
+"f": "21d9c2e67baf0cee.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.99,
+"t": "Our staff provides a monthly list of recommendations."
+},
+"21dfaa5abc852076": {
+"f": "21dfaa5abc852076.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.07,
+"t": "The women's clothing section is this way."
+},
+"222864fb4422e426": {
+"f": "222864fb4422e426.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 71.03,
+"t": "Listen to a talk on a social science podcast. Today we're exploring a fascinatin"
+},
+"22941160536c4b16": {
+"f": "22941160536c4b16.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.01,
+"t": "Check the aquarium map for specific exhibits and visitor amenities."
+},
+"239424b8d5d4c7ef": {
+"f": "239424b8d5d4c7ef.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.38,
+"t": "Glass bottles belong in the green container."
+},
+"249b20d87b69d1be": {
+"f": "249b20d87b69d1be.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 91.77,
+"t": "Listen to a talk in a music class. Have you ever listened to a piece of music an"
+},
+"24d8abce6eeeaa4b": {
+"f": "24d8abce6eeeaa4b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.8,
+"t": "Make sure the wood pieces are secured before using any cutting equipment."
+},
+"252a78885de1e91c": {
+"f": "252a78885de1e91c.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 5.5,
+"t": "Great, thanks. And now can you tell me how do you usually feel while you're outd"
+},
+"256b3eabc94671b2": {
+"f": "256b3eabc94671b2.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.23,
+"t": "Add yeast to a small amount of warm water."
+},
+"25777810e4205c28": {
+"f": "25777810e4205c28.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 10.53,
+"t": "Finally, some people believe that social media has more negative effects than po"
+},
+"258fc42091765a97": {
+"f": "258fc42091765a97.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 22.39,
+"t": "E-books are getting more and more popular, but a lot of people, including me, st",
+"marks": [
+0.05,
+6.55,
+10.5,
+14.012,
+17.8
+]
+},
+"2621204a8b147252": {
+"f": "2621204a8b147252.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 17.35,
+"t": "Second, classical music can express so many different feelings. Even without any",
+"marks": [
+0.05,
+5.0,
+11.387
+]
+},
+"264be1dae2a431c5": {
+"f": "264be1dae2a431c5.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 4.89,
+"t": "First, what skills or qualities would you like to develop in the future? Why?"
+},
+"264d4a45c2c18bd5": {
+"f": "264d4a45c2c18bd5.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.05,
+"t": "The shorter walls can be used without ropes or a harness."
+},
+"265683f671ded3ff": {
+"f": "265683f671ded3ff.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.18,
+"t": "Some students prefer using brushes of different sizes."
+},
+"265f60889bf8b93f": {
+"f": "265f60889bf8b93f.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.37,
+"t": "Student aids are at the help desk in case you need assistance."
+},
+"266a2e65b36d469e": {
+"f": "266a2e65b36d469e.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 4.34,
+"t": "First, what is one aspect of history that you find particularly interesting?"
+},
+"268b16d18bb5157b": {
+"f": "268b16d18bb5157b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.31,
+"t": "Once everything looks good, let the finished piece dry on a rack for a full day."
+},
+"269ff1b400111e8e": {
+"f": "269ff1b400111e8e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.13,
+"t": "Follow the posted rules, so everyone can stay safe."
+},
+"26b3e79e78a2124e": {
+"f": "26b3e79e78a2124e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.35,
+"t": "Rooms can be reserved for group gatherings."
+},
+"26ca1f0c79c9f20c": {
+"f": "26ca1f0c79c9f20c.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 11.23,
+"t": "Great. One last question, some people believe that movies are always more enjoya"
+},
+"2755d3dd3104498b": {
+"f": "2755d3dd3104498b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.69,
+"t": "Our self-checkout station is for quick service."
+},
+"27ac7076ba81224f": {
+"f": "27ac7076ba81224f.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 92.56,
+"t": "Listen to a talk on a history of technology podcast. You've probably used many r"
+},
+"27f7a850e302eaf2": {
+"f": "27f7a850e302eaf2.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.61,
+"t": "If you have questions, please refer to the Help section for quick and easy answe"
+},
+"28025f80b59036b3": {
+"f": "28025f80b59036b3.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 89.33,
+"t": "Listen to part of a lecture in a history class. In the year 1453, the Byzantine "
+},
+"28818dba74644ad4": {
+"f": "28818dba74644ad4.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.01,
+"t": "The green screen can help you create any background you want."
+},
+"299886a8c65a1270": {
+"f": "299886a8c65a1270.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.9,
+"t": "Always wear a helmet when in the gym."
+},
+"29d4e725df96b32c": {
+"f": "29d4e725df96b32c.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.9,
+"t": "If you are interested in special events, check the map for more details."
+},
+"2a63e86554f0d01e": {
+"f": "2a63e86554f0d01e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.82,
+"t": "Use the inventory to search for available items."
+},
+"2a9aa84645f6e249": {
+"f": "2a9aa84645f6e249.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.99,
+"t": "Always read the posted signs to make sure you sort all items correctly."
+},
+"2b896030242d93b8": {
+"f": "2b896030242d93b8.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.79,
+"t": "You can access free printing and internet in the lab."
+},
+"2ba13bea1881ec0d": {
+"f": "2ba13bea1881ec0d.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.41,
+"t": "Buy and pick up breakfast options for your family and friends."
+},
+"2bb6708b54083426": {
+"f": "2bb6708b54083426.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.23,
+"t": "When food service ends, you will need to stay 30 more minutes to help clean up."
+},
+"2c023c248859866b": {
+"f": "2c023c248859866b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.02,
+"t": "Family toilets are located by each of the sections."
+},
+"2c2d440b9c9d56bc": {
+"f": "2c2d440b9c9d56bc.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 9.48,
+"t": "When kids play sports outdoors, they get plenty of sunshine, which helps their b",
+"marks": [
+0.05,
+6.037
+]
+},
+"2c4d388cf44f97f6": {
+"f": "2c4d388cf44f97f6.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.35,
+"t": "If there are no new problems, reattach the wheel tightly back on the bicycle."
+},
+"2c6326a2d1b40685": {
+"f": "2c6326a2d1b40685.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.67,
+"t": "When in doubt, read the maintenance instructions that are available for all equi"
+},
+"2d4c0a53f93ed968": {
+"f": "2d4c0a53f93ed968.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.17,
+"t": "All our books are located on these shelves."
+},
+"2d70115d2857fd4f": {
+"f": "2d70115d2857fd4f.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 96.55,
+"t": "Listen to a talk in an architecture class. The Eastgate Centre in Harare, Zimbab"
+},
+"2d93c6d6cd65e490": {
+"f": "2d93c6d6cd65e490.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.05,
+"t": "This is a bicycle used for daily transportation."
+},
+"2da94314c59d39a3": {
+"f": "2da94314c59d39a3.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.29,
+"t": "First, please click on the course catalog."
+},
+"2de94290e345c293": {
+"f": "2de94290e345c293.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 18.77,
+"t": "Young people today really care about their jobs. For one thing, the money they e",
+"marks": [
+0.05,
+3.15,
+8.338
+]
+},
+"2df42f736308a8d8": {
+"f": "2df42f736308a8d8.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.69,
+"t": "Pour the coffee into the appropriately sized cup."
+},
+"2e3c39a02fe34a3a": {
+"f": "2e3c39a02fe34a3a.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 17.16,
+"t": "But AI has its downsides, too. First of all, it just does its job mechanically, ",
+"marks": [
+0.05,
+2.6,
+9.425
+]
+},
+"2f828c7a22cf47b4": {
+"f": "2f828c7a22cf47b4.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.11,
+"t": "Be sure to sign in when you first arrive."
+},
+"2fde567e9c13aa1e": {
+"f": "2fde567e9c13aa1e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.48,
+"t": "Use the mixing bowl to combine all the ingredients carefully."
+},
+"2ff084acf4958360": {
+"f": "2ff084acf4958360.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.14,
+"t": "Visit the market to buy local goods and fresh produce."
+},
+"2ffffc4ea77446d5": {
+"f": "2ffffc4ea77446d5.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.01,
+"t": "Put the tray into the oven and wait until the cookies are fully baked."
+},
+"307266b04cec5b51": {
+"f": "307266b04cec5b51.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.41,
+"t": "Let the dough rest in a warm place until it doubles in size."
+},
+"30ae9abf905f2a38": {
+"f": "30ae9abf905f2a38.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.93,
+"t": "Compost leftover food to help reduce the waste in landfills."
+},
+"3155b56383d2cf69": {
+"f": "3155b56383d2cf69.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.92,
+"t": "Visitors should check in when they arrive."
+},
+"3167760299c745c4": {
+"f": "3167760299c745c4.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 4.87,
+"t": "Thank you. Can you describe some potential challenges you might face if you were"
+},
+"318291263d61e377": {
+"f": "318291263d61e377.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.12,
+"t": "If you have questions about the positions, speak with the teacher after class."
+},
+"31aaf7ebf364b5b8": {
+"f": "31aaf7ebf364b5b8.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.54,
+"t": "Let's begin our gym tour."
+},
+"31b41da06f614d41": {
+"f": "31b41da06f614d41.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.76,
+"t": "If you find yourself needing assistance, call us on the helpline and we will ass"
+},
+"31c7640a989f9061": {
+"f": "31c7640a989f9061.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.07,
+"t": "For your convenience, we have a map with a list of sections and resources."
+},
+"3203e3397d15de65": {
+"f": "3203e3397d15de65.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.05,
+"t": "If we all do our part to reduce food waste, we can help the environment."
+},
+"325c2c90371031b6": {
+"f": "325c2c90371031b6.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 7.93,
+"t": "Noted. In your opinion, what is the most important skill students should develop"
+},
+"325cbaf14ac8c2e6": {
+"f": "325cbaf14ac8c2e6.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.37,
+"t": "Meals and snacks are available for purchase for visitors."
+},
+"325fc1eca2f1b2f5": {
+"f": "325fc1eca2f1b2f5.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 12.01,
+"t": "Thanks so much for joining us today. I'd like to ask you a few questions about s"
+},
+"326c7ea4ebf4a565": {
+"f": "326c7ea4ebf4a565.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.24,
+"t": "Seats are divided into floor seating and balcony seating."
+},
+"3331dc22d7656662": {
+"f": "3331dc22d7656662.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.3,
+"t": "Please follow the instructor's steps carefully."
+},
+"336096358456adda": {
+"f": "336096358456adda.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.37,
+"t": "You can practice basketball or play games."
+},
+"337a973920164279": {
+"f": "337a973920164279.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 14.03,
+"t": "Great. In your daily life, have you noticed any renewable energy initiatives in "
+},
+"337ad40367b86af7": {
+"f": "337ad40367b86af7.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 10.63,
+"t": "Outdoor activities like hiking, cycling, and rowing a boat are really popular wh",
+"marks": [
+0.05,
+5.525
+]
+},
+"33ae493621356d68": {
+"f": "33ae493621356d68.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.05,
+"t": "Carefully locate the puncture hole and mark it with a pen."
+},
+"33d0e36b2bb22eff": {
+"f": "33d0e36b2bb22eff.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.03,
+"t": "Arrange your project materials neatly on the tables."
+},
+"34b461cb606bf969": {
+"f": "34b461cb606bf969.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.03,
+"t": "Keep an umbrella handy for possible evening rain."
+},
+"34b8224f36b9e07e": {
+"f": "34b8224f36b9e07e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.14,
+"t": "Giving the plant nutrients monthly will help keep it healthy."
+},
+"35209d05c12db71e": {
+"f": "35209d05c12db71e.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 13.31,
+"t": "Thanks for your participation. I'd like to discuss your views on renewable energ"
+},
+"35287b4b6dd753a7": {
+"f": "35287b4b6dd753a7.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 32.42,
+"t": "I'm a high school student, so I've got a ton of stuff to deal with every day — c",
+"marks": [
+0.05,
+7.725,
+13.162,
+15.363,
+21.863,
+28.462
+]
+},
+"357face4c2c67357": {
+"f": "357face4c2c67357.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.39,
+"t": "If you have general or specific questions, our staff are here to meet your needs"
+},
+"358941aa846a3840": {
+"f": "358941aa846a3840.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.43,
+"t": "You can then check your timetable to avoid scheduling conflicts."
+},
+"3608359ec3798d93": {
+"f": "3608359ec3798d93.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 15.12,
+"t": "First, it helps me relax. When I study or read, I like to put on piano music by ",
+"marks": [
+0.05,
+2.138,
+8.175
+]
+},
+"360b491e3ee3fb23": {
+"f": "360b491e3ee3fb23.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 21.86,
+"t": "First, it helps me improve my communication skills. When I hang out with people ",
+"marks": [
+0.05,
+3.5,
+9.588,
+13.675,
+18.325
+]
+},
+"36231ff705c42433": {
+"f": "36231ff705c42433.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.63,
+"t": "Temperatures will range from 15 to 20 degrees Celsius."
+},
+"362ef6cabb4bc06a": {
+"f": "362ef6cabb4bc06a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.41,
+"t": "Our learning labs are known to be engaging for all ages."
+},
+"3650d5e1987fa275": {
+"f": "3650d5e1987fa275.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.46,
+"t": "We'll be hosting presentations on resume writing at noon."
+},
+"3668d47656c52971": {
+"f": "3668d47656c52971.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.23,
+"t": "Set up a few topical filters to manage incoming communications."
+},
+"371580534228f790": {
+"f": "371580534228f790.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 15.46,
+"t": "First, it helps protect the environment. Unlike coal or oil, renewable energy li",
+"marks": [
+0.05,
+2.513,
+11.338
+]
+},
+"3794e2141ebb3d2e": {
+"f": "3794e2141ebb3d2e.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 5.63,
+"t": "Do you think self-improvement is easier now than it was in the past? Why or why "
+},
+"37c5ca25e71a58d6": {
+"f": "37c5ca25e71a58d6.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.07,
+"t": "Visit employers to learn about jobs."
+},
+"37d02ad660a7e628": {
+"f": "37d02ad660a7e628.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.56,
+"t": "Fill gaps with smaller flowers to maintain the visual balance."
+},
+"37d638fe0e984cff": {
+"f": "37d638fe0e984cff.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.92,
+"t": "The pond is a popular spot for sitting and relaxing."
+},
+"37e77ee205b2f1f7": {
+"f": "37e77ee205b2f1f7.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.45,
+"t": "Welcome to the help desk."
+},
+"38258940c3638874": {
+"f": "38258940c3638874.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.43,
+"t": "Welcome to the internship preparation class."
+},
+"388f793ae71f9669": {
+"f": "388f793ae71f9669.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.35,
+"t": "If you get lost, check the store map for the layout and location of departments."
+},
+"3895a0b17aac1c4e": {
+"f": "3895a0b17aac1c4e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.82,
+"t": "When getting ready for a day out, be sure to pack essentials to be prepared."
+},
+"39108ec4f127bd9b": {
+"f": "39108ec4f127bd9b.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 20.78,
+"t": "This helps us develop critical and independent thinking, and it lets us look at ",
+"marks": [
+0.05,
+6.8,
+14.812
+]
+},
+"39832dfe87bd9de0": {
+"f": "39832dfe87bd9de0.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.39,
+"t": "If you're looking for more, check the map for right locations and visitor amenit"
+},
+"39aaf574b0e1d134": {
+"f": "39aaf574b0e1d134.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.31,
+"t": "Hammer the nails gently so the wood does not split apart."
+},
+"39e882c758691369": {
+"f": "39e882c758691369.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.78,
+"t": "We are here to help if you need advice on which model is most suitable for your "
+},
+"39e91cfc4005d563": {
+"f": "39e91cfc4005d563.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.93,
+"t": "Dance acts are featured throughout the day."
+},
+"39eb99b2a963b5e7": {
+"f": "39eb99b2a963b5e7.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 5.3,
+"t": "The kind of music I like is classical music, and I have two main reasons.",
+"marks": [
+0.05
+]
+},
+"3a00fc7bd1d041bd": {
+"f": "3a00fc7bd1d041bd.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.9,
+"t": "Interactive displays are set up near the front entrance."
+},
+"3a0567a6de668b25": {
+"f": "3a0567a6de668b25.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.31,
+"t": "To protect the environment, avoid using synthetic chemicals on plants."
+},
+"3a59aa6bf14b1ad6": {
+"f": "3a59aa6bf14b1ad6.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 6.35,
+"t": "Thanks for that. Okay, now, what kinds of things do you think are appropriate to"
+},
+"3a9ee454cc7dfb4a": {
+"f": "3a9ee454cc7dfb4a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.69,
+"t": "When helping visitors, make sure they follow the posted regulations."
+},
+"3ac5c2fe7b0b6a6b": {
+"f": "3ac5c2fe7b0b6a6b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 6.34,
+"t": "Try different activities regularly to improve fitness and keep your workout rout"
+},
+"3b2dac5590ddc2bd": {
+"f": "3b2dac5590ddc2bd.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.14,
+"t": "Join a session to learn about various traditions firsthand."
+},
+"3b9e51f71ca941b2": {
+"f": "3b9e51f71ca941b2.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.94,
+"t": "Store documents to prevent damage."
+},
+"3ba6d8420abc586c": {
+"f": "3ba6d8420abc586c.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.84,
+"t": "If you need help, check the map for directions and travel options to other locat"
+},
+"3bb739e37ad29f98": {
+"f": "3bb739e37ad29f98.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.24,
+"t": "You can print assignments using the machines located here."
+},
+"3c699148453e3b7d": {
+"f": "3c699148453e3b7d.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.9,
+"t": "Use your email address to log in."
+},
+"3d44d22e4e0eb341": {
+"f": "3d44d22e4e0eb341.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.17,
+"t": "Put all paper items into the blue bin."
+},
+"3d8e6f723516b237": {
+"f": "3d8e6f723516b237.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 8.53,
+"t": "First, do you take any specific actions to reduce your environmental impact, suc"
+},
+"3d9355a02b9deed5": {
+"f": "3d9355a02b9deed5.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.15,
+"t": "This gym has many cardio machines."
+},
+"3d93903e7e9fea4f": {
+"f": "3d93903e7e9fea4f.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.07,
+"t": "Our weekly discounts are posted throughout the store and updated regularly."
+},
+"3da87b91a0195568": {
+"f": "3da87b91a0195568.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.62,
+"t": "Today we will practice basic painting techniques."
+},
+"3dd5c5dc90b0cd25": {
+"f": "3dd5c5dc90b0cd25.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.03,
+"t": "As always, be sure to take the map with you on your nature walks and adventures."
+},
+"3e4816b3107ef015": {
+"f": "3e4816b3107ef015.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.57,
+"t": "With its hearty seeds, rye bread works well for sandwiches or to serve with dinn"
+},
+"3e5a4cdd8a88b694": {
+"f": "3e5a4cdd8a88b694.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.5,
+"t": "Modern art is displayed in this location."
+},
+"3ea679ca921bf314": {
+"f": "3ea679ca921bf314.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.57,
+"t": "During hot weather, drink water because hydration is important for good health."
+},
+"3ebceef8bd6c486e": {
+"f": "3ebceef8bd6c486e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.73,
+"t": "Apply painters' tape to edges for clean lines."
+},
+"3ffdf4fc05a7a360": {
+"f": "3ffdf4fc05a7a360.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.37,
+"t": "The gift shop offers souvenirs and gardening books at reasonable prices."
+},
+"404d3e08d41f7978": {
+"f": "404d3e08d41f7978.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.95,
+"t": "You need to change the water regularly to keep everything looking fresh."
+},
+"40839c8615eb44e0": {
+"f": "40839c8615eb44e0.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 11.69,
+"t": "Some people believe that managing your time wisely can lead to higher productivi"
+},
+"40ad40d2d219fe69": {
+"f": "40ad40d2d219fe69.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.9,
+"t": "Propose lodgings that fit their budget and are close to attractions."
+},
+"40b2952e56f19cf2": {
+"f": "40b2952e56f19cf2.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.39,
+"t": "The garden features many varieties of roses that are only cultivated here."
+},
+"411d0204ee7e3758": {
+"f": "411d0204ee7e3758.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.69,
+"t": "Offer travel insurance options to give clients peace of mind."
+},
+"4135ce984a485153": {
+"f": "4135ce984a485153.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 3.82,
+"t": "What do you think are the most important things to consider when looking for a j"
+},
+"41cecf4d6b5433a3": {
+"f": "41cecf4d6b5433a3.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.82,
+"t": "Put the tray into the oven and close the door tightly."
+},
+"426b67ed5c49904b": {
+"f": "426b67ed5c49904b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.75,
+"t": "Our toy section offers fun items to play with."
+},
+"426fc73c073b8392": {
+"f": "426fc73c073b8392.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.39,
+"t": "Each piece in the modern art hall is labeled with details."
+},
+"43a329379cc99485": {
+"f": "43a329379cc99485.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 33.24,
+"t": "My teacher always says that history is a mirror. When we talk about how AI is af",
+"marks": [
+0.05,
+3.263,
+9.525,
+14.062,
+23.637,
+29.675
+]
+},
+"43aee7fa9c6aa8e9": {
+"f": "43aee7fa9c6aa8e9.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.96,
+"t": "Begin by mixing the butter and sugar."
+},
+"4410a63372f5b295": {
+"f": "4410a63372f5b295.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.42,
+"t": "Let's tour the dining hall."
+},
+"4425ad98872f8273": {
+"f": "4425ad98872f8273.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.56,
+"t": "Press and fold repeatedly until the texture feels elastic."
+},
+"446838eae3658649": {
+"f": "446838eae3658649.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 9.11,
+"t": "Thank you. Can you describe some steps you can take to achieve these goals, or t"
+},
+"448f96f6ff97627f": {
+"f": "448f96f6ff97627f.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.42,
+"t": "When you are ready, simply select print from your computer and retrieve your doc"
+},
+"45ac4e2df21dc422": {
+"f": "45ac4e2df21dc422.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 18.94,
+"t": "Young people today really care about their jobs. For one thing, the money they e",
+"marks": [
+0.05,
+3.112,
+8.912
+]
+},
+"45f8d12c082aeb0f": {
+"f": "45f8d12c082aeb0f.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 106.48,
+"t": "Listen to a talk on an art podcast. Today I'd like to talk about the color blue "
+},
+"46034fcfdd34b4c0": {
+"f": "46034fcfdd34b4c0.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.86,
+"t": "Update your student profile information in the system."
+},
+"4632852615d1073a": {
+"f": "4632852615d1073a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.94,
+"t": "Also make sure to check out our special strength training zone."
+},
+"46507f0eea379089": {
+"f": "46507f0eea379089.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.97,
+"t": "Put yard scraps in the compost pile to maintain a tidy garden."
+},
+"46e7f511b3632158": {
+"f": "46e7f511b3632158.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 92.46,
+"t": "Listen to a talk in an ecology class. Soil fertility does not just depend on min"
+},
+"46fd797b5bc69a81": {
+"f": "46fd797b5bc69a81.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.35,
+"t": "Our yoga studio offers classes for all fitness levels."
+},
+"470d370d35f633a5": {
+"f": "470d370d35f633a5.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.44,
+"t": "You might need to use an extension ladder to reach very high spots and corners."
+},
+"471b7788305edfc3": {
+"f": "471b7788305edfc3.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.93,
+"t": "Put tools away after using them."
+},
+"475bd008893680cf": {
+"f": "475bd008893680cf.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.35,
+"t": "After the loaf rises, bake until the top is browned and the center is firm."
+},
+"4761eb052819ceb9": {
+"f": "4761eb052819ceb9.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 21.34,
+"t": "Second, watching flowers grow gives me a strong sense of achievement. When I see",
+"marks": [
+0.05,
+4.888,
+9.963,
+14.537,
+18.113
+]
+},
+"484a12d5ab4f55f0": {
+"f": "484a12d5ab4f55f0.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 3.89,
+"t": "Do you use any tools or techniques to manage your time effectively?"
+},
+"48c5ce4094373302": {
+"f": "48c5ce4094373302.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 23.14,
+"t": "E-books are getting more and more popular, but a lot of people, including me, st",
+"marks": [
+0.05,
+6.338,
+10.375,
+14.938,
+18.738
+]
+},
+"48f020d9aee87708": {
+"f": "48f020d9aee87708.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.93,
+"t": "It's time for us to begin our lesson."
+},
+"48fb77665e7b2b85": {
+"f": "48fb77665e7b2b85.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.18,
+"t": "Over here is the food court with many dining options."
+},
+"49539d2df4dda490": {
+"f": "49539d2df4dda490.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.24,
+"t": "You can rent climbing shoes at the front desk."
+},
+"49f0082d3d64577c": {
+"f": "49f0082d3d64577c.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 4.5,
+"t": "Gotcha. Do you prefer watching newer movies or older movies? Why?"
+},
+"4a5270d95ae4b79e": {
+"f": "4a5270d95ae4b79e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.67,
+"t": "Look toward the treetops where you can find nests."
+},
+"4a5e946cf2db1b59": {
+"f": "4a5e946cf2db1b59.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.35,
+"t": "Sign up for a membership to receive member only discounts."
+},
+"4a5f7ff2f88d75d5": {
+"f": "4a5f7ff2f88d75d5.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.12,
+"t": "Our pastries are all made fresh daily."
+},
+"4afde55824b69fb1": {
+"f": "4afde55824b69fb1.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.65,
+"t": "The cashier is over here to take the payment for food and drinks."
+},
+"4b026c8ba5407b6b": {
+"f": "4b026c8ba5407b6b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.05,
+"t": "We have a wide assortment of headphones."
+},
+"4b2a0f3dce47dfa4": {
+"f": "4b2a0f3dce47dfa4.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.26,
+"t": "The Rose Garden is beautiful this season."
+},
+"4bb315b55637114b": {
+"f": "4bb315b55637114b.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 18.74,
+"t": "I'm really into sports, because they're great for both my body and my mind. I es",
+"marks": [
+0.05,
+4.013,
+11.1,
+13.238
+]
+},
+"4be92bc3f7e4d77c": {
+"f": "4be92bc3f7e4d77c.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 20.66,
+"t": "Second, I cook at home as much as I can. When I cook for myself, I can control h",
+"marks": [
+0.05,
+2.862,
+7.162,
+16.688
+]
+},
+"4cd5c5124958ebf1": {
+"f": "4cd5c5124958ebf1.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 5.97,
+"t": "Check the labels carefully to identify different plant species and their specifi"
+},
+"4ced33acb8212cca": {
+"f": "4ced33acb8212cca.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 6.76,
+"t": "Encourage them to experiment, because watercolor is very forgiving and mistakes "
+},
+"4d2784db3f3e4c4b": {
+"f": "4d2784db3f3e4c4b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.9,
+"t": "Many students come here to relax."
+},
+"4daa9fc86672f1f9": {
+"f": "4daa9fc86672f1f9.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.35,
+"t": "The souvenir store sells park-themed merchandise for your shopping needs."
+},
+"4e37778b12d9ad76": {
+"f": "4e37778b12d9ad76.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.22,
+"t": "When you check in, pick up a printed schedule and a site map."
+},
+"4e806c80d1ed4923": {
+"f": "4e806c80d1ed4923.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.88,
+"t": "Use your thumbs to gently open the clay in the middle."
+},
+"4eac841be2b22218": {
+"f": "4eac841be2b22218.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.15,
+"t": "Start by setting up the projector screen."
+},
+"4f38922f22c50197": {
+"f": "4f38922f22c50197.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 104.74,
+"t": "Listen to a talk in a history class. Let's talk about how ideas and values are t"
+},
+"4f5d0dfc5855f252": {
+"f": "4f5d0dfc5855f252.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.52,
+"t": "The touch pool allows visitors to interact with sea creatures."
+},
+"4f78fa0cedde1621": {
+"f": "4f78fa0cedde1621.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.33,
+"t": "You can add flavored yogurt if you want additional flavor."
+},
+"4f7aed4a754fc4cd": {
+"f": "4f7aed4a754fc4cd.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.92,
+"t": "You can also print documents at the printer near the wall."
+},
+"4fe745f53ff1c233": {
+"f": "4fe745f53ff1c233.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 75.64,
+"t": "Listen to a talk in an art history class. If you've ever looked at a Picasso pai"
+},
+"4fee84e79587868c": {
+"f": "4fee84e79587868c.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 8.29,
+"t": "Thank you for joining the study. I'd like to ask you some questions about climat"
+},
+"4ff1774dbb349887": {
+"f": "4ff1774dbb349887.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.83,
+"t": "Staff are available to help you with maps and schedules."
+},
+"501723e4ea7732aa": {
+"f": "501723e4ea7732aa.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.43,
+"t": "The computer stations are ready for students."
+},
+"5048f23b2a1ec24f": {
+"f": "5048f23b2a1ec24f.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.2,
+"t": "Put the flour into a large mixing bowl."
+},
+"50db04dcd7dc4ebd": {
+"f": "50db04dcd7dc4ebd.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 23.93,
+"t": "I prefer e-books because they're just way more convenient. I can download dozens",
+"marks": [
+0.05,
+3.288,
+10.137,
+15.238
+]
+},
+"50e2bc649b10a370": {
+"f": "50e2bc649b10a370.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.58,
+"t": "Preheat the oven to the appropriate temperature."
+},
+"514253315f820d76": {
+"f": "514253315f820d76.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.88,
+"t": "Remember, a clean and inviting shop encourages repeat business."
+},
+"51f678a2cb676ebf": {
+"f": "51f678a2cb676ebf.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.16,
+"t": "If you face technical issues, contact support to resolve the problem."
+},
+"52663d60133572b2": {
+"f": "52663d60133572b2.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 31.27,
+"t": "I'm a high school student, so I've got a ton of stuff to deal with every day — c",
+"marks": [
+0.05,
+6.263,
+11.725,
+13.925,
+20.012,
+26.663
+]
+},
+"52b7473c4ac09fc3": {
+"f": "52b7473c4ac09fc3.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 103.88,
+"t": "Listen to part of a lecture in a biology class. Honey bees are social insects, f"
+},
+"534379fe8c288de1": {
+"f": "534379fe8c288de1.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.38,
+"t": "Guided tours are available throughout the day for a modest fee."
+},
+"53d7868784a74c54": {
+"f": "53d7868784a74c54.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.18,
+"t": "This species is very easy to care for."
+},
+"53dfefa66c8ab195": {
+"f": "53dfefa66c8ab195.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.11,
+"t": "Visit the greenhouse for a variety of exotic plants."
+},
+"542e0ce82e156a09": {
+"f": "542e0ce82e156a09.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.62,
+"t": "Welcome to the painting class."
+},
+"545850ff3254d803": {
+"f": "545850ff3254d803.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 20.28,
+"t": "Second, I cook at home as much as I can. When I cook for myself, I can control h",
+"marks": [
+0.05,
+2.688,
+6.9,
+16.012
+]
+},
+"549089af395be38f": {
+"f": "549089af395be38f.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.37,
+"t": "A visitor center also sells souvenirs and some snacks."
+},
+"5520c044d895c194": {
+"f": "5520c044d895c194.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.58,
+"t": "This lecture hall is used for many physical science classes."
+},
+"5531e155c0b4fb18": {
+"f": "5531e155c0b4fb18.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 20.04,
+"t": "First, I try to get all kinds of nutrients in my daily meals, which means I don'",
+"marks": [
+0.05,
+6.55,
+15.3
+]
+},
+"56265ba4b245d2c3": {
+"f": "56265ba4b245d2c3.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.42,
+"t": "You can download the map to your phone or tablet if you need any help navigating"
+},
+"5653ff65f447ca66": {
+"f": "5653ff65f447ca66.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 5.28,
+"t": "Can you describe some strategies you use or want to use to maintain a balanced l"
+},
+"56ba6cf1227a96e0": {
+"f": "56ba6cf1227a96e0.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 17.76,
+"t": "First, it helps me stay focused. When I water the plants, check the leaves, or r",
+"marks": [
+0.05,
+2.25,
+9.175,
+12.1
+]
+},
+"571a4c2a51fda9a1": {
+"f": "571a4c2a51fda9a1.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 11.21,
+"t": "Being close to nature also lets kids learn more about plants, animals, and even ",
+"marks": [
+0.05,
+5.812
+]
+},
+"572b6a82a299012d": {
+"f": "572b6a82a299012d.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.33,
+"t": "Toss everything together thoroughly so the flavors are mixed."
+},
+"573f7dff65e026c0": {
+"f": "573f7dff65e026c0.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.01,
+"t": "Grab something to eat or drink from one of the food vendors."
+},
+"58310f880610e662": {
+"f": "58310f880610e662.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.58,
+"t": "Do not use chemicals near the pond to protect the creatures there."
+},
+"58d019f7c97621af": {
+"f": "58d019f7c97621af.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.24,
+"t": "Information about membership benefits is displayed here."
+},
+"5963e568d90be817": {
+"f": "5963e568d90be817.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.52,
+"t": "Browse the course catalog to choose your classes."
+},
+"597b4fba6b9e06b5": {
+"f": "597b4fba6b9e06b5.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.22,
+"t": "A block can help you maintain your balance while holding poses."
+},
+"59dd06ffe4585f68": {
+"f": "59dd06ffe4585f68.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.73,
+"t": "Saw slowly to keep the line smooth and straight."
+},
+"59e795b80f1b835c": {
+"f": "59e795b80f1b835c.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.11,
+"t": "Seek help at the reference desk for any research assistance."
+},
+"5a156416b6481453": {
+"f": "5a156416b6481453.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.2,
+"t": "Take a behind-the-scenes tour to learn interesting and unusual facts."
+},
+"5ab0fa76b906d73c": {
+"f": "5ab0fa76b906d73c.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.14,
+"t": "Manage temperature and humidity inside the greenhouse."
+},
+"5ac95a430c1a7fef": {
+"f": "5ac95a430c1a7fef.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.96,
+"t": "Artwork can be seen in the east wing."
+},
+"5ad4eadfe09023a8": {
+"f": "5ad4eadfe09023a8.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.5,
+"t": "Our cafeteria offers meals and snacks at good prices."
+},
+"5adaf58557a98d80": {
+"f": "5adaf58557a98d80.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.27,
+"t": "Yellow leaves are a sign that it may be too cold for the plant."
+},
+"5adf44180e76356a": {
+"f": "5adf44180e76356a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.37,
+"t": "If a class is already full, a pop-up message will appear."
+},
+"5b9c9918040d1d35": {
+"f": "5b9c9918040d1d35.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.52,
+"t": "Make a round hole that the bird will use as the entrance to the house."
+},
+"5c883318e2a90f61": {
+"f": "5c883318e2a90f61.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.99,
+"t": "The tools area has everything from hammers to drills."
+},
+"5ca8524acb8e1b13": {
+"f": "5ca8524acb8e1b13.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.99,
+"t": "If a section looks too wet, blot it gently to pick up any excess paint."
+},
+"5d3db83dcd5fff60": {
+"f": "5d3db83dcd5fff60.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.92,
+"t": "Upload assignments to the platform for evaluation."
+},
+"5db178d1a0ebf8ad": {
+"f": "5db178d1a0ebf8ad.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.11,
+"t": "The museum contains some famous art."
+},
+"5dc3701ffc48837d": {
+"f": "5dc3701ffc48837d.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.41,
+"t": "Contact a librarian through the chat for any help you need."
+},
+"5dea97e2a3b572fd": {
+"f": "5dea97e2a3b572fd.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.03,
+"t": "If you are unsure when the lab is open, you can check the weekly schedule here."
+},
+"5e1bf223839a22a6": {
+"f": "5e1bf223839a22a6.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 4.37,
+"t": "First, how often do you go grocery shopping each week? Why that often?"
+},
+"5f26fded5b23a97f": {
+"f": "5f26fded5b23a97f.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.48,
+"t": "Once you are happy with your arrangement, decorate it with a pretty ribbon."
+},
+"5f3276d2e59964e4": {
+"f": "5f3276d2e59964e4.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.02,
+"t": "The resource desk is near the entrance."
+},
+"5f6621ed02e81ed5": {
+"f": "5f6621ed02e81ed5.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 7.85,
+"t": "Do you think personal development necessarily has to be something you do by your"
+},
+"5f719c11a4cecf39": {
+"f": "5f719c11a4cecf39.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.37,
+"t": "Once everything looks good, slowly pour the smoothie into a chilled glass and se"
+},
+"5fc877b87dd42440": {
+"f": "5fc877b87dd42440.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 8.08,
+"t": "Interesting. Can you describe an accomplishment that holds special meaning for y"
+},
+"5ff4d614c7b2c78a": {
+"f": "5ff4d614c7b2c78a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.65,
+"t": "Use the forum to exchange thoughts with classmates."
+},
+"5ff7bc2417316559": {
+"f": "5ff7bc2417316559.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 11.64,
+"t": "I travel a lot in my free time, because it's a great chance to see the rest of t",
+"marks": [
+0.05,
+4.862
+]
+},
+"600c286d62537148": {
+"f": "600c286d62537148.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.97,
+"t": "When the painting is finished, blow warm air on it for moving or storing it."
+},
+"606c37a60c47c910": {
+"f": "606c37a60c47c910.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 12.74,
+"t": "Some people believe that having a strict daily routine helps them be more produc"
+},
+"608cce0bde9ff871": {
+"f": "608cce0bde9ff871.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.61,
+"t": "As always, visit our store website for a list of specific products and sections."
+},
+"609ac6ff079702f1": {
+"f": "609ac6ff079702f1.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.22,
+"t": "Please remember to log out when you finish using a computer."
+},
+"60b0fd485e9cb294": {
+"f": "60b0fd485e9cb294.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.09,
+"t": "Remember to clean up after you eat and throw away your trash."
+},
+"61367d563e575089": {
+"f": "61367d563e575089.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.92,
+"t": "You should check your connections before you start to present."
+},
+"61426ce3d7052d0a": {
+"f": "61426ce3d7052d0a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.62,
+"t": "Pick up printed materials at the information desk."
+},
+"6151d95d037542c4": {
+"f": "6151d95d037542c4.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 11.02,
+"t": "Great, thanks for that input. Now if you were to receive extra money like as a g"
+},
+"6153e556dbef0449": {
+"f": "6153e556dbef0449.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 7.65,
+"t": "Do you prefer to engage in the same leisure activities over and over, or do you "
+},
+"61d090f10af6f549": {
+"f": "61d090f10af6f549.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 7.44,
+"t": "First, can you tell me about a memorable visit you or a friend made to a park or"
+},
+"62405a24ca2a8859": {
+"f": "62405a24ca2a8859.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.48,
+"t": "If you have any questions, please stop by the information desk."
+},
+"6256c258fbe0383f": {
+"f": "6256c258fbe0383f.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 20.35,
+"t": "I'm a big fan of Douyin, a Chinese video-sharing platform. There's a huge variet",
+"marks": [
+0.05,
+3.925,
+11.637
+]
+},
+"62a02002863dac8e": {
+"f": "62a02002863dac8e.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 10.54,
+"t": "Being close to nature also lets kids learn more about plants, animals, and even ",
+"marks": [
+0.05,
+5.138
+]
+},
+"62b56ae5044bbc4a": {
+"f": "62b56ae5044bbc4a.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 13.36,
+"t": "Got it. Next question, everyone has different spending habits. Who or what would"
+},
+"62c86a82a32fe00b": {
+"f": "62c86a82a32fe00b.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 12.9,
+"t": "One last thing. Some people feel it is important for students to study a wide ra"
+},
+"62e1f64dfed941e2": {
+"f": "62e1f64dfed941e2.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.83,
+"t": "Features like ponds and fountains add tranquility."
+},
+"63057252330e3eb0": {
+"f": "63057252330e3eb0.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.45,
+"t": "Temperature controls help protect papers."
+},
+"633bc539e49243ac": {
+"f": "633bc539e49243ac.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.28,
+"t": "Produce is located near the entrance."
+},
+"6352762942c20423": {
+"f": "6352762942c20423.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.32,
+"t": "Ancient artifacts are in the first section."
+},
+"6357d7f538c1d1de": {
+"f": "6357d7f538c1d1de.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 11.38,
+"t": "Interesting. Some jobs can be done remotely, while others cannot. Do you think i"
+},
+"63aa79c6fbbfa21d": {
+"f": "63aa79c6fbbfa21d.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 5.7,
+"t": "Can you describe a typical day for you? What are some activities you typically d"
+},
+"6445f01e35825716": {
+"f": "6445f01e35825716.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.69,
+"t": "The visitor entrance to the stadium is through here."
+},
+"64d767f14024ff54": {
+"f": "64d767f14024ff54.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 21.5,
+"t": "Second, the wisdom in these books runs deep and still holds true today. Even tho",
+"marks": [
+0.05,
+5.15,
+11.438,
+17.512
+]
+},
+"64fccc94104469ea": {
+"f": "64fccc94104469ea.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 9.74,
+"t": "When you are grocery shopping, how often do you impulse buy? In other words, buy"
+},
+"65338e8b31395e65": {
+"f": "65338e8b31395e65.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.33,
+"t": "Mix the ingredients together on the kitchen table carefully."
+},
+"65562ca07142007b": {
+"f": "65562ca07142007b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.24,
+"t": "The yoga studio offers quiet space for relaxation."
+},
+"65985a6a59ab1a6a": {
+"f": "65985a6a59ab1a6a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.58,
+"t": "Check the notice board to see our daily menu for special dishes."
+},
+"65ca5a2a5b316637": {
+"f": "65ca5a2a5b316637.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.78,
+"t": "Check the bulletin board for daily announcements and activity schedules."
+},
+"65fb76512f8264e4": {
+"f": "65fb76512f8264e4.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.5,
+"t": "Some plants grow better in compost-rich soil."
+},
+"663e420aa43c8331": {
+"f": "663e420aa43c8331.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.52,
+"t": "Your screwdrivers can be used with all of our carpentry machines."
+},
+"66b65a40903433af": {
+"f": "66b65a40903433af.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 17.62,
+"t": "Second, classical music can express so many different feelings. Even without any",
+"marks": [
+0.05,
+4.412,
+10.838
+]
+},
+"66f5c8944e908d86": {
+"f": "66f5c8944e908d86.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.37,
+"t": "Water rides provide a chance to cool off."
+},
+"66f758321d57fa4d": {
+"f": "66f758321d57fa4d.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.99,
+"t": "It's a good idea to practice delivering your speech in front of some friends."
+},
+"67cb04a8daf34fec": {
+"f": "67cb04a8daf34fec.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.09,
+"t": "Smooth the surface every few minutes with a damp sponge."
+},
+"67d00543f5f47090": {
+"f": "67d00543f5f47090.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.27,
+"t": "Before you leave the classroom, be sure to put all your tools back into the tool"
+},
+"683524d12fff94ae": {
+"f": "683524d12fff94ae.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.28,
+"t": "Peel and slice a banana for sweetness."
+},
+"691f23152486a920": {
+"f": "691f23152486a920.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.64,
+"t": "Welcome to our kitchen class."
+},
+"694e255c4d5d3d42": {
+"f": "694e255c4d5d3d42.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.39,
+"t": "You will see birds living in their treetop homes."
+},
+"694f0b79bbed55a1": {
+"f": "694f0b79bbed55a1.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 20.57,
+"t": "I check my spending once a week, usually on Sunday evenings. I just open my mone",
+"marks": [
+0.05,
+3.6,
+9.2,
+16.337
+]
+},
+"69b3e71c50c32a23": {
+"f": "69b3e71c50c32a23.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.73,
+"t": "Picnic areas are great for family gatherings."
+},
+"69eddccc51d27e0b": {
+"f": "69eddccc51d27e0b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.28,
+"t": "Lightly wet your brush before starting to paint."
+},
+"6a4963a65754471e": {
+"f": "6a4963a65754471e.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 6.71,
+"t": "I see. Do you think public parks and recreational spaces are more important for "
+},
+"6ab47015ce81862c": {
+"f": "6ab47015ce81862c.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 87.55,
+"t": "Listen to a talk in an economics class. Imagine that you have a full-time job, b"
+},
+"6abcca1f0f63bd2a": {
+"f": "6abcca1f0f63bd2a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.86,
+"t": "For the sky, use long horizontal strokes across the damp paper."
+},
+"6ac784a0fc409d96": {
+"f": "6ac784a0fc409d96.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.88,
+"t": "Our sourdough loaf has a wonderfully tangy flavor."
+},
+"6acf01cae5a207b7": {
+"f": "6acf01cae5a207b7.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.22,
+"t": "Slowly add the dressing so the salad does not get soggy."
+},
+"6ad1245abe2dae4d": {
+"f": "6ad1245abe2dae4d.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.41,
+"t": "Staff are available to explain the displays in more detail."
+},
+"6b2b0fd95a0617a3": {
+"f": "6b2b0fd95a0617a3.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.05,
+"t": "Make a shot of espresso with the machine."
+},
+"6c6d813b4ffbc542": {
+"f": "6c6d813b4ffbc542.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.2,
+"t": "The historical site offers free daily guided tours."
+},
+"6d26f50d2a37141f": {
+"f": "6d26f50d2a37141f.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 15.98,
+"t": "But AI has its downsides, too. First of all, it just does its job mechanically, ",
+"marks": [
+0.05,
+2.175,
+9.15
+]
+},
+"6d4c2ee49139a5dc": {
+"f": "6d4c2ee49139a5dc.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.99,
+"t": "Visit the help desk to solve any technical problems."
+},
+"6d76156b3df9ce23": {
+"f": "6d76156b3df9ce23.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.44,
+"t": "You can still add or drop classes up until the second week of the new semester."
+},
+"6d865edf3b507ef6": {
+"f": "6d865edf3b507ef6.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.35,
+"t": "The checkout is conveniently located near the store exit."
+},
+"6d9bd498b9956137": {
+"f": "6d9bd498b9956137.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.75,
+"t": "Before serving, place a small chocolate on the saucer next to the cup."
+},
+"6dab51994dda74a7": {
+"f": "6dab51994dda74a7.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.83,
+"t": "Add a small bit of color to your brush."
+},
+"6dc04236dfb18758": {
+"f": "6dc04236dfb18758.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.42,
+"t": "Our first stop is the campus library."
+},
+"6e52a2b156881fb2": {
+"f": "6e52a2b156881fb2.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.41,
+"t": "Welcome to the wood shop."
+},
+"6e8f09b57a646fdd": {
+"f": "6e8f09b57a646fdd.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.44,
+"t": "When drilling into the wood, keep the tool straight so the hole remains neat and"
+},
+"6ef11f48dd1fd254": {
+"f": "6ef11f48dd1fd254.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 4.46,
+"t": "Do you usually follow a strict daily routine, or is your schedule more flexible?"
+},
+"6eff715dc9b3dfd8": {
+"f": "6eff715dc9b3dfd8.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 7.57,
+"t": "What kind of art or music do you enjoy the most, and how do you typically experi"
+},
+"6f24824467bcf6b8": {
+"f": "6f24824467bcf6b8.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.67,
+"t": "Dispose of trash and recyclables in the bins near the door."
+},
+"6f4e0578f3896773": {
+"f": "6f4e0578f3896773.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.37,
+"t": "If anyone has questions, feel free to stop by the help desk near the exit."
+},
+"6f7bd341947dd7ba": {
+"f": "6f7bd341947dd7ba.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 16.46,
+"t": "In my community, there are color-coded recycling bins near every apartment build",
+"marks": [
+0.05,
+4.9,
+12.213
+]
+},
+"7006b95ca33ed26a": {
+"f": "7006b95ca33ed26a.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 4.51,
+"t": "The kind of music I like is classical music, and I have two main reasons.",
+"marks": [
+0.05
+]
+},
+"705dff1761d8a84c": {
+"f": "705dff1761d8a84c.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.34,
+"t": "Expect cloudy conditions in the afternoon."
+},
+"7061272eca3e4d34": {
+"f": "7061272eca3e4d34.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.43,
+"t": "Bread is freshly baked on site every day."
+},
+"708f92b0d14aa158": {
+"f": "708f92b0d14aa158.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.22,
+"t": "Pour the paint directly into the tray for easy access."
+},
+"71b794644d8c3022": {
+"f": "71b794644d8c3022.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.24,
+"t": "Measure carefully before starting to mix."
+},
+"71c73ae7adab272f": {
+"f": "71c73ae7adab272f.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.27,
+"t": "If you're unsure where to begin, follow the group tour that explores key areas."
+},
+"71f85f896e27f3df": {
+"f": "71f85f896e27f3df.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.88,
+"t": "You can buy tickets at the entrance."
+},
+"7241b7c2c75cad28": {
+"f": "7241b7c2c75cad28.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.16,
+"t": "Dip the brush into water, then gently load it with color."
+},
+"727d32ff9a6f7d24": {
+"f": "727d32ff9a6f7d24.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.12,
+"t": "Remember to save your work frequently to avoid data loss or corruption."
+},
+"72b3215cde8e675e": {
+"f": "72b3215cde8e675e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 5.87,
+"t": "First, daily specials and discounts are posted on flyers at the entrance and on "
+},
+"72f3ee2b8cd5d4da": {
+"f": "72f3ee2b8cd5d4da.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 11.4,
+"t": "I travel a lot in my free time, because it's a great chance to see the rest of t",
+"marks": [
+0.05,
+5.25
+]
+},
+"7310fef14dbe9a0f": {
+"f": "7310fef14dbe9a0f.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.07,
+"t": "Many students come here during the evening to work quietly."
+},
+"7331a7f846aead0d": {
+"f": "7331a7f846aead0d.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.27,
+"t": "Select a patch from the repair kit and apply it firmly."
+},
+"73bf20c71a1178a6": {
+"f": "73bf20c71a1178a6.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.71,
+"t": "If you need help, trained instructors are always nearby to guide and advise you."
+},
+"73e5ea28bf01d02d": {
+"f": "73e5ea28bf01d02d.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.15,
+"t": "You can use this station for projection."
+},
+"7424464ddc964cf1": {
+"f": "7424464ddc964cf1.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.86,
+"t": "Winds will be light around 10 kilometers per hour."
+},
+"744e8a2adddca3c4": {
+"f": "744e8a2adddca3c4.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.6,
+"t": "Start by browsing the catalog for classes."
+},
+"74bb59f1b890ca4a": {
+"f": "74bb59f1b890ca4a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.62,
+"t": "This tool box contains everything you should need."
+},
+"74deeda9d0b6f992": {
+"f": "74deeda9d0b6f992.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.39,
+"t": "Review sent items to confirm your messages were delivered."
+},
+"74fe955249bc3011": {
+"f": "74fe955249bc3011.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.26,
+"t": "Freshly baked bread and pastries are available every day."
+},
+"750cd0635fad19ba": {
+"f": "750cd0635fad19ba.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.86,
+"t": "Students use this space to study."
+},
+"761afcf153ffc076": {
+"f": "761afcf153ffc076.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.99,
+"t": "Use a roller for even coverage on large areas."
+},
+"766bde2860d8b446": {
+"f": "766bde2860d8b446.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.5,
+"t": "Computers are available to connect with company representatives."
+},
+"766edcb7031e6a7e": {
+"f": "766edcb7031e6a7e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.55,
+"t": "Today will be sunny and clear."
+},
+"76830b32e6e2860b": {
+"f": "76830b32e6e2860b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.96,
+"t": "This computer connects to the monitor."
+},
+"76bb1e48b83785b8": {
+"f": "76bb1e48b83785b8.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 12.14,
+"t": "AI is more efficient than humans, because it can do repetitive tasks accurately ",
+"marks": [
+0.05,
+6.838
+]
+},
+"76e0ac7badae5d72": {
+"f": "76e0ac7badae5d72.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.52,
+"t": "All wood will need to be smooth, so use the sandpaper provided."
+},
+"77023b466d8dfd71": {
+"f": "77023b466d8dfd71.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 16.42,
+"t": "In my community, there are color-coded recycling bins near every apartment build",
+"marks": [
+0.05,
+5.15,
+12.775
+]
+},
+"77228c61da90a318": {
+"f": "77228c61da90a318.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.18,
+"t": "Cardio machines and bikes are over here."
+},
+"773a76fad5f787de": {
+"f": "773a76fad5f787de.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 21.22,
+"t": "I'm a big fan of Douyin, a Chinese video-sharing platform. There's a huge variet",
+"marks": [
+0.05,
+3.775,
+12.75
+]
+},
+"7762611a2cbf801f": {
+"f": "7762611a2cbf801f.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.33,
+"t": "For the best results, remember to remove the tape before the paint fully dries."
+},
+"777d3af6e27b9a9a": {
+"f": "777d3af6e27b9a9a.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 101.56,
+"t": "Listen to part of a talk in a psychology class. Imagine you're a painter. Now, w"
+},
+"778f789131b90398": {
+"f": "778f789131b90398.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.88,
+"t": "Turn on notifications so you never miss messages from instructors."
+},
+"77c8ccfebcf92420": {
+"f": "77c8ccfebcf92420.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.11,
+"t": "Place pebbles in the bottom for support."
+},
+"781200cd9b4f1dcb": {
+"f": "781200cd9b4f1dcb.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.61,
+"t": "Staff are available for assistance with facility reservations."
+},
+"782b6afef5443bec": {
+"f": "782b6afef5443bec.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 17.16,
+"t": "Outdoor activities, especially exercising in parks or out in nature, are a great",
+"marks": [
+0.05,
+10.95,
+14.012
+]
+},
+"787157ac21000739": {
+"f": "787157ac21000739.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.63,
+"t": "First, select the right tool to remove the wheel."
+},
+"7871db7be4b507e6": {
+"f": "7871db7be4b507e6.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.12,
+"t": "You can download our app for updates about policy or procedure changes."
+},
+"78745e8433f83af3": {
+"f": "78745e8433f83af3.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 15.24,
+"t": "Last summer vacation, I went to New York with a bunch of my friends. It's a mode",
+"marks": [
+0.05,
+3.987,
+12.325
+]
+},
+"78c914fecc852e23": {
+"f": "78c914fecc852e23.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.46,
+"t": "You may also share examples from your own internship experience."
+},
+"78d96f677d1c4c06": {
+"f": "78d96f677d1c4c06.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 3.85,
+"t": "Can you describe the recycling practices in your household or community?"
+},
+"78e0f760fac7d96b": {
+"f": "78e0f760fac7d96b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.19,
+"t": "Enter your name and student ID number."
+},
+"7936e7b5eeabf16a": {
+"f": "7936e7b5eeabf16a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.26,
+"t": "You may share your work and ideas with others."
+},
+"7a3d939c44468e51": {
+"f": "7a3d939c44468e51.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.98,
+"t": "Our seating area is very roomy."
+},
+"7a46d1bee79cdbd4": {
+"f": "7a46d1bee79cdbd4.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 84.69,
+"t": "Listen to a talk in an art history class. Paintings can deteriorate over time. C"
+},
+"7a6dc61c1804565c": {
+"f": "7a6dc61c1804565c.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.29,
+"t": "Pieces are placed along the main corridor."
+},
+"7a709c69bcd7df09": {
+"f": "7a709c69bcd7df09.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 5.61,
+"t": "Students can use the calendar tool to check lab hours and upcoming equipment res"
+},
+"7b03837152f7c5f1": {
+"f": "7b03837152f7c5f1.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.03,
+"t": "Start with the customer's travel dates."
+},
+"7b3b9d0b335a6002": {
+"f": "7b3b9d0b335a6002.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.8,
+"t": "When you are finished, be sure to clean up so the kitchen stays neat and clean."
+},
+"7b6beba8a86dcb90": {
+"f": "7b6beba8a86dcb90.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 94.57,
+"t": "Listen to a talk in a linguistics class. Linguists have designed experiments to "
+},
+"7bfed1a7a0d7b40e": {
+"f": "7bfed1a7a0d7b40e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.6,
+"t": "The video lectures will help you learn the material."
+},
+"7c087b98bd0462d4": {
+"f": "7c087b98bd0462d4.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.09,
+"t": "First, thread needle and tie a knot."
+},
+"7c19509b68f47d84": {
+"f": "7c19509b68f47d84.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 11.71,
+"t": "That's helpful. Last question. Some people believe that shopping at local farmer"
+},
+"7c31d8a81f8f41d7": {
+"f": "7c31d8a81f8f41d7.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.37,
+"t": "The lounge is a quiet space for studying."
+},
+"7c6347fd3334cc81": {
+"f": "7c6347fd3334cc81.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 10.62,
+"t": "Good points. Do you think online social platforms will eventually replace face-t"
+},
+"7c8cbd2410856d00": {
+"f": "7c8cbd2410856d00.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.41,
+"t": "Protect your hands while working in the garden."
+},
+"7ce4ce45383e9a9c": {
+"f": "7ce4ce45383e9a9c.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.71,
+"t": "Anyone returning an item should be directed to the service counter."
+},
+"7d8c5fe9ab84ee1b": {
+"f": "7d8c5fe9ab84ee1b.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 5.89,
+"t": "Next question. In your opinion, what makes social media either enjoyable or diff"
+},
+"7db74b16c22d7d24": {
+"f": "7db74b16c22d7d24.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.37,
+"t": "If you spot a bird nearby, avoid sudden movements so it does not fly away."
+},
+"7e3829e51ff80d64": {
+"f": "7e3829e51ff80d64.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 14.97,
+"t": "Some people believe that the current education system needs significant changes "
+},
+"7e9ce0ad650ec84f": {
+"f": "7e9ce0ad650ec84f.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.83,
+"t": "Please water the plants with a hose."
+},
+"7f11dfdbe7bf1101": {
+"f": "7f11dfdbe7bf1101.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.43,
+"t": "Soccer matches and practice take place here."
+},
+"7f70feb216607dc1": {
+"f": "7f70feb216607dc1.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.16,
+"t": "The herb garden includes culinary and medicinal plants."
+},
+"7fa83b08e9067ca1": {
+"f": "7fa83b08e9067ca1.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.45,
+"t": "Our accessories are on display near the entrance."
+},
+"80043b24023d53b9": {
+"f": "80043b24023d53b9.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.46,
+"t": "The gymnasium is used for sports and fitness activities."
+},
+"8019ff0f0e97d43d": {
+"f": "8019ff0f0e97d43d.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.94,
+"t": "Contact the help desk if you encounter any issues."
+},
+"801c29cff0a45b2b": {
+"f": "801c29cff0a45b2b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.44,
+"t": "Enjoy your lunch at our cafe, which has outdoor seating overlooking the grounds."
+},
+"80748d6a9add8c30": {
+"f": "80748d6a9add8c30.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.92,
+"t": "The gardener will show how to trim and maintain plants."
+},
+"8082bd57d011af02": {
+"f": "8082bd57d011af02.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.28,
+"t": "Cut stems at an angle using shears."
+},
+"80df3800296016f6": {
+"f": "80df3800296016f6.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.29,
+"t": "This flyer has all our weekly deals and special discounts."
+},
+"80e7e8eac0494b99": {
+"f": "80e7e8eac0494b99.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.29,
+"t": "When sawing or using heavy equipment, wear safety glasses for protection."
+},
+"814cee7b2a32d38a": {
+"f": "814cee7b2a32d38a.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 26.28,
+"t": "I live in Beijing, the capital of my country, and the air quality here is always",
+"marks": [
+0.05,
+6.275,
+13.2,
+18.788,
+21.262
+]
+},
+"8150ad3ed510ad2a": {
+"f": "8150ad3ed510ad2a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.48,
+"t": "Use the catalog system to organize records expertly."
+},
+"8185c91ef2e5811c": {
+"f": "8185c91ef2e5811c.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.35,
+"t": "First, wet your hands to keep the clay moist."
+},
+"81d1ff8c5aace163": {
+"f": "81d1ff8c5aace163.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.18,
+"t": "Our hiking trails offer scenic routes."
+},
+"81f47e6a2ddc32e4": {
+"f": "81f47e6a2ddc32e4.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.46,
+"t": "Our cinnamon buns are soft and have a nice hint of sweetness."
+},
+"8346eff77c29a80c": {
+"f": "8346eff77c29a80c.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.67,
+"t": "The reading room is a quiet space for patrons."
+},
+"840742825f522e5e": {
+"f": "840742825f522e5e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.61,
+"t": "These very accurate ship models show how designs have changed."
+},
+"846cc476c1e8cd7e": {
+"f": "846cc476c1e8cd7e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.82,
+"t": "If you find a need for assistance in any way, please ask the help desk."
+},
+"84cc48bb360b2dbf": {
+"f": "84cc48bb360b2dbf.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 8.71,
+"t": "Great. Some people believe that remote working is the future of work and will be"
+},
+"853ca9c2f347c24c": {
+"f": "853ca9c2f347c24c.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.45,
+"t": "Wash your hands before starting the activity."
+},
+"859f4df00da21733": {
+"f": "859f4df00da21733.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.39,
+"t": "Recycle waste in the compost pile to create rich soil."
+},
+"85aa885a5e4d8f29": {
+"f": "85aa885a5e4d8f29.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.56,
+"t": "You can use the schedule planner tool to avoid time conflicts."
+},
+"85e3d56f9d2e746b": {
+"f": "85e3d56f9d2e746b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.63,
+"t": "Wildlife viewing spots are ideal for observing animals."
+},
+"870b8d28034cd928": {
+"f": "870b8d28034cd928.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.85,
+"t": "Make sure your computer is set up with your presentation."
+},
+"87115b3ccd740d97": {
+"f": "87115b3ccd740d97.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.82,
+"t": "The Union building has many events for everyone on weekday evenings."
+},
+"87f101f6aac6ee3c": {
+"f": "87f101f6aac6ee3c.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.18,
+"t": "During meditation, use a cushion to help relax and support your body."
+},
+"88b409490fbea850": {
+"f": "88b409490fbea850.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.67,
+"t": "Place the cookie dough evenly on the baking tray before baking."
+},
+"88c80ea6f42b086b": {
+"f": "88c80ea6f42b086b.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 22.7,
+"t": "Second, these events can open up more career opportunities. You never know who y",
+"marks": [
+0.05,
+3.938,
+11.012,
+17.75
+]
+},
+"890a4816a6855a3d": {
+"f": "890a4816a6855a3d.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.0,
+"t": "You can use these tools for gardening."
+},
+"891101d34b5633d6": {
+"f": "891101d34b5633d6.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.56,
+"t": "The computer lab has free Wi-Fi access."
+},
+"89500d9729782d9f": {
+"f": "89500d9729782d9f.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.18,
+"t": "Use the whiteboard to highlight key points."
+},
+"8a1070f02efbdfa1": {
+"f": "8a1070f02efbdfa1.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.94,
+"t": "Third, ensure sample trays are refilled and tidy."
+},
+"8aa5e0c8e21db20f": {
+"f": "8aa5e0c8e21db20f.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.05,
+"t": "After exercising, you can visit the smoothie bar for a healthy drink."
+},
+"8ae17600847c002f": {
+"f": "8ae17600847c002f.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.82,
+"t": "The master control panel is used to manage all studio equipment."
+},
+"8b51da1de41a3fd1": {
+"f": "8b51da1de41a3fd1.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.9,
+"t": "The cafeteria has many meal options available."
+},
+"8b74b986d648b5d9": {
+"f": "8b74b986d648b5d9.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 9.68,
+"t": "That's interesting. Some people enjoy visiting historical sites. If you were to "
+},
+"8c537749ab59653b": {
+"f": "8c537749ab59653b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.58,
+"t": "Demonstrate how to clean the brush before switching to a different color."
+},
+"8cba19c5559227a6": {
+"f": "8cba19c5559227a6.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.82,
+"t": "Student-led tours highlight what typical campus housing is like."
+},
+"8d80def7b0988fd0": {
+"f": "8d80def7b0988fd0.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.16,
+"t": "Feel free to ask questions if you want to know more about anything you've seen."
+},
+"8df61d277af5d9b0": {
+"f": "8df61d277af5d9b0.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.37,
+"t": "Brightly colored butterflies are found in this peaceful area."
+},
+"8dfeb26ba41f5811": {
+"f": "8dfeb26ba41f5811.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.09,
+"t": "Get feedback from specialists on how to write your resume."
+},
+"8e7a324e7dda83a2": {
+"f": "8e7a324e7dda83a2.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.16,
+"t": "These stationary bikes can help to improve your endurance."
+},
+"8eb3820491f17894": {
+"f": "8eb3820491f17894.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 30.58,
+"t": "For example, my sister is studying at a top university, which gives her a great ",
+"marks": [
+0.05,
+7.763,
+16.1,
+20.562,
+24.413
+]
+},
+"8ee762f92a1e6e4f": {
+"f": "8ee762f92a1e6e4f.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.61,
+"t": "Check the front wheel carefully."
+},
+"8f6d4b995908084b": {
+"f": "8f6d4b995908084b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.54,
+"t": "For your records, print out a list of your classes or e-mail a copy to yourself."
+},
+"8f99f4be855100a9": {
+"f": "8f99f4be855100a9.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.56,
+"t": "If the paint looks too dark, have them rinse the brush and try again."
+},
+"8fa209c5321b2728": {
+"f": "8fa209c5321b2728.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.86,
+"t": "For more details, speak with an agent at the desk."
+},
+"901d2c82080bfcda": {
+"f": "901d2c82080bfcda.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.43,
+"t": "Some packages include transportation and guided tours."
+},
+"91186f684fdfecf8": {
+"f": "91186f684fdfecf8.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 15.03,
+"t": "Thanks for sharing, and now for the last question. Some experts believe that per"
+},
+"912f770f134c43e3": {
+"f": "912f770f134c43e3.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 14.44,
+"t": "Thanks for speaking with me. I'd like to talk with you about art and music. Do y"
+},
+"9131723a6a112484": {
+"f": "9131723a6a112484.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.03,
+"t": "Tours are given daily every hour, but you need to sign up one day prior."
+},
+"91723e9dfa9d629f": {
+"f": "91723e9dfa9d629f.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 18.94,
+"t": "First, setting goals gives you a clear direction. Without goals, you might feel ",
+"marks": [
+0.05,
+3.2,
+8.925,
+16.1
+]
+},
+"91e1a4ac22f9090c": {
+"f": "91e1a4ac22f9090c.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 6.26,
+"t": "What kinds of things do you think can lead people to feel unhappy in their work?"
+},
+"91f30c4b004fda18": {
+"f": "91f30c4b004fda18.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 12.29,
+"t": "Thank you. Can you describe one or two steps your community or neighborhood take"
+},
+"921cd3254c0934d9": {
+"f": "921cd3254c0934d9.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.31,
+"t": "Finally, direct any product questions to the senior staff."
+},
+"92402eaf62e662e5": {
+"f": "92402eaf62e662e5.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.56,
+"t": "Use the measuring tape to mark accurate cutting lines on wood."
+},
+"9243a65b2d5bddc4": {
+"f": "9243a65b2d5bddc4.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.24,
+"t": "Explore the shopping district for unique stores and cafes."
+},
+"929da92696533974": {
+"f": "929da92696533974.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.46,
+"t": "You can also access the scanners in this corner free of charge."
+},
+"92d15d4914bb4b03": {
+"f": "92d15d4914bb4b03.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.03,
+"t": "Add nutrients to the flower bed dirt."
+},
+"92ebbce3aab5bef5": {
+"f": "92ebbce3aab5bef5.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 19.42,
+"t": "First, it's a great way to pick up useful information. At these events, you can ",
+"marks": [
+0.05,
+3.212,
+11.95
+]
+},
+"92feae1b3b6f5123": {
+"f": "92feae1b3b6f5123.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.77,
+"t": "You can ask about flights, hotels, and tour plans."
+},
+"947bd2fbc973cf73": {
+"f": "947bd2fbc973cf73.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.31,
+"t": "Our photography exhibit features work by student artists."
+},
+"95516802f4ffcf6a": {
+"f": "95516802f4ffcf6a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.01,
+"t": "Add berries for color and vitamins."
+},
+"956e7726c45e1abc": {
+"f": "956e7726c45e1abc.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.39,
+"t": "Get a phone case for free if you purchase a smartphone from us."
+},
+"9588daf9d795bf0f": {
+"f": "9588daf9d795bf0f.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 10.43,
+"t": "Some people think art and music can be powerful ways to communicate emotions and"
+},
+"964e7dbaa148a392": {
+"f": "964e7dbaa148a392.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.45,
+"t": "Some older style boats use steam for power."
+},
+"96e60e50a75f73f7": {
+"f": "96e60e50a75f73f7.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 22.01,
+"t": "First, recycling lets us turn old products into new ones instead of making every",
+"marks": [
+0.05,
+6.875,
+13.9
+]
+},
+"96f67463b1b6c78a": {
+"f": "96f67463b1b6c78a.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 97.29,
+"t": "Listen to a talk in a social science class. One of the most fascinating aspects "
+},
+"96fb9407ad72ad96": {
+"f": "96fb9407ad72ad96.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 24.24,
+"t": "I prefer e-books because they're just way more convenient. I can download dozens",
+"marks": [
+0.05,
+3.275,
+10.312,
+15.213
+]
+},
+"973899a4946afb39": {
+"f": "973899a4946afb39.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.07,
+"t": "Review all your selected courses before making any final decisions."
+},
+"97562b75f569d638": {
+"f": "97562b75f569d638.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.57,
+"t": "Though the campus is large, the printed map includes every session and location."
+},
+"9791a408410190fc": {
+"f": "9791a408410190fc.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.17,
+"t": "For nonfiction books and novels about ships, be sure to visit the gift shop."
+},
+"97cec700ae319171": {
+"f": "97cec700ae319171.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 96.87,
+"t": "Listen to a talk in an archaeology class. Often when we think of mummies, we thi"
+},
+"98413c82a0220e0a": {
+"f": "98413c82a0220e0a.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 19.01,
+"t": "First, setting goals gives you a clear direction. Without goals, you might feel ",
+"marks": [
+0.05,
+3.388,
+9.2,
+16.012
+]
+},
+"98a74bdb2bc88044": {
+"f": "98a74bdb2bc88044.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.67,
+"t": "We have many interesting store events that we recommend you attend."
+},
+"98f4253b11c251da": {
+"f": "98f4253b11c251da.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.27,
+"t": "Select from your contact list to add recipients to your note."
+},
+"99066c38eba9aaaf": {
+"f": "99066c38eba9aaaf.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.33,
+"t": "You will learn to use your saw in our classes."
+},
+"99084450351ade71": {
+"f": "99084450351ade71.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 15.26,
+"t": "In my household, we have a few simple recycling habits. First, we keep three sep",
+"marks": [
+0.05,
+3.888,
+11.338
+]
+},
+"99a8b48da13bda60": {
+"f": "99a8b48da13bda60.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 15.05,
+"t": "First, it helps me relax. When I study or read, I like to put on piano music by ",
+"marks": [
+0.05,
+2.212,
+8.363
+]
+},
+"9a07cbe327febd19": {
+"f": "9a07cbe327febd19.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.01,
+"t": "You can use treadmills or bikes to improve endurance."
+},
+"9a9a8e3c5f6f2cb0": {
+"f": "9a9a8e3c5f6f2cb0.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.35,
+"t": "Check to make sure the WiFi connection is stable and secure."
+},
+"9b88cbcdd82c45ad": {
+"f": "9b88cbcdd82c45ad.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 15.9,
+"t": "Thank you for joining this research project. I'd like to ask you some questions "
+},
+"9ba1dce9da52a2cd": {
+"f": "9ba1dce9da52a2cd.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.42,
+"t": "If long term storage is needed, use the special storage boxes over here."
+},
+"9bb81d824b95434b": {
+"f": "9bb81d824b95434b.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 5.45,
+"t": "Can you describe a job that either you or one of your friends has had? What kind"
+},
+"9be530a6dd201208": {
+"f": "9be530a6dd201208.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.18,
+"t": "Visit the cafe for a tasty refreshment during your tour."
+},
+"9cf7bb664974af55": {
+"f": "9cf7bb664974af55.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.29,
+"t": "You can leave your belongings in the coat check room free of charge."
+},
+"9d5e7fc90d3dea9a": {
+"f": "9d5e7fc90d3dea9a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.26,
+"t": "Free WiFi is available for campus visitors as well as students."
+},
+"9d85246b7c852556": {
+"f": "9d85246b7c852556.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.22,
+"t": "Personal trainers are available for individual guidance."
+},
+"9da96aefef301d17": {
+"f": "9da96aefef301d17.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.29,
+"t": "Before you leave, check the gym floor plan for specific areas and equipment."
+},
+"9dc07631e9ec4971": {
+"f": "9dc07631e9ec4971.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.67,
+"t": "Begin by placing the taller flowers in the center."
+},
+"9e5676caf4d1a90e": {
+"f": "9e5676caf4d1a90e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.37,
+"t": "The gift shop has unique souvenirs for affordable prices."
+},
+"9e68264667f4133f": {
+"f": "9e68264667f4133f.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.99,
+"t": "If you are looking for exciting and colorful marine life, visit the coral reef e"
+},
+"9ea5e85da25f92e6": {
+"f": "9ea5e85da25f92e6.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 100.47,
+"t": "Listen to a talk in a psychology class. For your group assignment next week, I'v"
+},
+"a01c5c0da38765f2": {
+"f": "a01c5c0da38765f2.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.26,
+"t": "Spread the dough so the cookies bake evenly."
+},
+"a048644c4fc972c7": {
+"f": "a048644c4fc972c7.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.04,
+"t": "Download materials to read offline."
+},
+"a1c2e266797c303e": {
+"f": "a1c2e266797c303e.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 21.5,
+"t": "First, recycling lets us turn old products into new ones instead of making every",
+"marks": [
+0.05,
+6.8,
+13.5
+]
+},
+"a22ca3ea304ea8ae": {
+"f": "a22ca3ea304ea8ae.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.41,
+"t": "Keep a reusable grocery bag for frequent shopping trips."
+},
+"a242a3d1c414e89f": {
+"f": "a242a3d1c414e89f.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.63,
+"t": "Enjoy our smoothie bar and sample nutritious drinks and snacks."
+},
+"a394e8ed402c9ead": {
+"f": "a394e8ed402c9ead.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.18,
+"t": "You should trim any brown leaves every week as this will help to promote growth."
+},
+"a3a3187fc5c87f53": {
+"f": "a3a3187fc5c87f53.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.79,
+"t": "Dairy products include milk, cheese, and yogurt."
+},
+"a3c7f7c40275bbb1": {
+"f": "a3c7f7c40275bbb1.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 5.27,
+"t": "Second, always inform customers that our bread is freshly baked on-site each mor"
+},
+"a3cdaf4791cee338": {
+"f": "a3cdaf4791cee338.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.33,
+"t": "Rain showers are predicted for the evening."
+},
+"a3df76274972330b": {
+"f": "a3df76274972330b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.71,
+"t": "Wear proper footwear to keep from slipping while exploring outdoors."
+},
+"a41b1f17c58cd84e": {
+"f": "a41b1f17c58cd84e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.5,
+"t": "Keep your head covered to protect yourself from the sun on your walk."
+},
+"a41fc0c8c75a6dc4": {
+"f": "a41fc0c8c75a6dc4.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.23,
+"t": "Always inspect the entire bike carefully before riding it for safety."
+},
+"a44da08b462a19cc": {
+"f": "a44da08b462a19cc.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.39,
+"t": "Personal trainers are available for individual guidance for a small price."
+},
+"a4780b6122a96591": {
+"f": "a4780b6122a96591.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.86,
+"t": "The scanner converts documents into digital files."
+},
+"a48cb211eebfc3b5": {
+"f": "a48cb211eebfc3b5.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.12,
+"t": "Use the map to find out a specific event or to help you prioritize."
+},
+"a4a5b5e2df942c0b": {
+"f": "a4a5b5e2df942c0b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.31,
+"t": "This space houses animals from Africa."
+},
+"a54c0074f0c137e7": {
+"f": "a54c0074f0c137e7.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.09,
+"t": "This area shows early sailing ships."
+},
+"a58922a116c354f1": {
+"f": "a58922a116c354f1.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.8,
+"t": "Guides lead nature walks, highlighting native species and protected habitats."
+},
+"a58d239bf6923f3b": {
+"f": "a58d239bf6923f3b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.35,
+"t": "Recommend guided tours that highlight the local culture."
+},
+"a6228a66d7c3bb3a": {
+"f": "a6228a66d7c3bb3a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.41,
+"t": "You can start here to scan your library card."
+},
+"a688f4644608e677": {
+"f": "a688f4644608e677.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.69,
+"t": "If you are looking for other specific locations and services, please use our gui"
+},
+"a6a65931b96bdaf7": {
+"f": "a6a65931b96bdaf7.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 7.57,
+"t": "Tell me about a time when you might have felt overwhelmed by work or personal re"
+},
+"a6cbe1dcfdd03ee2": {
+"f": "a6cbe1dcfdd03ee2.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 10.06,
+"t": "Thanks in advance for your time today. I'd like to ask you some questions about "
+},
+"a6e8686bd495f833": {
+"f": "a6e8686bd495f833.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.54,
+"t": "Maintain a friendly attitude when serving guests in the line."
+},
+"a748e311742d3471": {
+"f": "a748e311742d3471.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 28.27,
+"t": "Electronic devices are amazing inventions, because they give everyone instant ac",
+"marks": [
+0.05,
+8.113,
+15.15,
+22.212
+]
+},
+"a77871376677553b": {
+"f": "a77871376677553b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.18,
+"t": "Our cafe offers coffee, tea and a variety of sandwiches and treats."
+},
+"a7b4ebc1c490926f": {
+"f": "a7b4ebc1c490926f.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.39,
+"t": "Measure each piece carefully before you cut."
+},
+"a8288ad2c3957874": {
+"f": "a8288ad2c3957874.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.2,
+"t": "The children's section has books and activities for kids."
+},
+"a840cda49ec7617b": {
+"f": "a840cda49ec7617b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.07,
+"t": "After watering the plants, store the hose properly so no one will trip on it."
+},
+"a847ef67de30bb89": {
+"f": "a847ef67de30bb89.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.31,
+"t": "You can choose your own colors and materials."
+},
+"a84e4ce1cd57e557": {
+"f": "a84e4ce1cd57e557.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.52,
+"t": "The online gradebook shows your scores for all class assignments."
+},
+"a860f7fd8e8890a8": {
+"f": "a860f7fd8e8890a8.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.12,
+"t": "If you are unsure where to direct people, refer to this floor plan of the store."
+},
+"a86447283fa23334": {
+"f": "a86447283fa23334.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.33,
+"t": "Access scholarly articles through the research databases."
+},
+"a86c761fb60c6c97": {
+"f": "a86c761fb60c6c97.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 18.82,
+"t": "Second, it opens my mind and makes me more tolerant. When I become friends with ",
+"marks": [
+0.05,
+3.788,
+11.787
+]
+},
+"a90b4b26ebeab3cb": {
+"f": "a90b4b26ebeab3cb.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.29,
+"t": "For a detailed layout of other amazing exhibits at the zoo, use the map."
+},
+"a92dc535791bc3bf": {
+"f": "a92dc535791bc3bf.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.18,
+"t": "If you need to record with no outside noise, you should use the soundproof room."
+},
+"a939bc275abb5128": {
+"f": "a939bc275abb5128.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 6.48,
+"t": "Tell me about a school project or activity you participated in. What made that p"
+},
+"a996b2fd64f81c7c": {
+"f": "a996b2fd64f81c7c.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.11,
+"t": "Check the map for specific collections."
+},
+"aa19c53c1600d48b": {
+"f": "aa19c53c1600d48b.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 4.32,
+"t": "Can you describe a typical day's events for you and how you organize your time?"
+},
+"aa3f4b8ab4411630": {
+"f": "aa3f4b8ab4411630.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.05,
+"t": "We hope everyone will ensure that books are returned on time."
+},
+"aa46b5d5c85d78ad": {
+"f": "aa46b5d5c85d78ad.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 13.19,
+"t": "Some people believe that effective recycling programs are crucial for reducing p"
+},
+"aa65da3e53d9927f": {
+"f": "aa65da3e53d9927f.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.24,
+"t": "Start painting at the top of the wall and work steadily downward."
+},
+"aab902de8f5e00b5": {
+"f": "aab902de8f5e00b5.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.01,
+"t": "Non-recyclable materials must go into the trash."
+},
+"aabdc3a891c37f91": {
+"f": "aabdc3a891c37f91.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 18.79,
+"t": "First, I try to get all kinds of nutrients in my daily meals, which means I don'",
+"marks": [
+0.05,
+6.525,
+14.6
+]
+},
+"ab51a64b1612e18f": {
+"f": "ab51a64b1612e18f.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.46,
+"t": "To be safe, remember to log out to keep your electronic mail secure in our syste"
+},
+"ab55db6c7979d41b": {
+"f": "ab55db6c7979d41b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.97,
+"t": "Staff members can help with seating questions and accessibility needs."
+},
+"ab78e5d967a97616": {
+"f": "ab78e5d967a97616.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.61,
+"t": "Ask the customer if they want sugar or honey before adding any."
+},
+"abc07458fe83e74c": {
+"f": "abc07458fe83e74c.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 18.6,
+"t": "Second, goals keep you motivated. When you hit a small goal, you get a real sens",
+"marks": [
+0.05,
+2.888,
+10.812
+]
+},
+"abdb2c456779435d": {
+"f": "abdb2c456779435d.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.22,
+"t": "Use a smaller brush to add fine details to the picture."
+},
+"abf60cd51995bfbd": {
+"f": "abf60cd51995bfbd.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.6,
+"t": "Vegetable scraps can go in the freezer for soup."
+},
+"ac23fd8a919fdc28": {
+"f": "ac23fd8a919fdc28.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 96.88,
+"t": "Listen to an art history class. When I show students a small bowl by the Native "
+},
+"acae53fb8114fb83": {
+"f": "acae53fb8114fb83.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.16,
+"t": "The jellyfish exhibit features mesmerizing displays."
+},
+"acf71da30b13e3f5": {
+"f": "acf71da30b13e3f5.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.94,
+"t": "The library books are located here."
+},
+"ad0ab912952a160b": {
+"f": "ad0ab912952a160b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.67,
+"t": "Locker rooms contain storage bins and changing facilities."
+},
+"ad3974782870cc90": {
+"f": "ad3974782870cc90.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.37,
+"t": "Films are shown daily in the screening rooms."
+},
+"ad8ec822769a000e": {
+"f": "ad8ec822769a000e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.94,
+"t": "Select compose to write your email."
+},
+"add416941669cc90": {
+"f": "add416941669cc90.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.75,
+"t": "Slowly add milk until you achieve the desired consistency."
+},
+"ae48051115ddfe77": {
+"f": "ae48051115ddfe77.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.82,
+"t": "To attach the roof, hammer the nails in gently so the wood doesn't split or crac"
+},
+"af2d0163ebceae44": {
+"f": "af2d0163ebceae44.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.01,
+"t": "Carefully chop the salad ingredients."
+},
+"af30a5a1c11296f7": {
+"f": "af30a5a1c11296f7.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.37,
+"t": "Pour yourself a glass of milk, and enjoy warm cookies fresh out of the oven."
+},
+"af87e1a50beebbfa": {
+"f": "af87e1a50beebbfa.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.09,
+"t": "Guided tours and educational programs are available by request."
+},
+"b000158a767fe024": {
+"f": "b000158a767fe024.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.56,
+"t": "Let me explain how trade routes shaped global shipping over time."
+},
+"b000d3dabfd836aa": {
+"f": "b000d3dabfd836aa.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.13,
+"t": "Bring your purchases to the cash register."
+},
+"b003c1a6f3b4cae9": {
+"f": "b003c1a6f3b4cae9.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.05,
+"t": "If you need to relax for a moment, there are places to sit and take a break."
+},
+"b071e382ffd1aa0f": {
+"f": "b071e382ffd1aa0f.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 8.67,
+"t": "Can you tell me what types of items you usually buy when you go grocery shopping"
+},
+"b08ab0f6f6d785b1": {
+"f": "b08ab0f6f6d785b1.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.23,
+"t": "The greenhouse is where we grow seedlings."
+},
+"b0926e7b69c9d278": {
+"f": "b0926e7b69c9d278.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.2,
+"t": "Please do not bring food from the cafe to other places."
+},
+"b0ac95c815222676": {
+"f": "b0ac95c815222676.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.89,
+"t": "You will be using the center of the wheel."
+},
+"b0d3e155087d6d00": {
+"f": "b0d3e155087d6d00.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.94,
+"t": "We have apple and blueberry muffins."
+},
+"b0e820fd505c045e": {
+"f": "b0e820fd505c045e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.88,
+"t": "You can select your section and seat."
+},
+"b102dcb8fa8286b3": {
+"f": "b102dcb8fa8286b3.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 18.4,
+"t": "Interesting. Some people believe that public parks play a crucial role in promot"
+},
+"b11e7da58b4d9537": {
+"f": "b11e7da58b4d9537.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.07,
+"t": "Always measure ingredients carefully."
+},
+"b169ca9e66b099e7": {
+"f": "b169ca9e66b099e7.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.97,
+"t": "To protect the birdhouse from weather, seal it well so it will last for years."
+},
+"b192b46dbdf2df34": {
+"f": "b192b46dbdf2df34.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.38,
+"t": "The research help desk is near the entrance."
+},
+"b1c1553c3315ccc8": {
+"f": "b1c1553c3315ccc8.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.76,
+"t": "Set the camera to record video."
+},
+"b1e22edcf17b86c1": {
+"f": "b1e22edcf17b86c1.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 20.06,
+"t": "I'm just a student without a regular income, so I really have to watch my spendi",
+"marks": [
+0.05,
+5.475,
+8.1,
+12.575
+]
+},
+"b236e858cf684bf2": {
+"f": "b236e858cf684bf2.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.8,
+"t": "Use safe lifting methods whenever you move large garden items."
+},
+"b3358b68a910d87b": {
+"f": "b3358b68a910d87b.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 15.24,
+"t": "Another way is to use a money app like Mint. Personally, I like this one better,",
+"marks": [
+0.05,
+2.825,
+7.225,
+11.988
+]
+},
+"b34ff40ddf5a6170": {
+"f": "b34ff40ddf5a6170.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.77,
+"t": "Tighten the bolts with the right tool."
+},
+"b35392b7a4beb0ae": {
+"f": "b35392b7a4beb0ae.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.27,
+"t": "For additional information, read the wall labels next to each piece of art."
+},
+"b3598a22598f02dd": {
+"f": "b3598a22598f02dd.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 6.25,
+"t": "First, do you regularly recycle items such as paper, plastic, and glass? Why or "
+},
+"b3ae8a94c0ba4541": {
+"f": "b3ae8a94c0ba4541.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.97,
+"t": "Use the pump to inflate the tire to the correct pressure."
+},
+"b50cea4f3e69cd19": {
+"f": "b50cea4f3e69cd19.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.33,
+"t": "The park is ideal for family picnics."
+},
+"b57faf111efcd769": {
+"f": "b57faf111efcd769.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.88,
+"t": "Print with various paper sizes."
+},
+"b5a2b4d515d53434": {
+"f": "b5a2b4d515d53434.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 4.32,
+"t": "First, if you had the chance to spend more time outdoors, what would you want to"
+},
+"b5fd9ebc2b481453": {
+"f": "b5fd9ebc2b481453.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.45,
+"t": "Check the paper tray supply before you start."
+},
+"b684cfdcdfd82fc6": {
+"f": "b684cfdcdfd82fc6.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.43,
+"t": "Suggest flights that match their traveling times."
+},
+"b71afedd5d0a542e": {
+"f": "b71afedd5d0a542e.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 11.59,
+"t": "Outdoor activities like hiking, cycling, and rowing a boat are really popular wh",
+"marks": [
+0.05,
+5.875
+]
+},
+"b7a9e71e7b2724ff": {
+"f": "b7a9e71e7b2724ff.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.23,
+"t": "Friendly staff are ready to answer any questions you might have."
+},
+"b7d5b91bf8c318dc": {
+"f": "b7d5b91bf8c318dc.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.9,
+"t": "Visitors should enter through the front."
+},
+"b7dcdd886331b9a9": {
+"f": "b7dcdd886331b9a9.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 28.22,
+"t": "Giving kids electronic devices can be like opening Pandora's box. Kids aren't ma",
+"marks": [
+0.05,
+4.312,
+13.012,
+21.7
+]
+},
+"b7fd839b21d32806": {
+"f": "b7fd839b21d32806.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.69,
+"t": "Remember that practice is key to mastering pottery, so keep at it."
+},
+"b819c481314974e5": {
+"f": "b819c481314974e5.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.41,
+"t": "Note details to help identify the bird."
+},
+"b81cfe562881702a": {
+"f": "b81cfe562881702a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.2,
+"t": "Try different cuisines from around the world."
+},
+"b83349855364b150": {
+"f": "b83349855364b150.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 19.06,
+"t": "First, countries are more connected than ever these days. Something that happens",
+"marks": [
+0.05,
+3.763,
+11.088
+]
+},
+"b9efed5c6634724d": {
+"f": "b9efed5c6634724d.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.07,
+"t": "There are cashiers at the checkout counters near the exit."
+},
+"ba269071b411fddd": {
+"f": "ba269071b411fddd.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.58,
+"t": "A wide variety of paint colors are available."
+},
+"ba3b6e3e10373e2e": {
+"f": "ba3b6e3e10373e2e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.03,
+"t": "We value customer feedback. So please consider leaving a store review."
+},
+"ba3faaeb57957624": {
+"f": "ba3faaeb57957624.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 18.43,
+"t": "Second, it opens my mind and makes me more tolerant. When I become friends with ",
+"marks": [
+0.05,
+3.95,
+11.537
+]
+},
+"ba4aefbe4866ce89": {
+"f": "ba4aefbe4866ce89.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.86,
+"t": "Milk, cream and sugar are available at this station."
+},
+"baf2df6696a84df5": {
+"f": "baf2df6696a84df5.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.35,
+"t": "Free refreshments are available all day."
+},
+"bb0488bf14092dd3": {
+"f": "bb0488bf14092dd3.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.27,
+"t": "The fax machine can send pages quickly over phone lines."
+},
+"bb099ae0a912aca0": {
+"f": "bb099ae0a912aca0.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.82,
+"t": "Tie a strong knot at back to firmly secure your work."
+},
+"bb13c5c303284e03": {
+"f": "bb13c5c303284e03.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.26,
+"t": "Remember to clean each machine after use."
+},
+"bc1987220c833154": {
+"f": "bc1987220c833154.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.77,
+"t": "Mix two or more paints to create additional colors."
+},
+"bc3dfe6398e69679": {
+"f": "bc3dfe6398e69679.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.99,
+"t": "Each computer has access to the university network."
+},
+"bc765fb46fd6a9bb": {
+"f": "bc765fb46fd6a9bb.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.92,
+"t": "Use the pump to fill the tire with enough air pressure."
+},
+"bea0a25dcbd69e5e": {
+"f": "bea0a25dcbd69e5e.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 32.28,
+"t": "My teacher always says that history is a mirror. When we talk about how AI is af",
+"marks": [
+0.05,
+3.263,
+9.275,
+13.75,
+23.075,
+28.863
+]
+},
+"bea7b6d2f4fb997c": {
+"f": "bea7b6d2f4fb997c.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.61,
+"t": "You should monitor your email closely for messages from employers."
+},
+"bf65074dd8aa1683": {
+"f": "bf65074dd8aa1683.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.18,
+"t": "Take time to review your notes thoroughly so you'll feel confident and prepared."
+},
+"bfe88e7637b38584": {
+"f": "bfe88e7637b38584.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.05,
+"t": "Newly released books are displayed near the window section."
+},
+"c00331f554fe5e31": {
+"f": "c00331f554fe5e31.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.58,
+"t": "The reference desk can provide assistance for research projects."
+},
+"c042f9130bfc87fd": {
+"f": "c042f9130bfc87fd.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.18,
+"t": "Welcome to the university music hall."
+},
+"c06791bac3447f28": {
+"f": "c06791bac3447f28.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 9.37,
+"t": "Some people believe that working for a large company offers more advantages than"
+},
+"c11b878792c5815e": {
+"f": "c11b878792c5815e.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 19.82,
+"t": "Second, renewable energy will never run out. Fossil fuels like coal and oil are ",
+"marks": [
+0.05,
+3.075,
+7.963,
+11.275
+]
+},
+"c17252b2848b2b82": {
+"f": "c17252b2848b2b82.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.35,
+"t": "Use citation tools to format your references correctly."
+},
+"c1741e61c8591db9": {
+"f": "c1741e61c8591db9.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.95,
+"t": "Customers may need help in many sections, so move around the store to assist as "
+},
+"c1fd5a39e96f7163": {
+"f": "c1fd5a39e96f7163.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.56,
+"t": "Welcome to our campus tour."
+},
+"c206aaaf9c282b93": {
+"f": "c206aaaf9c282b93.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 15.0,
+"t": "Second, it's good for the environment, because it cuts down on trash. When old p",
+"marks": [
+0.05,
+3.888,
+9.162
+]
+},
+"c24addab0cfdb29f": {
+"f": "c24addab0cfdb29f.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.77,
+"t": "Use a drop cloth on the floor to prevent stains."
+},
+"c3d1a7b854ee1e50": {
+"f": "c3d1a7b854ee1e50.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.9,
+"t": "Use separate utensils for each dish during service."
+},
+"c4595c5c338883c5": {
+"f": "c4595c5c338883c5.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.61,
+"t": "All devices are located in the office for easy use by those who need them."
+},
+"c55381aaac2dc2d2": {
+"f": "c55381aaac2dc2d2.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.29,
+"t": "Guided tours and educational sessions are available."
+},
+"c55539948d33f8e6": {
+"f": "c55539948d33f8e6.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 9.09,
+"t": "Tell me a little about the technology you used during your childhood education. "
+},
+"c56553c1e9854efc": {
+"f": "c56553c1e9854efc.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.01,
+"t": "Today we will discuss how internships can help students."
+},
+"c60528d7e09fd888": {
+"f": "c60528d7e09fd888.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.98,
+"t": "Find a good place to roll out your mat."
+},
+"c625ab54c016305a": {
+"f": "c625ab54c016305a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.97,
+"t": "The public computers are in the corner."
+},
+"c62be5db38f4ad24": {
+"f": "c62be5db38f4ad24.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.07,
+"t": "We have a weights area for strength training."
+},
+"c6eeecc4faea667f": {
+"f": "c6eeecc4faea667f.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.44,
+"t": "If you need help getting around, check the map for specific areas and facilities"
+},
+"c6fbe94bbba9f1bd": {
+"f": "c6fbe94bbba9f1bd.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.95,
+"t": "Put any leftovers in a food container and place in the fridge for later."
+},
+"c7989438c481a11c": {
+"f": "c7989438c481a11c.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.78,
+"t": "You can return unused products for a full refund within one week of purchase."
+},
+"c800e15715ffcc24": {
+"f": "c800e15715ffcc24.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.29,
+"t": "The art studio offers classes and workshops every day."
+},
+"c80a4948ec4f7824": {
+"f": "c80a4948ec4f7824.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 14.52,
+"t": "Another way is to use a money app like Mint. Personally, I like this one better,",
+"marks": [
+0.05,
+2.638,
+6.987,
+11.5
+]
+},
+"c894e05c7595814f": {
+"f": "c894e05c7595814f.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 10.06,
+"t": "Some people believe that regularly engaging in leisure activities is important f"
+},
+"c8bcd31c71589fb8": {
+"f": "c8bcd31c71589fb8.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.09,
+"t": "Water the trees daily to help them grow."
+},
+"c9057e3558e7334d": {
+"f": "c9057e3558e7334d.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.45,
+"t": "Always wear gloves when handling sharp tools."
+},
+"c95f59b5aed9b6b6": {
+"f": "c95f59b5aed9b6b6.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.03,
+"t": "The back aisle is where you can find the frozen food section."
+},
+"c98f4b11a9dd92f2": {
+"f": "c98f4b11a9dd92f2.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.41,
+"t": "There are habitats for fish, reptiles and many other pets."
+},
+"c9c166e08b6130e3": {
+"f": "c9c166e08b6130e3.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.09,
+"t": "Slowly add the milk until the cup is about halfway full."
+},
+"caf23089c951ea07": {
+"f": "caf23089c951ea07.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.2,
+"t": "You can pay at the payment kiosk if you prefer that method."
+},
+"cb43f018ad203dd1": {
+"f": "cb43f018ad203dd1.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 26.38,
+"t": "I'm a student with endless things to get done — assignments, papers, and TOEFL p",
+"marks": [
+0.05,
+5.213,
+7.625,
+15.5,
+20.95
+]
+},
+"cb7b5f8fe12d7d13": {
+"f": "cb7b5f8fe12d7d13.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.86,
+"t": "The tour begins at the main entrance."
+},
+"cb898ed54ae46c55": {
+"f": "cb898ed54ae46c55.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 17.78,
+"t": "Outdoor activities, especially exercising in parks or out in nature, are a great",
+"marks": [
+0.05,
+11.787,
+14.713
+]
+},
+"cbab37bdd44f4c9e": {
+"f": "cbab37bdd44f4c9e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.54,
+"t": "Extra paper is stored beside the printer for quick refills."
+},
+"cc754d63b9e76a8e": {
+"f": "cc754d63b9e76a8e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.6,
+"t": "Place the tools back after finishing the repair."
+},
+"cc9383f11513d477": {
+"f": "cc9383f11513d477.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.37,
+"t": "You should bring a water bottle to stay hydrated during workouts."
+},
+"cd01f2c7ab26e49c": {
+"f": "cd01f2c7ab26e49c.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 8.99,
+"t": "OK, last question. Do you think outdoor spaces should be free for everyone to us"
+},
+"cd973bac2c87d96d": {
+"f": "cd973bac2c87d96d.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.95,
+"t": "Some students find internships helpful for exploring career interests."
+},
+"cda353c255e0ec4a": {
+"f": "cda353c255e0ec4a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.43,
+"t": "Many interns assist teams with small tasks or projects."
+},
+"cdb6b605c2aa66f7": {
+"f": "cdb6b605c2aa66f7.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.33,
+"t": "Once everything is complete, be sure to download your registration summary."
+},
+"cde08f953e1fe40d": {
+"f": "cde08f953e1fe40d.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.31,
+"t": "Insert the tray and bake until the cookie edges are golden."
+},
+"ce0f3f1bc4f10d29": {
+"f": "ce0f3f1bc4f10d29.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 6.95,
+"t": "Once the first layer is completely dry, they can add details using a smaller bru"
+},
+"ce2be20310dea1a3": {
+"f": "ce2be20310dea1a3.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.71,
+"t": "Make sure the chain moves smoothly without making unusual noise."
+},
+"ce5160f05bcd41d8": {
+"f": "ce5160f05bcd41d8.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.99,
+"t": "Next door you will see the library."
+},
+"ceb21167e21d84b3": {
+"f": "ceb21167e21d84b3.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.69,
+"t": "If you have any questions after the tour, visit the information booth."
+},
+"cf541499c1dbbf00": {
+"f": "cf541499c1dbbf00.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 103.8,
+"t": "Listen to a talk in an anthropology class. Human societies can be very different"
+},
+"cf75549faf69a7f7": {
+"f": "cf75549faf69a7f7.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.39,
+"t": "Flooring includes tile, wood and carpet."
+},
+"cf965fc89566fb46": {
+"f": "cf965fc89566fb46.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.2,
+"t": "First, help the children wet their paper with a clean brush."
+},
+"cfccb17e185edc63": {
+"f": "cfccb17e185edc63.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 15.26,
+"t": "First, it helps protect the environment. Unlike coal or oil, renewable energy li",
+"marks": [
+0.05,
+2.388,
+11.012
+]
+},
+"cfd1f642776267e4": {
+"f": "cfd1f642776267e4.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 94.36,
+"t": "Listen to a talk on an archaeology podcast. Throughout the years, archaeologists"
+},
+"cff018c4f1e0b133": {
+"f": "cff018c4f1e0b133.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 7.35,
+"t": "Great, that's helpful. What challenges or difficulties do you face when trying t"
+},
+"d01ce441ca3976cc": {
+"f": "d01ce441ca3976cc.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 20.59,
+"t": "This helps us develop critical and independent thinking, and it lets us look at ",
+"marks": [
+0.05,
+6.7,
+14.6
+]
+},
+"d03bc52d922557cd": {
+"f": "d03bc52d922557cd.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 5.92,
+"t": "First, do you usually spend your leisure or free time indoors or outdoors? Tell "
+},
+"d0a0bad39e37ff4d": {
+"f": "d0a0bad39e37ff4d.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.27,
+"t": "Reptiles are now located next to the large pavilion."
+},
+"d0b68f3014665a63": {
+"f": "d0b68f3014665a63.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 7.68,
+"t": "All right. Please describe a project or an assignment during your studies that y"
+},
+"d0bb1a0ef1ea1e17": {
+"f": "d0bb1a0ef1ea1e17.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 10.1,
+"t": "Interesting. If you had the chance to participate in an ecological or nature-bas"
+},
+"d0c1b731ee727c5e": {
+"f": "d0c1b731ee727c5e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.33,
+"t": "The cafe offers refreshments and snacks."
+},
+"d12e5c118ade3ba2": {
+"f": "d12e5c118ade3ba2.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.2,
+"t": "For more information, park maps and schedules are available at the entrance."
+},
+"d1753c54e8dd24f5": {
+"f": "d1753c54e8dd24f5.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.01,
+"t": "If you need time off, speak to your supervisor so your shift can be covered."
+},
+"d1f8399fb02a7940": {
+"f": "d1f8399fb02a7940.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.39,
+"t": "Workshops which include advanced searching techniques are offered by librarians."
+},
+"d261f9a4ff5b07f7": {
+"f": "d261f9a4ff5b07f7.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 5.38,
+"t": "To explore locations, trail paths and key features, you can download the map for"
+},
+"d2799b4fd42812a9": {
+"f": "d2799b4fd42812a9.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.83,
+"t": "Position the microphone for clear audio capture."
+},
+"d3296ebc35ef769e": {
+"f": "d3296ebc35ef769e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.15,
+"t": "You can start with a warm-up on the treadmill."
+},
+"d37d9f29bd26a675": {
+"f": "d37d9f29bd26a675.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.68,
+"t": "Welcome to our campus bakery."
+},
+"d3a3e0139df99cd4": {
+"f": "d3a3e0139df99cd4.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.57,
+"t": "Should you have questions about maps or event times, there are staff that can as"
+},
+"d3fdcff275977352": {
+"f": "d3fdcff275977352.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.29,
+"t": "Guided city tours can provide detailed information about each landmark."
+},
+"d4830ecee44af41d": {
+"f": "d4830ecee44af41d.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.86,
+"t": "Many reptiles live here, including snakes, lizards and turtles."
+},
+"d50ac724779f4a31": {
+"f": "d50ac724779f4a31.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.37,
+"t": "Sculptures are located in the central hall."
+},
+"d545d2a0ee3f2113": {
+"f": "d545d2a0ee3f2113.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.03,
+"t": "Check the wireless router if the Wi-Fi connection becomes unstable."
+},
+"d57416201f8769cf": {
+"f": "d57416201f8769cf.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 9.79,
+"t": "When you think about improving yourself, what usually pushes you to take action?"
+},
+"d5984c06e846305f": {
+"f": "d5984c06e846305f.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 3.97,
+"t": "Thank you. How do you prepare when the weather forecast says it will rain?"
+},
+"d61ff86d1c4e1468": {
+"f": "d61ff86d1c4e1468.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.03,
+"t": "Remember, knowing the layout helps guests find their seats quickly and easily."
+},
+"d6acf7a49ba11622": {
+"f": "d6acf7a49ba11622.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.07,
+"t": "Tickets can be purchased at reception."
+},
+"d70933e9d39b5314": {
+"f": "d70933e9d39b5314.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 21.29,
+"t": "I check my spending once a week, usually on Sunday evenings. I just open my mone",
+"marks": [
+0.05,
+3.925,
+9.812,
+16.6
+]
+},
+"d72bc081bcf663d2": {
+"f": "d72bc081bcf663d2.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.46,
+"t": "Incredible photos tell unique stories about campus life."
+},
+"d7c3205c241c0fe9": {
+"f": "d7c3205c241c0fe9.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.67,
+"t": "You can walk along the path and enjoy the flowers."
+},
+"d830e7adbd3a7810": {
+"f": "d830e7adbd3a7810.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.93,
+"t": "You can buy individual tickets here."
+},
+"d84935b6035b9878": {
+"f": "d84935b6035b9878.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.05,
+"t": "When customers are ready to pay, process the payment to confirm their booking."
+},
+"d882997223c0d734": {
+"f": "d882997223c0d734.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 97.83,
+"t": "Listen to a talk on a health podcast. Today, we're going to talk about the impor"
+},
+"d8aaadcb2bb67f71": {
+"f": "d8aaadcb2bb67f71.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.39,
+"t": "The roller coasters offer a thrilling time."
+},
+"d9b948b68e92b6fe": {
+"f": "d9b948b68e92b6fe.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 19.37,
+"t": "First, it's a great way to pick up useful information. At these events, you can ",
+"marks": [
+0.05,
+3.212,
+11.725
+]
+},
+"daaef4556dc38f90": {
+"f": "daaef4556dc38f90.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.92,
+"t": "The shredder securely destroys sensitive information."
+},
+"db7ac3fb0e93b6ec": {
+"f": "db7ac3fb0e93b6ec.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.9,
+"t": "Garden supplies are available at the back of the store."
+},
+"dbdd231cda1f4bfa": {
+"f": "dbdd231cda1f4bfa.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 4.4,
+"t": "What is your typical routine before bedtime? What do you usually do before going"
+},
+"dbfa0e0b0b884a11": {
+"f": "dbfa0e0b0b884a11.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.29,
+"t": "The beverage machines are there to provide students with drinks and refreshments"
+},
+"dc7665e821ad76a8": {
+"f": "dc7665e821ad76a8.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 89.44,
+"t": "Listen to a talk on a history podcast. Have you had a zipper betray you, stuck h"
+},
+"dc91b182a364abb0": {
+"f": "dc91b182a364abb0.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.94,
+"t": "Next, we will visit the cafeteria for a brief lunch."
+},
+"dccb5521402fb786": {
+"f": "dccb5521402fb786.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 5.23,
+"t": "The events map lists all relevant times and locations if you need help navigatin"
+},
+"dce0e5c722fb9a0a": {
+"f": "dce0e5c722fb9a0a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.88,
+"t": "Welcome to the travel agency."
+},
+"dd08ba4949b9cf94": {
+"f": "dd08ba4949b9cf94.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.47,
+"t": "Arrive on time and ready to start your shift."
+},
+"dd25133b26ccf2ce": {
+"f": "dd25133b26ccf2ce.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.31,
+"t": "Please listen carefully and take notes during the discussion."
+},
+"dd5b682a4cf7989b": {
+"f": "dd5b682a4cf7989b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.94,
+"t": "Begin by washing the vegetables."
+},
+"decb55c5eac6229b": {
+"f": "decb55c5eac6229b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.73,
+"t": "Visitors usually check tickets and programs before entering the hall."
+},
+"deebc341603209b0": {
+"f": "deebc341603209b0.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.31,
+"t": "There are informational sessions scheduled."
+},
+"deee5e03e760c069": {
+"f": "deee5e03e760c069.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.1,
+"t": "The help box contains guides for solving common technical problems."
+},
+"df2471d3d74545a3": {
+"f": "df2471d3d74545a3.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.65,
+"t": "Before booking the reservation, go over the details with the client."
+},
+"df8aa58dbb2d7c2f": {
+"f": "df8aa58dbb2d7c2f.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.73,
+"t": "Sand the surface evenly until the board feels smooth to the touch."
+},
+"e00c7bf47d921977": {
+"f": "e00c7bf47d921977.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.02,
+"t": "For the smoothest access, make sure your Internet connection is fully stable."
+},
+"e07843da4d8f23d8": {
+"f": "e07843da4d8f23d8.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.09,
+"t": "The yellow receptacle is only for plastic bottles."
+},
+"e0945df7f092e05d": {
+"f": "e0945df7f092e05d.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.67,
+"t": "The help desk is available if you need assistance."
+},
+"e0d4c55f99e47a41": {
+"f": "e0d4c55f99e47a41.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 25.42,
+"t": "I live in Beijing, the capital of my country, and the air quality here is always",
+"marks": [
+0.05,
+5.588,
+11.875,
+17.488,
+20.2
+]
+},
+"e11d160c1cb898cb": {
+"f": "e11d160c1cb898cb.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.45,
+"t": "The ingredients are placed on the kitchen counter."
+},
+"e14396934bfd3f06": {
+"f": "e14396934bfd3f06.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.03,
+"t": "To pick up an online order, go to the checkout counter."
+},
+"e18c006ef8256a92": {
+"f": "e18c006ef8256a92.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.11,
+"t": "Use folders to organize your correspondence efficiently."
+},
+"e19d2fe7f37a07c7": {
+"f": "e19d2fe7f37a07c7.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 101.97,
+"t": "Listen to a talk in an archaeology class. Okay, let's go back to 1700 BCE to a s"
+},
+"e1d885e19b4c0813": {
+"f": "e1d885e19b4c0813.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.99,
+"t": "If you need help while learning, please don't hesitate to ask a full-time store "
+},
+"e1e0fa0abc61850f": {
+"f": "e1e0fa0abc61850f.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.58,
+"t": "Grooming supplies include shampoos, brushes and nail clippers."
+},
+"e2a4bc3a32c80a6b": {
+"f": "e2a4bc3a32c80a6b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.22,
+"t": "See art displays and historical relics at the museum."
+},
+"e2e2993f12bc912f": {
+"f": "e2e2993f12bc912f.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 3.89,
+"t": "Do you feel that you currently have a good balance between your work and persona"
+},
+"e302f15bdfc6ad19": {
+"f": "e302f15bdfc6ad19.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.93,
+"t": "When guests arrive, show them to the visitor center to learn about the garden."
+},
+"e354335ba260bd3b": {
+"f": "e354335ba260bd3b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.28,
+"t": "Milk and yogurt are in the dairy section."
+},
+"e36bf8475a1593e8": {
+"f": "e36bf8475a1593e8.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 20.14,
+"t": "Second, reading news from different countries helps us understand different cult",
+"marks": [
+0.05,
+6.263,
+12.762
+]
+},
+"e3894285a2ec190d": {
+"f": "e3894285a2ec190d.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 20.81,
+"t": "Second, the wisdom in these books runs deep and still holds true today. Even tho",
+"marks": [
+0.05,
+5.225,
+11.463,
+17.163
+]
+},
+"e3cc79c793c6d2fe": {
+"f": "e3cc79c793c6d2fe.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.86,
+"t": "Use a spoon to stir the mixture slowly and evenly."
+},
+"e4865f963426c734": {
+"f": "e4865f963426c734.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.99,
+"t": "Payment options are listed under the finance section."
+},
+"e4f4e2989ad3b9e6": {
+"f": "e4f4e2989ad3b9e6.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.33,
+"t": "We also provide a microphone for use in presentations."
+},
+"e4f78e3a2d759398": {
+"f": "e4f78e3a2d759398.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.43,
+"t": "Check the bulletin board for information about guided tours."
+},
+"e53b01828cc28842": {
+"f": "e53b01828cc28842.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.33,
+"t": "Our multi-purpose room is used for workshops and events."
+},
+"e5de421327d95a38": {
+"f": "e5de421327d95a38.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.52,
+"t": "We have many different snacks and drinks for sale."
+},
+"e6005b31c3b7318b": {
+"f": "e6005b31c3b7318b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.09,
+"t": "This castle is famous for its towers."
+},
+"e63a1f5a181a36b8": {
+"f": "e63a1f5a181a36b8.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.84,
+"t": "Optionally, add several pieces of ice if you prefer a colder drink."
+},
+"e660bc68ebaa5de1": {
+"f": "e660bc68ebaa5de1.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.12,
+"t": "For additional research help, explore our online database tutorials."
+},
+"e667890807e1b7e4": {
+"f": "e667890807e1b7e4.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.24,
+"t": "Contact the instructor to see if more seats can be added."
+},
+"e7185a1dc2c972d0": {
+"f": "e7185a1dc2c972d0.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.07,
+"t": "The raised beds need to be weeded and watered regularly."
+},
+"e735bae31439f334": {
+"f": "e735bae31439f334.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 23.38,
+"t": "First, they give me a chance to learn about how people lived in the past. Throug",
+"marks": [
+0.05,
+4.463,
+10.262,
+13.762
+]
+},
+"e7741ec70b3e4851": {
+"f": "e7741ec70b3e4851.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.39,
+"t": "Career workshops offer tools and guidance."
+},
+"e7ce537e256efb40": {
+"f": "e7ce537e256efb40.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.84,
+"t": "Our men's corner has shirts, trousers, and jackets."
+},
+"e7d0ed420067e380": {
+"f": "e7d0ed420067e380.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.71,
+"t": "Some tables in the seating area offer excellent views of campus."
+},
+"e7fc52d666d8c540": {
+"f": "e7fc52d666d8c540.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 13.87,
+"t": "Interesting. Many believe transitioning to renewable energy is crucial for envir"
+},
+"e826d19479490f8a": {
+"f": "e826d19479490f8a.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 15.46,
+"t": "Last summer vacation, I went to New York with a bunch of my friends. It's a mode",
+"marks": [
+0.05,
+3.425,
+13.463
+]
+},
+"e87514afe5c8e834": {
+"f": "e87514afe5c8e834.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 82.84,
+"t": "Listen to a talk on an economics podcast. Last time you bought, say, a toothbrus"
+},
+"e8ae4f7e6bc93c49": {
+"f": "e8ae4f7e6bc93c49.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.61,
+"t": "There are special opportunities for any young guests."
+},
+"e8f359ca501c7602": {
+"f": "e8f359ca501c7602.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.88,
+"t": "Guided tours are only available by reservation each weekend."
+},
+"e8f7b2399db36b81": {
+"f": "e8f7b2399db36b81.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 32.62,
+"t": "Learning art is really important, because it boosts your creative thinking, broa",
+"marks": [
+0.05,
+7.3,
+10.637,
+16.125,
+22.675,
+27.312
+]
+},
+"e9fdbac67c5bb6dd": {
+"f": "e9fdbac67c5bb6dd.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.33,
+"t": "Ensure the plant receives indirect sunlight in order to avoid leaf burn."
+},
+"e9ff433d4d161d08": {
+"f": "e9ff433d4d161d08.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.43,
+"t": "We serve coffee and tea at the main counter."
+},
+"ea00266143a4bf0a": {
+"f": "ea00266143a4bf0a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.75,
+"t": "Push needle gently through fabric and button."
+},
+"ead5a148e9890d6e": {
+"f": "ead5a148e9890d6e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.24,
+"t": "We sell food for all types of animals."
+},
+"eae2909bcbaeefbc": {
+"f": "eae2909bcbaeefbc.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 20.57,
+"t": "The Palace Museum was built in the Ming Dynasty. It covers 720,000 square meters",
+"marks": [
+0.05,
+3.175,
+8.637,
+13.688
+]
+},
+"ebceece66ad8bf79": {
+"f": "ebceece66ad8bf79.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.12,
+"t": "Because this is a new center, help is available at no additional cost."
+},
+"ec18af5aea84eda7": {
+"f": "ec18af5aea84eda7.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.35,
+"t": "Study rooms can be reserved for group work and other meetings."
+},
+"ec3fbd2942be12f2": {
+"f": "ec3fbd2942be12f2.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.88,
+"t": "Mammals are found in the first section."
+},
+"ec992ab9d5258bde": {
+"f": "ec992ab9d5258bde.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.39,
+"t": "Many outdoor campsites are available for overnight stay."
+},
+"ed133a7d20fc9f62": {
+"f": "ed133a7d20fc9f62.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.96,
+"t": "Follow all safety guidelines carefully to avoid injury while working with heavy "
+},
+"ed2bc76855480a16": {
+"f": "ed2bc76855480a16.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.77,
+"t": "Families often visit this garden during the spring."
+},
+"ed73603155fe88fa": {
+"f": "ed73603155fe88fa.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.65,
+"t": "We provide a quiet reading area for researchers."
+},
+"edecfa35ed71d168": {
+"f": "edecfa35ed71d168.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.71,
+"t": "Be sure to review your schedule before your classes officially start."
+},
+"ee257ba7f168a0a0": {
+"f": "ee257ba7f168a0a0.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 84.28,
+"t": "Listen to a talk on a history podcast. In the 19th century, cities in the United"
+},
+"ee2ce8a425bb35b9": {
+"f": "ee2ce8a425bb35b9.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.48,
+"t": "Tickets and season passes are available near the front gate."
+},
+"ee7a58a21b8ec7c9": {
+"f": "ee7a58a21b8ec7c9.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.65,
+"t": "Please provide your travel dates when booking a trip."
+},
+"ee7ff4c330dc9fbd": {
+"f": "ee7ff4c330dc9fbd.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.89,
+"t": "You can make numerous copies quickly."
+},
+"eeabbb99822058fb": {
+"f": "eeabbb99822058fb.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 5.17,
+"t": "Great. What measures do you think governments should take to mitigate the effect"
+},
+"ef669a568b7c1383": {
+"f": "ef669a568b7c1383.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.5,
+"t": "Security cameras are used to monitor sensitive materials."
+},
+"ef744b26b4ee3044": {
+"f": "ef744b26b4ee3044.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.35,
+"t": "Class details are on the course home page."
+},
+"ef93c361220b85ab": {
+"f": "ef93c361220b85ab.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.48,
+"t": "Flatbreads pair well with various cheeses like cheddar or brie."
+},
+"ef9b1ef3eacaad72": {
+"f": "ef9b1ef3eacaad72.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 18.77,
+"t": "I'm really into sports, because they're great for both my body and my mind. I es",
+"marks": [
+0.05,
+4.263,
+11.037,
+13.225
+]
+},
+"f01ee86ac8edf79b": {
+"f": "f01ee86ac8edf79b.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 88.63,
+"t": "Listen to a talk in a history class. So there's an ancient invention, the Archim"
+},
+"f0320333fc47b032": {
+"f": "f0320333fc47b032.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 19.92,
+"t": "I'm just a student without a regular income, so I really have to watch my spendi",
+"marks": [
+0.05,
+5.65,
+8.275,
+12.825
+]
+},
+"f0333973658cf6ad": {
+"f": "f0333973658cf6ad.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.77,
+"t": "Please place all food scraps in the compost bin."
+},
+"f03dbdd5abb2d718": {
+"f": "f03dbdd5abb2d718.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.11,
+"t": "Next, deflate the tire completely."
+},
+"f044248e653388ad": {
+"f": "f044248e653388ad.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.26,
+"t": "Check your registration details often."
+},
+"f0536e478fb28644": {
+"f": "f0536e478fb28644.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.18,
+"t": "For a deeper look at the exhibit, join a walk led by a certified guide."
+},
+"f0db5815fdf2f37d": {
+"f": "f0db5815fdf2f37d.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.8,
+"t": "Make a stop at the visitor center."
+},
+"f105db8194a36eb3": {
+"f": "f105db8194a36eb3.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.26,
+"t": "Just follow the colored marks to stay on the same climbing path."
+},
+"f1306e61abb73147": {
+"f": "f1306e61abb73147.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.64,
+"t": "Welcome to the computer lab."
+},
+"f13710b5443b0f3a": {
+"f": "f13710b5443b0f3a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.32,
+"t": "There are digital books available to borrow."
+},
+"f13c66278f59c3d4": {
+"f": "f13c66278f59c3d4.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.29,
+"t": "The park is perfect for relaxing and outdoor activities."
+},
+"f1901a585147c436": {
+"f": "f1901a585147c436.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.7,
+"t": "Water it thoroughly once a week."
+},
+"f195577ca702f428": {
+"f": "f195577ca702f428.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.09,
+"t": "Visit the aquarium to see various kinds of sea life."
+},
+"f21afc5046472ff0": {
+"f": "f21afc5046472ff0.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 28.01,
+"t": "Electronic devices are amazing inventions, because they give everyone instant ac",
+"marks": [
+0.05,
+7.975,
+15.325,
+21.975
+]
+},
+"f289936e18f04c19": {
+"f": "f289936e18f04c19.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.91,
+"t": "When the bread is done, place it on a raised stand, so airflow beneath can cool "
+},
+"f2a1fd79478a8c3f": {
+"f": "f2a1fd79478a8c3f.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.77,
+"t": "Group tables are available for collaborative work."
+},
+"f2a68148838aff75": {
+"f": "f2a68148838aff75.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 5.53,
+"t": "Remind students to save important files during long computer sessions so nothing"
+},
+"f2c2e2fd73323149": {
+"f": "f2c2e2fd73323149.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.86,
+"t": "Remove any excess clay to give the bowl a clean shape."
+},
+"f315415e003baece": {
+"f": "f315415e003baece.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.24,
+"t": "Leftovers can be stored in containers."
+},
+"f33e6ec99cb1be84": {
+"f": "f33e6ec99cb1be84.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.88,
+"t": "If you are trying to make the most of your time, consult the map in advance."
+},
+"f357fdbb36c76aef": {
+"f": "f357fdbb36c76aef.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.39,
+"t": "We will bake cookies together in this class today."
+},
+"f3684d91b5f45bd9": {
+"f": "f3684d91b5f45bd9.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 17.78,
+"t": "First, it helps me stay focused. When I water the plants, check the leaves, or r",
+"marks": [
+0.05,
+2.275,
+9.2,
+12.037
+]
+},
+"f3a6c5591ef2354b": {
+"f": "f3a6c5591ef2354b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.69,
+"t": "Use only what is needed so that your supplies last all quarter."
+},
+"f3ac852ee89f4df4": {
+"f": "f3ac852ee89f4df4.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 7.13,
+"t": "How do you manage unexpected changes in your daily routine? Can you share an exa"
+},
+"f4a387db8d1e27f2": {
+"f": "f4a387db8d1e27f2.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 10.07,
+"t": "Some people have trouble sleeping when they stay overnight at a hotel or at a fr"
+},
+"f4aac16af0a00abd": {
+"f": "f4aac16af0a00abd.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.83,
+"t": "Check your inbox for new messages."
+},
+"f4b4ec3a32a4d588": {
+"f": "f4b4ec3a32a4d588.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.9,
+"t": "Check for additional leaks by submerging the tube in a bucket of water."
+},
+"f4da07fb2e42c8de": {
+"f": "f4da07fb2e42c8de.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.35,
+"t": "When needed, check out the city map for directions and transportation options."
+},
+"f517133bd58fe807": {
+"f": "f517133bd58fe807.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.99,
+"t": "Use the hang and chin-up bars to increase the power of your upper body."
+},
+"f5f3f9b458fb581b": {
+"f": "f5f3f9b458fb581b.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.86,
+"t": "This printer can print and scan student documents."
+},
+"f6a6cb5f056af859": {
+"f": "f6a6cb5f056af859.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 10.63,
+"t": "Thanks in advance for your time today. I'd like to ask you about your personal f"
+},
+"f6d73e079d761368": {
+"f": "f6d73e079d761368.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.05,
+"t": "The checkout counter is located at the front of the store."
+},
+"f727708a1fde1e8e": {
+"f": "f727708a1fde1e8e.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.04,
+"t": "Food stations are located here."
+},
+"f776c54292afea87": {
+"f": "f776c54292afea87.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.71,
+"t": "Please stay on the marked paths to protect the plants."
+},
+"f7ad715d2607fdd7": {
+"f": "f7ad715d2607fdd7.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 2.93,
+"t": "First, do you usually go to bed early or late?"
+},
+"f84f3e4e7518143f": {
+"f": "f84f3e4e7518143f.mp3",
+"kind": "corpus_andrew",
+"voice": "edge:en-US-AndrewMultilingualNeural",
+"dur": 8.83,
+"t": "When kids play sports outdoors, they get plenty of sunshine, which helps their b",
+"marks": [
+0.05,
+5.85
+]
+},
+"f8a7e5bf2ba950c2": {
+"f": "f8a7e5bf2ba950c2.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.37,
+"t": "If you need technical help, visit the support desk at the front."
+},
+"f8c0967b486adbdd": {
+"f": "f8c0967b486adbdd.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 21.22,
+"t": "First, they give me a chance to learn about how people lived in the past. Throug",
+"marks": [
+0.05,
+3.975,
+9.35,
+12.713
+]
+},
+"f8df3084e91c9f6a": {
+"f": "f8df3084e91c9f6a.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.35,
+"t": "Misting the leaves with a gentle spray helps them stay green."
+},
+"f9454ea1e4195d65": {
+"f": "f9454ea1e4195d65.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.17,
+"t": "Steam the milk until it's hot and bubbling."
+},
+"f95c4ace6a2fd895": {
+"f": "f95c4ace6a2fd895.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.37,
+"t": "Brochures about new exhibits are available free of charge."
+},
+"f97036c7deffa595": {
+"f": "f97036c7deffa595.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.73,
+"t": "Use the audio device to hear an expert talk about our collections."
+},
+"f98c717ce05ab1a1": {
+"f": "f98c717ce05ab1a1.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 12.6,
+"t": "Thank you for agreeing to participate. I'd like to ask you some questions about "
+},
+"f9cccbe9696770f5": {
+"f": "f9cccbe9696770f5.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.31,
+"t": "The statue celebrates important events."
+},
+"f9e0eb035b5e7cc1": {
+"f": "f9e0eb035b5e7cc1.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.97,
+"t": "We offer travel packages for many destinations."
+},
+"fa1cff1599ee0877": {
+"f": "fa1cff1599ee0877.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.13,
+"t": "Our rolls are baked fresh every morning."
+},
+"fa6768008260e5a0": {
+"f": "fa6768008260e5a0.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.48,
+"t": "Blend until no chunks remain and the ingredients are mixed."
+},
+"fa731123811d0856": {
+"f": "fa731123811d0856.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.78,
+"t": "Use this space to build relationships and exchange information."
+},
+"fab53edba206ec99": {
+"f": "fab53edba206ec99.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.94,
+"t": "The hall is used for concerts and student performances."
+},
+"fab97156667a4f17": {
+"f": "fab97156667a4f17.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.33,
+"t": "The cafe offers meals and refreshments."
+},
+"fb7e7844bbe146cb": {
+"f": "fb7e7844bbe146cb.mp3",
+"kind": "lecture",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 59.52,
+"t": "Listen to a talk in a literature class. A common theme in literature is isolatio"
+},
+"fba3b5ff862d5680": {
+"f": "fba3b5ff862d5680.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 4.01,
+"t": "If your fingers are sensitive, use a thimble for protection while sewing."
+},
+"fc0a728900f4c4e8": {
+"f": "fc0a728900f4c4e8.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.9,
+"t": "Discover creative works by international artists."
+},
+"fc1f287984095c56": {
+"f": "fc1f287984095c56.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.15,
+"t": "Lighting is located near the entrance."
+},
+"fc99379ef81c74f7": {
+"f": "fc99379ef81c74f7.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.33,
+"t": "Keep some water handy to drink when needed."
+},
+"fcb56dfdde8ed706": {
+"f": "fcb56dfdde8ed706.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 22.46,
+"t": "First, it helps me improve my communication skills. When I hang out with people ",
+"marks": [
+0.05,
+3.55,
+9.637,
+14.162,
+18.363
+]
+},
+"fd08999072015e0d": {
+"f": "fd08999072015e0d.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.13,
+"t": "Measure carefully to avoid mistakes."
+},
+"fd133b84b6c92644": {
+"f": "fd133b84b6c92644.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.43,
+"t": "The weight room provides dumbbells and benches."
+},
+"fd15edab41b91b82": {
+"f": "fd15edab41b91b82.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 3.24,
+"t": "To enroll in a class, select the registration button."
+},
+"fe3f109dbc1a76d3": {
+"f": "fe3f109dbc1a76d3.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.71,
+"t": "Evenly space the cookie shapes onto the baking sheet."
+},
+"fe6f52ef715693fe": {
+"f": "fe6f52ef715693fe.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 1.38,
+"t": "Welcome to the library."
+},
+"fe9701819bab9079": {
+"f": "fe9701819bab9079.mp3",
+"kind": "interview",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 17.3,
+"t": "Good points. Finally, in many large cities, there is a tension between building "
+},
+"ff28efc7f4d78e27": {
+"f": "ff28efc7f4d78e27.mp3",
+"kind": "corpus_ava",
+"voice": "edge:en-US-AvaMultilingualNeural",
+"dur": 11.93,
+"t": "AI is more efficient than humans, because it can do repetitive tasks accurately ",
+"marks": [
+0.05,
+7.0
+]
+},
+"ff33a408b0a016f7": {
+"f": "ff33a408b0a016f7.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 5.14,
+"t": "Library staff are available for help finding resources here or at other location"
+},
+"ff9c94c6e7def57d": {
+"f": "ff9c94c6e7def57d.mp3",
+"kind": "lr",
+"voice": "kokoro:af_heart",
+"dur": 2.94,
+"t": "Be sure to reserve a court in advance to play tennis."
+}
+}
+}
