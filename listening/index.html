@@ -1258,6 +1258,10 @@ const ENV_HOME_ORIGIN = location.origin;
   #settingsPanel .voice-bar:has(#asrEngineSelect, #recLocalToggle, #recBiasToggle, #envCheckBtn),
   #envCheckBox { display: none !important; }
   #fullSimulatorLink { text-decoration: none; }
+  #lectureExtras { margin-top: 18px; }
+  #lectureExtras > summary { width: fit-content; padding: 6px 0; cursor: pointer; color: var(--ink-soft); font-size: .82rem; }
+  #lectureExtras > summary:hover { color: var(--ink); }
+  #lectureExtras[open] > summary { margin-bottom: 8px; }
   @media (max-width: 600px){
     #lecCard .topic-body { display: grid; grid-template-columns: 52px minmax(0, 1fr); align-items: center; gap: 12px; }
     #lecCard .topic-icon-wrap { width: 52px; height: 52px; }
@@ -1493,10 +1497,6 @@ SOFTWARE.
   </div>
 
   <div id="modeLecture">
-    <div class="howto">🎧 先点<b>播放讲座</b>，再完成 4 道选择题。点<b>对答案</b>后查看讲座原文和正误。也可以在「我的素材」中添加自己的听力材料。</div>
-
-    <div class="gq-host" id="gqLecHost"></div>
-
     <div class="navbar">
       <button class="nav-btn" id="lecPrevBtn">← 上一篇</button>
       <button class="grid-btn" id="lecGridBtn">📋 讲座列表</button>
@@ -1542,6 +1542,11 @@ SOFTWARE.
         <div class="score-readout" id="lecScoreReadout" hidden></div>
       </div>
     </div>
+    <details id="lectureExtras">
+      <summary>练习说明与 AI 出题</summary>
+      <div class="howto">🎧 先点<b>播放讲座</b>，再完成 4 道选择题。点<b>对答案</b>后查看讲座原文和正误。也可以在「我的素材」中添加自己的听力材料。</div>
+      <div class="gq-host" id="gqLecHost"></div>
+    </details>
   </div>
 
   <div id="modeWriting" hidden>
