@@ -46,19 +46,40 @@ function list(){
  el('meter').max=library.length;el('meter').value=library.filter(x=>record(x).done).length
  el('count').textContent='已完成 '+el('meter').value+' / '+library.length
 }
+let answersOnly=false, quizScroll=0
+function quizView(x,r){
+ const questions=x.quiz, total=questions.length
+ if(!total)return '<div class="empty">这篇原稿未附练习题</div>'
+ const count=questions.filter((_,i)=>Number.isInteger(r.answers[i])).length
+ const graded=count===total
+ const known=questions.filter(t=>t[2]!=null).length
+ const score=questions.filter((t,i)=>t[2]!=null&&r.answers[i]===t[2]).length
+ const label=answersOnly?'参考答案 · 不计入作答':!graded?'已答 '+count+' / '+total+' · 答完自动批改':known?'答对 '+score+' / '+known+' 题'+(known<total?' · 另 '+(total-known)+' 题无答案':''):'已答完 · 原稿未标答案'
+ const head='<div class="quizInfo"><span role="status">'+label+'</span>'+(graded&&!answersOnly?'<button id="retry">重新练习</button>':'')+'</div>'
+ if(answersOnly)return head+questions.map(([,opts,key],i)=>`<div class="keyRow"><small>${pad(i+1)}</small><b>${key==null?'—':'ABCD'[key]}</b><span>${key==null?'原稿未标明答案':esc(opts[key])}</span></div>`).join('')
+ return head+questions.map(([q,opts,key],i)=>{
+  const a=r.answers[i]
+  const result=!graded?'':key==null?'已记录 · 原稿未标明答案':(key===a?'回答正确':'回答有误')+' · 参考答案 '+'ABCD'[key]
+  return `<div class="question"><b>${i+1}. ${esc(q)}</b>`+opts.map((s,j)=>{
+   const selected=a===j
+   const cls=graded&&key!=null?(key===j?'good':selected?'bad':''):selected?'picked':''
+   const mark=cls==='good'?'✓':cls==='bad'?'✕':''
+   return `<button class="choice ${cls}" data-q="${i}" data-option="${j}" aria-pressed="${selected}" ${graded?'disabled':''}><b>${'ABCD'[j]}</b><span>${esc(s)}</span>${mark}</button>`
+  }).join('')+(result?'<small>'+result+'</small>':'')+'</div>'
+ }).join('')
+}
 function render(){
  const x=current,r=record(x),quiz=mode==='quiz'
  el('textTab').classList.toggle('on',!quiz);el('quizTab').classList.toggle('on',quiz)
  el('quizTab').innerHTML=icon('quiz')+'练习题'+(x.quiz.length?' ('+x.quiz.length+')':'')
+ el('answers').hidden=!quiz||!x.quiz.length
+ el('answers').textContent=answersOnly?'返回练习':'只看答案'
  el('hide').hidden=quiz;el('hide').innerHTML=icon('hide')+(state.hide?'显示原文':'隐藏原文')
  el('content').style.setProperty('--font',state.size?state.size+'px':'')
  if(!quiz){
  el('content').innerHTML=state.hide?'<div class="empty">正在盲听，逐字稿已隐藏<button id="show">显示原文</button></div>':`<div class="intro">${icon('head')}${esc(x.intro)}</div>`+x.body.map((s,i)=>`<p class="paragraph"><small>${pad(i+1)}</small><span>${esc(s)}</span></p>`).join('')
  }else{
- el('content').innerHTML=x.quiz.map(([q,opts,key],i)=>{
- const a=r.answers[i]
- return `<div class="question"><b>${i+1}. ${esc(q)}</b>`+opts.map((s,j)=>`<button class="choice ${a==null?'':key===j?'good':a===j?key==null?'on':'bad':''}" data-q="${i}" data-option="${j}"><b>${'ABCD'[j]}</b>${esc(s)}${a===j?(key==null?' ●':key===j?' ✓':' ✕'):''}</button>`).join('')+(a==null?'':`<small>${key==null?'已记录，原稿未标明答案':(key===a?'回答正确':'回答有误')+' · 原稿参考答案 '+'ABCD'[key]}</small>`)+'</div>'
- }).join('')+(x.quiz.length?'<button id="retry">重新练习本篇</button>':'<div class="empty">这篇原稿未附练习题</div>')
+ el('content').innerHTML=quizView(x,r)
  }
 }
 function draw(){
@@ -79,7 +100,7 @@ function draw(){
 function tick(){slider.value=audio.currentTime;el('now').textContent=clock(audio.currentTime);draw()}
 function sync(){el('play').innerHTML=icon(audio.paused?'play':'pause');el('play').title=audio.paused?'播放':'暂停'}
 function load(x){
- audio.pause();current=x;state.last=x.id;save()
+ audio.pause();answersOnly=false;current=x;state.last=x.id;save()
  $('main').classList.remove('open')
  $('[role=alert]').textContent=''
  $('h1').textContent=x.title
@@ -93,7 +114,7 @@ function load(x){
 }
 function toggle(){if(audio.paused)audio.play().catch(e=>{if(e.name!=='AbortError')$('[role=alert]').textContent='无法播放，请检查 audio 文件夹是否完整。'});else audio.pause()}
 function seek(n){audio.currentTime=Math.max(0,Math.min(current.d,audio.currentTime+n))}
-function tab(m){mode=m;render();el('content').scrollTop=0}
+function tab(m){answersOnly=false;mode=m;render();el('content').scrollTop=0}
 function hide(){state.hide=!state.hide;save();tab('text')}
 el('list').onclick=e=>{
  if(e.target.id==='clear'){category='全部';fav=false;el('query').value='';el('status').selectedIndex=0;subjects();list();return}
@@ -116,6 +137,11 @@ slider.oninput=()=>{audio.currentTime=+slider.value;draw()}
 audio.ontimeupdate=tick;audio.onpause=audio.onplay=sync
 new ResizeObserver(draw).observe(canvas)
 el('textTab').onclick=()=>tab('text');el('quizTab').onclick=()=>tab('quiz')
+el('answers').onclick=()=>{
+ if(!answersOnly)quizScroll=el('content').scrollTop
+ answersOnly=!answersOnly;render()
+ el('content').scrollTop=answersOnly?0:quizScroll
+}
 el('hide').onclick=hide
 el('size').title='切换字号'
 el('size').onclick=()=>{state.size=state.size===22?17:state.size===17?19:22;save();render()}
@@ -123,7 +149,14 @@ el('content').onclick=e=>{
  const b=e.target.closest('button');if(!b)return
  if(b.id==='show')return hide()
  if(b.id==='retry'){record(current).answers={};save();return tab('quiz')}
- record(current).answers[b.dataset.q]=+b.dataset.option;save();render()
+ if(!b.matches('.choice')||b.disabled)return
+ const r=record(current)
+ r.answers[b.dataset.q]=+b.dataset.option;save();render()
+ if(current.quiz.every((_,i)=>r.answers[i]!=null)){
+  el('content').scrollTop=0;el('retry').focus({preventScroll:true})
+ }else{
+  el('content').querySelector('[data-q="'+b.dataset.q+'"][data-option="'+b.dataset.option+'"]').focus({preventScroll:true})
+ }
 }
 document.onkeydown=e=>{
  if(e.altKey||e.ctrlKey||e.metaKey||e.target.matches('input,select')||$('dialog').open)return

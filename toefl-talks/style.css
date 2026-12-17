@@ -106,3 +106,14 @@ h1,.paragraph,.choice{overflow-wrap:anywhere}
 .paragraph small,.choice b{flex:none;white-space:nowrap}
 
 @media(max-width:380px){.bar{gap:5px;font-size:13px}.bar strong{font-size:14px}#brand{display:none}.bar{white-space:nowrap}}
+#answers,#retry{color:var(--blue);font-weight:600}
+.quizInfo{display:flex;align-items:center;justify-content:space-between;background:#f2f6fc;border-radius:8px;padding:6px 12px;min-height:40px;margin-bottom:18px;color:#425b81;font:14px/1.4 -apple-system,"PingFang SC",sans-serif}
+.choice{margin:3px 0;overflow-wrap:anywhere}
+.choice.picked{color:#164794;background:var(--tint);box-shadow:inset 0 0 0 1px #93b9f8}
+.choice.picked b{font-weight:bold}
+.choice:disabled{opacity:1;pointer-events:none}
+.choice span{flex:1}
+.keyRow{display:flex;align-items:baseline;gap:15px;padding:14px 4px;border-bottom:1px solid var(--line)}
+.keyRow b{color:var(--blue);font:600 16px system-ui}
+.keyRow span{flex:1}
+@media(max-width:400px){.quizInfo{font-size:13px}#answers{padding-inline:0}.keyRow{gap:9px}}
