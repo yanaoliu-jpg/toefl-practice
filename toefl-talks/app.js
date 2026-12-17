@@ -64,7 +64,7 @@ function quizView(x,r){
  const score=questions.filter((t,i)=>t[2]!=null&&r.answers[i]===t[2]).length
  const label=answersOnly?'参考答案 · 不计入作答':!graded?'已答 '+count+' / '+total+' · 答完自动批改':known?'答对 '+score+' / '+known+' 题'+(known<total?' · 另 '+(total-known)+' 题无答案':''):'已答完 · 原稿未标答案'
  const head='<div class="quizInfo"><span role="status">'+label+'</span>'+(graded&&!answersOnly?'<button id="retry">重新练习</button>':'')+'</div>'
- if(answersOnly)return head+questions.map(([,opts,key],i)=>`<div class="keyRow"><small>${pad(i+1)}</small><b>${key==null?'—':'ABCD'[key]}</b><span>${key==null?'原稿未标明答案':esc(opts[key])}</span></div>`).join('')
+ if(answersOnly)return head+questions.map(([,opts,key],i)=>`<div class="keyRow"><small>${i+1}</small><b>${key==null?'—':'ABCD'[key]}</b><span>${key==null?'原稿未标明答案':esc(opts[key])}</span></div>`).join('')
  return head+questions.map(([q,opts,key],i)=>{
   const a=r.answers[i]
   const result=!graded?'':key==null?'已记录 · 原稿未标明答案':(key===a?'回答正确':'回答有误')+' · 参考答案 '+'ABCD'[key]
