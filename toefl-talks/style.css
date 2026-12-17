@@ -125,3 +125,54 @@ h1,.paragraph,.choice{overflow-wrap:anywhere}
 .player.textOnly :is(.timeline,#rate,#back,#play,#forward,#loop){display:none}
 .player.textOnly .controls{display:flex;justify-content:center;margin:0}
 #noAudio{color:var(--muted);font-size:14px;padding:0 8px}
+
+/* Keep transport and reading tools in view as the heading retracts. */
+.bar{height:50px}
+.bosilogo{max-height:34px;width:100px}
+main{margin:12px auto;height:calc(100dvh - 75px)}
+#top{padding-top:10px}
+#headingClip{overflow:clip}
+#heading{padding-bottom:10px}
+h1{font-size:clamp(24px,2.1vw,31px);margin:4px 0 0}
+.player{padding:8px 12px;border-radius:10px}
+#play{width:40px;height:40px}
+#wave{height:38px}
+.timeline{gap:9px}
+.controls{margin-top:3px}
+.tabs{margin-top:0}
+.tabs button{padding-block:9px}
+#content{padding-top:12px}
+.paragraph{margin-top:12px}
+#split{height:20px;flex:none;display:grid;place-items:center;cursor:ns-resize;touch-action:none;user-select:none;outline-offset:-3px;margin:0 4%}
+#split::before{content:"";width:48px;height:4px;border-radius:5px;background:#afc1dc;box-shadow:0 0 0 5px white}
+#split:is(:hover,:focus-visible,.moving)::before{background:var(--blue);box-shadow:0 0 0 5px var(--tint)}
+body:has(.moving){user-select:none;cursor:ns-resize}
+article{container-type:inline-size}
+@container (min-width:650px){
+ .player:not(.textOnly){display:flex;align-items:center;gap:12px}
+ .player:not(.textOnly) .controls{display:contents}
+ .transport{order:-1;gap:3px}
+ .transport button,#loop{padding:6px}
+ .transport svg,#loop svg{width:20px;height:20px}
+ .timeline{flex:1}
+ #rate{padding:7px 4px}
+}
+@media(max-width:800px){
+ .bar{height:45px}
+ .bosilogo{width:84px}
+ main{height:calc(100dvh - 46px);margin:0}
+ #top{padding-top:6px}
+ #heading{padding-bottom:8px}
+ h1{font-size:22px}
+ #wave{height:32px}
+ .player{padding:5px 9px}
+ #meta{display:flex;gap:4px;line-height:1.4}
+ #meta b{display:inline-block;margin:0;white-space:nowrap}
+ #split{height:24px}
+}
+@media(max-width:380px){.bosilogo{width:72px} .player{padding-inline:5px}}
+@media(max-height:600px){article,aside{height:100%}article{overflow:auto}#content{min-height:120px}#top,.tabs{flex:none}}
+#headingClip{display:flex;flex-direction:column;justify-content:flex-end}
+#heading{position:relative;flex:none}
+#split:focus-visible{outline:none}
+#split:focus-visible::before{outline:2px solid var(--blue);outline-offset:3px}

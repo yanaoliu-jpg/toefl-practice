@@ -181,3 +181,54 @@ document.onkeydown=e=>{
  if(e.key.toLowerCase()==='h')hide()
 }
 subjects();load(current)
+
+// A fraction keeps the same reading preference across titles and viewport sizes.
+const split=el('split'),clip=el('headingClip'),heading=el('heading')
+let fraction=state.headingFraction??1, drag=null
+function adjustHeading(value,commit=false){
+ fraction=Math.max(0,Math.min(1,value))
+ const height=heading.offsetHeight
+ const titleHeight=height-$('h1').offsetTop+3
+ if(fraction===.5 && !split.classList.contains('moving')) {
+   clip.style.height=titleHeight+'px'
+ }else
+ clip.style.height=fraction===1?'auto':Math.round(height*fraction)+'px'
+ heading.firstElementChild.inert=fraction<1
+ split.setAttribute('aria-valuenow',Math.round(100*fraction))
+ split.setAttribute('aria-valuetext',fraction===0?'标题已收起':fraction===.5?'仅显示标题':'标题区高度 '+Math.round(100*fraction)+'%')
+ if(commit){state.headingFraction=fraction;save()}
+}
+new ResizeObserver(()=>adjustHeading(fraction)).observe(heading)
+adjustHeading(fraction)
+split.onpointerdown=e=>{
+ if(e.button!==0||drag)return
+ split.setPointerCapture(e.pointerId)
+ drag={id:e.pointerId,y:e.clientY,start:fraction,h:heading.offsetHeight||1,moved:false}
+ split.classList.add('moving')
+}
+split.onpointermove=e=>{
+ if(drag?.id!==e.pointerId)return
+ const dy=e.clientY-drag.y
+ if(Math.abs(dy)>3)drag.moved=true
+ if(drag.moved)adjustHeading(drag.start+dy/drag.h)
+}
+split.onpointerup=e=>{
+ if(drag?.id!==e.pointerId)return
+ split.classList.remove('moving')
+ const mid=(heading.offsetHeight-$('h1').offsetTop+3)/drag.h
+ const stop=fraction<mid/2?0:fraction<(1+mid)/2?.5:1
+ adjustHeading(drag.moved?stop:(fraction>0?0:1),true)
+ drag=null
+}
+split.onlostpointercapture=()=>{
+ split.classList.remove('moving')
+ if(drag)adjustHeading(drag.start)
+ drag=null
+}
+split.ondblclick=()=>adjustHeading(1,true)
+split.onkeydown=e=>{
+ const values={ArrowUp:fraction-.5,ArrowDown:fraction+.5,Home:0,End:1,Enter:fraction?0:1,' ':fraction?0:1}
+ if(!Object.hasOwn(values,e.key))return
+ e.preventDefault();e.stopPropagation()
+ adjustHeading(values[e.key],true)
+}
