@@ -43,7 +43,7 @@ function list(){
  const q=el('query').value.trim().toLowerCase(),sub=el('subject'),status=el('status').selectedIndex
  filtered=library.filter(x=>(!fav||record(x).star)&&(category==='全部'||x.cat===category)&&(!sub.selectedIndex||sub.value===x.sub)&&(!status||Boolean(record(x).done)===(status===2))&&[x.title,x.file,x.sub,x.cat,x.num,...x.body].join(' ').toLowerCase().includes(q))
  el('total').textContent=filtered.length
- el('list').innerHTML=filtered.map(x=>`<button class="item ${current===x?'active':''}" data-id="${x.id}"><b>${current===x?icon('sound'):x.num}</b><span>${esc(x.title)}<small>${esc(x.sub)}　·　${clock(x.d)}　${x.test}</small></span>${record(x).star?icon('star'):''}${record(x).done?icon('check'):''}</button>`).join('')||'<div class="empty">没有符合条件的讲座<button id="clear">查看全部</button></div>'
+ el('list').innerHTML=filtered.map(x=>`<button class="item ${current===x?'active':''}" data-id="${x.id}"><b>${current===x?icon(x.textOnly?'text':'sound'):x.num}</b><span>${esc(x.title)}<small>${esc(x.sub)}　·　${x.textOnly?'暂无音频':clock(x.d)}　${x.test}</small></span>${record(x).star?icon('star'):''}${record(x).done?icon('check'):''}</button>`).join('')||'<div class="empty">没有符合条件的讲座<button id="clear">查看全部</button></div>'
  const i=filtered.indexOf(current)
  el('prev').disabled=i<=0;el('next').disabled=!filtered.length||i===filtered.length-1
  el('favorites').classList.toggle('on',fav)
@@ -82,15 +82,15 @@ function render(){
  el('quizTab').innerHTML=icon('quiz')+'练习题'+(x.quiz.length?' ('+x.quiz.length+')':'')
  el('answers').hidden=!quiz||!x.quiz.length
  el('answers').textContent=answersOnly?'返回练习':'只看答案'
- el('hide').hidden=quiz;el('hide').innerHTML=icon('hide')+(state.hide?'显示原文':'隐藏原文')
+ el('hide').hidden=quiz||!!x.textOnly;el('hide').innerHTML=icon('hide')+(state.hide?'显示原文':'隐藏原文')
  el('content').style.setProperty('--font',state.size?state.size+'px':'')
  if(!quiz){
- el('content').innerHTML=state.hide?'<div class="empty">正在盲听，逐字稿已隐藏<button id="show">显示原文</button></div>':`<div class="intro">${icon('head')}${esc(x.intro)}</div>${x.note?'<small class="versionNote">'+esc(x.note)+'</small>':''}`+x.body.map((s,i)=>`<p class="paragraph"><small>${pad(i+1)}</small><span>${esc(s)}</span></p>`).join('')
+ el('content').innerHTML=state.hide&&!x.textOnly?'<div class="empty">正在盲听，逐字稿已隐藏<button id="show">显示原文</button></div>':`<div class="intro">${icon('head')}${esc(x.intro)}</div>${x.note?'<small class="versionNote">'+esc(x.note)+'</small>':''}`+x.body.map((s,i)=>`<p class="paragraph"><small>${pad(i+1)}</small><span>${esc(s)}</span></p>`).join('')
  }else{
  el('content').innerHTML=quizView(x,r)
  }
 }
-function draw(){
+function draw(){if(current.textOnly)return;
  const w=canvas.clientWidth,h=canvas.clientHeight
  if(!w)return
  const ratio=devicePixelRatio||1
@@ -105,7 +105,7 @@ function draw(){
  }
  ctx.fillStyle='#215bcb';ctx.fillRect(pos,0,2,h)
 }
-function tick(){slider.value=audio.currentTime;el('now').textContent=clock(audio.currentTime);draw()}
+function tick(){if(current.textOnly)return;slider.value=audio.currentTime;el('now').textContent=clock(audio.currentTime);draw()}
 function sync(){el('play').innerHTML=icon(audio.paused?'play':'pause');el('play').title=audio.paused?'播放':'暂停'}
 function load(x){
  audio.pause();answersOnly=false;current=x;state.last=x.id;save()
@@ -113,17 +113,24 @@ function load(x){
  $('[role=alert]').textContent=''
  $('h1').textContent=x.title
  el('meta').innerHTML=`<b>TALK ${x.num}</b>${esc([x.cat,x.sub,x.test].filter(Boolean).join('　/　'))}`
+ $('.player').classList.toggle('textOnly',!!x.textOnly)
+ el('noAudio').hidden=!x.textOnly
+ if(x.textOnly){
+   audio.removeAttribute('src')
+   audio.load()
+ }else{
  slider.max=x.d;el('length').textContent=clock(x.d)
  audio.src='audio/'+String(x.id).padStart(3,'0')+'.mp3'+(x.audioVersion&&location.protocol!=='file:'?'?v='+x.audioVersion:'')
  audio.playbackRate=parseFloat(el('rate').value)
+ }
  list();render();tick();sync()
  el('content').scrollTop=0
  $('.active')?.scrollIntoView({block:'nearest'})
 }
-function toggle(){if(audio.paused)audio.play().catch(e=>{if(e.name!=='AbortError')$('[role=alert]').textContent='无法播放，请检查 audio 文件夹是否完整。'});else audio.pause()}
-function seek(n){audio.currentTime=Math.max(0,Math.min(current.d,audio.currentTime+n))}
+function toggle(){if(current.textOnly)return;if(audio.paused)audio.play().catch(e=>{if(e.name!=='AbortError')$('[role=alert]').textContent='无法播放，请检查 audio 文件夹是否完整。'});else audio.pause()}
+function seek(n){if(current.textOnly)return;audio.currentTime=Math.max(0,Math.min(current.d,audio.currentTime+n))}
 function tab(m){answersOnly=false;mode=m;render();el('content').scrollTop=0}
-function hide(){state.hide=!state.hide;save();tab('text')}
+function hide(){if(current.textOnly)return;state.hide=!state.hide;save();tab('text')}
 el('list').onclick=e=>{
  if(e.target.id==='clear'){category='全部';fav=false;el('query').value='';el('status').selectedIndex=0;subjects();list();return}
  const b=e.target.closest('[data-id]')

@@ -121,3 +121,7 @@ h1,.paragraph,.choice{overflow-wrap:anywhere}
 .versionNote{display:block;margin-top:10px;font:13px/1.55 -apple-system,"PingFang SC",sans-serif}.bosilogo{object-fit:contain;max-height:43px}
 @media(max-width:480px){#meta{display:block;line-height:1.8;white-space:normal;text-wrap:balance}#meta b{display:block;width:fit-content;padding:0 6px;margin-bottom:2px}#meta{word-spacing:-.12em}}
 @media(max-width:380px){#meta b{display:none}}
+
+.player.textOnly :is(.timeline,#rate,#back,#play,#forward,#loop){display:none}
+.player.textOnly .controls{display:flex;justify-content:center;margin:0}
+#noAudio{color:var(--muted);font-size:14px;padding:0 8px}
