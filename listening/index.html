@@ -1258,10 +1258,35 @@ const ENV_HOME_ORIGIN = location.origin;
   #settingsPanel .voice-bar:has(#asrEngineSelect, #recLocalToggle, #recBiasToggle, #envCheckBtn),
   #envCheckBox { display: none !important; }
   #fullSimulatorLink { text-decoration: none; }
-  #lectureExtras { margin-top: 18px; }
-  #lectureExtras > summary { width: fit-content; padding: 6px 0; cursor: pointer; color: var(--ink-soft); font-size: .82rem; }
-  #lectureExtras > summary:hover { color: var(--ink); }
-  #lectureExtras[open] > summary { margin-bottom: 8px; }
+  .listening-nav { position: sticky; top: 10px; z-index: 40; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+  .listening-nav .mode-switch { position: static; margin-bottom: 0; }
+  .listening-actions { display: flex; gap: 8px; margin-left: auto; }
+  .listening-actions .nav-btn { color: var(--ink-soft); }
+  #lecLockedHint { font-size: 1.1rem; padding: 18px 12px; }
+  #gqLecHost { margin-top: 18px; }
+  #gqLecHost .gq-panel:not([open]) small { display: none; }
+  .listening-material-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+  .listening-material-head h2 { margin: 0; }
+  #listeningGuide { width: min(600px, calc(100% - 32px)); max-height: min(85vh, 660px); overflow: auto; padding: 24px; color: var(--ink); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); }
+  #listeningGuide::backdrop { background: rgba(21, 32, 58, .42); }
+  .listening-guide-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; border-bottom: 1px solid var(--border-soft); padding-bottom: 12px; }
+  .listening-guide-head h2 { margin: 0; font-size: 1.2rem; }
+  #listeningGuide ol { padding-left: 1.4em; margin: 16px 0; color: var(--ink-soft); font-size: .88rem; line-height: 1.7; }
+  #listeningGuide li + li { margin-top: 10px; }
+  #listeningGuide li::marker { color: var(--accent); font-weight: 700; }
+  #listeningGuide b { color: var(--ink); }
+  .listening-guide-note { background: var(--surface-2); padding: 12px 14px; border-radius: var(--radius-sm); color: var(--ink-soft); font-size: .8rem; line-height: 1.7; }
+  .listening-guide-note b { display: block; margin-bottom: 4px; }
+  @media (max-width: 1240px){
+    body { padding-bottom: 0; }
+    html { scroll-padding-bottom: 0; }
+  }
+  @media (max-width: 700px){
+    .listening-nav { position: static; gap: 8px; }
+    .listening-nav .mode-switch { justify-content: space-between; }
+    .listening-nav .mode-btn { padding: 8px 10px; }
+    #listeningGuide { padding: 18px; }
+  }
   @media (max-width: 600px){
     #lecCard .topic-body { display: grid; grid-template-columns: 52px minmax(0, 1fr); align-items: center; gap: 12px; }
     #lecCard .topic-icon-wrap { width: 52px; height: 52px; }
@@ -1389,6 +1414,7 @@ SOFTWARE.
     </div>
   </div>
 
+  <div class="listening-nav">
   <div class="mode-switch">
     <a class="mode-btn" id="fullSimulatorLink" href="./">← 完整模拟器</a>
     <button class="mode-btn is-active" id="modeSpeakingBtn" type="button" title="口语 Speaking">🗣️ 口语</button>
@@ -1400,6 +1426,32 @@ SOFTWARE.
     <button class="mode-btn" id="modeMistakesBtn" type="button" title="错题本">📓 错题本</button>
     <button class="mode-btn" id="modeMyBtn" type="button" title="我的素材:自己添加阅读文章 / 听力文本 / 口语文本,自动生成练习">🗂️ 我的素材</button>
   </div>
+    <div class="listening-actions">
+      <button class="nav-btn" id="qrSearchBtn" type="button" title="搜索听力讲座和我的素材（Ctrl/⌘+K 或 /）">🔍 搜索</button>
+      <button class="nav-btn" id="listeningGuideBtn" type="button" aria-haspopup="dialog">使用指南</button>
+    </div>
+  </div>
+  <dialog id="listeningGuide" aria-labelledby="listeningGuideTitle">
+    <form method="dialog" class="listening-guide-head">
+      <h2 id="listeningGuideTitle">听力使用指南</h2>
+      <button class="ghost-btn" type="submit" aria-label="关闭使用指南">关闭</button>
+    </form>
+    <ol>
+      <li><b>选择讲座</b> 通过「讲座列表」或顶部搜索选择要练习的话题，也可以用上一篇、下一篇切换。</li>
+      <li><b>先听讲座</b> 点击「播放讲座」，播放时可暂停或继续。开启「听完再答题」后，首次答题前题目会锁定为 🔒，听完自动解锁。再次点击该按钮可提前查看题目。</li>
+      <li><b>答题与复盘</b> 选完答案后点击「对答案」，查看得分、正误和讲座原文。「重置本题」可重新练习。</li>
+      <li><b>拓展练习</b> 在「我的素材」添加自己的讲座或听写文本，也可以智能导入文本材料。在练习区下方可使用 AI 生成新讲座。</li>
+    </ol>
+    <div class="listening-guide-note">
+      <b>朗读与 AI 设置</b> 在页面底部调整音色、语速并试听。AI 出题或补充答案需要自己的 DeepSeek Key（刷新后需重新填写）。内置题目可直接练习，进度会自动保存在当前浏览器。
+    </div>
+  </dialog>
+  <script>
+    document.getElementById('listeningGuideBtn').addEventListener('click', () => {
+      document.getElementById('listeningGuide').showModal();
+    });
+    document.getElementById('listeningGuide').addEventListener('keydown', event => event.stopPropagation());
+  </script>
 
   <div class="sub-tab-switch" id="speakingSubTabs">
     <button class="sub-tab-btn is-active" id="modeRepeatBtn" type="button">🗣️ Listen and Repeat</button>
@@ -1532,7 +1584,7 @@ SOFTWARE.
 
       <div class="lecture-transcript" id="lecTranscript" hidden></div>
 
-      <div class="lecture-locked-hint" id="lecLockedHint" hidden>🔒 请先完整听完讲座,答题区才会出现——跟真实考试一样。</div>
+      <div class="lecture-locked-hint" id="lecLockedHint" role="status" aria-label="听完讲座后解锁答题区" hidden>🔒</div>
       <div class="question-list" id="questionList"></div>
 
       <div class="action-row" id="lecActionRow">
@@ -1542,11 +1594,7 @@ SOFTWARE.
         <div class="score-readout" id="lecScoreReadout" hidden></div>
       </div>
     </div>
-    <details id="lectureExtras">
-      <summary>练习说明与 AI 出题</summary>
-      <div class="howto">🎧 先点<b>播放讲座</b>，再完成 4 道选择题。点<b>对答案</b>后查看讲座原文和正误。也可以在「我的素材」中添加自己的听力材料。</div>
-      <div class="gq-host" id="gqLecHost"></div>
-    </details>
+    <div class="gq-host" id="gqLecHost"></div>
   </div>
 
   <div id="modeWriting" hidden>
@@ -1963,7 +2011,10 @@ XXX</pre></div>
     <div id="myListWrap">
       <div class="howto">🗂️ 粘贴讲座原文和选择题，或添加听力文本来做听写练习。已有素材可在下方打开。</div>
       <div class="topic-card my-add-card">
-        <h2 style="margin-top:0;">添加素材</h2>
+        <div class="listening-material-head">
+          <h2>添加素材</h2>
+          <button class="ghost-btn" id="qrImportBtn" type="button">📥 智能导入</button>
+        </div>
         <div class="sub-tab-switch my-types" id="myTypes"></div>
         <div class="sub-tab-switch my-types" id="mySubMode" hidden></div>
         <input type="text" id="myTitle" class="my-title-input" data-ocr="one" placeholder="标题(可以不写,会取第一句的前几个词)" autocomplete="off">
@@ -2149,14 +2200,12 @@ XXX</pre></div>
 
 </div>
 
-<div class="quick-rail" id="quickRail" role="toolbar" aria-label="快捷入口">
-  <button class="qr-btn" id="qrSearchBtn" type="button" title="检索(Ctrl/⌘+K 或按 /)——搜写作讨论、邮件、拼词填空、阅读等所有题目里的关键词"><span class="qr-ico">🔍</span><span class="qr-txt">搜索</span></button>
+<div class="quick-rail" id="quickRail" role="toolbar" aria-label="快捷入口" hidden>
   <button class="qr-btn" id="qrVocabBtn" type="button" title="好词好句(先在页面上选中一句话再点,会自动填进去)"><span class="qr-ico">📚</span><span class="qr-txt">好词好句</span></button>
   <div class="qr-timer">
     <button class="qr-btn" id="qrTimerBtn" type="button" title="计时器——点一下就开始计时(用设好的正计时 / 倒计时),再点暂停;切页、刷新都不会断"><span class="qr-ico">⏱</span><span class="qr-txt">计时</span></button>
     <button class="qr-btn qr-cfg" id="qrTimerCfgBtn" type="button" title="计时器设置——正计时 / 倒计时、改时长" aria-label="计时器设置"><span class="qr-ico">⚙</span></button>
   </div>
-  <button class="qr-btn" id="qrImportBtn" type="button" title="智能导入——拖入文本文件或粘贴文字,自动认出题型和题材,变成题库里的题"><span class="qr-ico">📥</span><span class="qr-txt">智能导入</span></button>
   <button class="qr-btn qr-add" id="qrAddBtn" type="button" title="添加素材 / 题干(粘贴文本、给主题或让 AI 自由发挥)——会按你现在在看的页面打开对应的表单"><span class="qr-ico">➕</span><span class="qr-txt">添加</span></button>
 </div>
 <aside class="qt-panel" id="qtPanel" hidden>
