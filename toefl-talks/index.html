@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>博思托福 · 真题talk合集</title>
+<link rel="stylesheet" href="style.css">
+<header><div class="bar"><button id="menu" aria-label="打开讲座库">☰</button><b id="brand"></b><strong>博思托福</strong><span class="divider"></span>真题talk合集<div class="space"></div><small id="count"></small><progress id="meter"></progress><button id="keys" title="快捷键">快捷键</button></div></header>
+<main>
+<aside><section><div class="row"><h2>真题talk合集 <small id="total"></small></h2><button id="favorites">收藏</button></div>
+<label id="search"><input id="query" placeholder="搜索讲座、学科或真题编号" type="search"></label>
+<nav id="cats"></nav>
+<div class="row filters"><select id="subject" aria-label="学科"></select><select id="status" aria-label="练习状态"><option>全部状态</option><option>未完成</option><option>已完成</option></select></div></section>
+<div id="list"></div></aside>
+<article><section id="top">
+<div class="row"><div id="meta"></div><div class="space"></div><button id="star" title="收藏讲座"></button><button id="done">标记完成</button></div>
+<h1></h1>
+<div class="player">
+<div class="row timeline"><time id="now">00:00</time><div id="wave"><canvas></canvas><input type="range" min="0" step=".05" value="0" aria-label="播放进度"></div><time id="length"></time></div>
+<div class="controls"><select id="rate" aria-label="播放倍速"><option>0.5×</option><option>0.75×</option><option>0.9×</option><option selected>1.0×</option><option>1.1×</option><option>1.25×</option><option>1.5×</option><option>2.0×</option></select>
+<div class="row transport"><button id="prev" title="上一篇"></button><button id="back" title="后退 5 秒"></button><button id="play" title="播放"></button><button id="forward" title="前进 5 秒"></button><button id="next" title="下一篇"></button></div>
+<button id="loop" title="单篇循环"></button></div></div>
+<audio></audio><div role="alert"></div>
+</section>
+<div class="tabs row"><button id="textTab">逐字稿</button><button id="quizTab">练习题</button><div class="space"></div><button id="size">Aa</button><button id="hide">隐藏原文</button></div>
+<div id="content"></div></article>
+</main>
+<dialog><h2>播放快捷键</h2><p>空格　　播放 / 暂停</p><p>←　→　 后退 / 前进 5 秒</p><p>H　　　 显示 / 隐藏逐字稿</p><form method="dialog"><button>关闭</button></form></dialog>
+<script src="library.js"></script><script src="app.js"></script></html>
