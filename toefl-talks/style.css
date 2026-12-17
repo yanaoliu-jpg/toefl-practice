@@ -117,3 +117,7 @@ h1,.paragraph,.choice{overflow-wrap:anywhere}
 .keyRow b{color:var(--blue);font:600 16px system-ui}
 .keyRow span{flex:1}
 @media(max-width:400px){.quizInfo{font-size:13px}#answers{padding-inline:0}.keyRow{gap:9px}}
+.bosilogo{width:118px;height:auto;flex:none}@media(max-width:800px){.bosilogo{width:90px}}@media(max-width:380px){.bosilogo{width:72px}.divider{display:none}}
+.versionNote{display:block;margin-top:10px;font:13px/1.55 -apple-system,"PingFang SC",sans-serif}.bosilogo{object-fit:contain;max-height:43px}
+@media(max-width:480px){#meta{display:block;line-height:1.8;white-space:normal;text-wrap:balance}#meta b{display:block;width:fit-content;padding:0 6px;margin-bottom:2px}#meta{word-spacing:-.12em}}
+@media(max-width:380px){#meta b{display:none}}

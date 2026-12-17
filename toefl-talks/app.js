@@ -17,13 +17,21 @@ const paths={
  quiz:'M5 3h14v18H5zM9 8h6m-6 4h6m-6 4h3'
 }
 function icon(k){return `<svg aria-hidden="true" class="${k}" viewBox="0 0 24 24" fill="${['prev','next','play','pause'].includes(k)?'currentColor':'none'}" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[k]}"/></svg>`}
-for(const [id,k] of Object.entries({brand:'head',keys:'keys',search:'search',favorites:'star',star:'star',prev:'prev',next:'next',play:'play',back:'back',forward:'forward',loop:'loop',textTab:'text',hide:'hide'}))el(id).insertAdjacentHTML('afterbegin',icon(k))
+for(const [id,k] of Object.entries({keys:'keys',search:'search',favorites:'star',star:'star',prev:'prev',next:'next',play:'play',back:'back',forward:'forward',loop:'loop',textTab:'text',hide:'hide'}))el(id).insertAdjacentHTML('afterbegin',icon(k))
 const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;')
 const pad=n=>String(n).padStart(2,'0'),clock=t=>pad(Math.floor(t/60))+':'+pad(Math.floor(t%60))
 let state={records:{}}
 try{state=JSON.parse(localStorage.talkV1)||state}catch{}
 let current=library.find(x=>x.id===state.last)||library[0], category='全部',fav=false,mode='text',filtered=[]
-const record=x=>state.records[x.id]??={answers:{}}
+const record=x=>state.records[x.id]??={answers:{},quizVersion:x.quizVersion}
+// A different quiz used to be attached to the fish recording.
+for(const x of library){
+ const r=state.records[x.id]
+ if(!x.quizVersion||!r||r.quizVersion===x.quizVersion)continue
+ if(Object.keys(r.answers||{}).length)r.previousAnswers={...r.answers}
+ r.answers={}
+ r.quizVersion=x.quizVersion
+}
 function save(){try{localStorage.talkV1=JSON.stringify(state)}catch{$('[role=alert]').textContent='浏览器未允许保存进度'}}
 library.forEach((x,i)=>{x.num=String(i+1).padStart(3,'0');x.test=x.file.match(/真题[\d&]+/)?.[0]||''})
 function subjects(){
@@ -77,7 +85,7 @@ function render(){
  el('hide').hidden=quiz;el('hide').innerHTML=icon('hide')+(state.hide?'显示原文':'隐藏原文')
  el('content').style.setProperty('--font',state.size?state.size+'px':'')
  if(!quiz){
- el('content').innerHTML=state.hide?'<div class="empty">正在盲听，逐字稿已隐藏<button id="show">显示原文</button></div>':`<div class="intro">${icon('head')}${esc(x.intro)}</div>`+x.body.map((s,i)=>`<p class="paragraph"><small>${pad(i+1)}</small><span>${esc(s)}</span></p>`).join('')
+ el('content').innerHTML=state.hide?'<div class="empty">正在盲听，逐字稿已隐藏<button id="show">显示原文</button></div>':`<div class="intro">${icon('head')}${esc(x.intro)}</div>${x.note?'<small class="versionNote">'+esc(x.note)+'</small>':''}`+x.body.map((s,i)=>`<p class="paragraph"><small>${pad(i+1)}</small><span>${esc(s)}</span></p>`).join('')
  }else{
  el('content').innerHTML=quizView(x,r)
  }
@@ -106,7 +114,7 @@ function load(x){
  $('h1').textContent=x.title
  el('meta').innerHTML=`<b>TALK ${x.num}</b>${esc([x.cat,x.sub,x.test].filter(Boolean).join('　/　'))}`
  slider.max=x.d;el('length').textContent=clock(x.d)
- audio.src='audio/'+String(x.id).padStart(3,'0')+'.mp3'
+ audio.src='audio/'+String(x.id).padStart(3,'0')+'.mp3'+(x.audioVersion&&location.protocol!=='file:'?'?v='+x.audioVersion:'')
  audio.playbackRate=parseFloat(el('rate').value)
  list();render();tick();sync()
  el('content').scrollTop=0
