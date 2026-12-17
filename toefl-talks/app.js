@@ -33,7 +33,7 @@ for(const x of library){
  r.quizVersion=x.quizVersion
 }
 function save(){try{localStorage.talkV1=JSON.stringify(state)}catch{$('[role=alert]').textContent='浏览器未允许保存进度'}}
-library.forEach((x,i)=>{x.num=String(i+1).padStart(3,'0');x.test=x.file.match(/真题[\d&]+/)?.[0]||''})
+library.forEach((x,i)=>{x.num=String(x.number??i+1).padStart(3,'0');x.test=x.file.match(/真题[\d&]+/)?.[0]||''})
 function subjects(){
  el('cats').innerHTML=['全部','人文','社科','自然科学'].map(c=>`<button class="${category===c?'on':''}">${c}</button>`).join('')
  const subs=library.filter(x=>category==='全部'||x.cat===category).map(x=>x.sub)
