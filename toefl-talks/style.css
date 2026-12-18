@@ -176,3 +176,24 @@ article{container-type:inline-size}
 #heading{position:relative;flex:none}
 #split:focus-visible{outline:none}
 #split:focus-visible::before{outline:2px solid var(--blue);outline-offset:3px}
+
+.papers{margin-top:10px}
+.papers select,.papers button{border:1px solid var(--line);min-height:34px;color:#465672}
+.papers select{flex:1;width:0}
+.papers button{justify-content:center;padding-inline:13px}
+.papers select.on,.papers button[aria-pressed=true]{color:var(--blue);border-color:#a9c6f5;background:var(--tint);font-weight:600}
+.fresh{display:inline-block;white-space:nowrap;padding:1px 5px;border-radius:4px;font:600 11px/1.45 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#e4efff;color:#174fae;vertical-align:middle}
+.item .fresh{margin-left:7px}
+.active .fresh{background:#d7e7ff}
+.item span{min-width:0;overflow-wrap:anywhere}
+@media(max-width:800px){.papers select,.papers button{min-height:38px}}
+.papers{margin-bottom:10px}
+#star,#done{flex:none}
+#meta{min-width:0}
+@media(max-width:480px){
+ #meta .fresh{order:-1}
+ #meta b{order:-2}
+ #meta .details{flex-basis:100%;word-spacing:normal}
+ #heading>.row{gap:3px}
+ #star{padding-inline:5px}
+}

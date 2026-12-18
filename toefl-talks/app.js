@@ -33,7 +33,94 @@ for(const x of library){
  r.quizVersion=x.quizVersion
 }
 function save(){try{localStorage.talkV1=JSON.stringify(state)}catch{$('[role=alert]').textContent='浏览器未允许保存进度'}}
-library.forEach((x,i)=>{x.num=String(x.number??i+1).padStart(3,'0');x.test=x.file.match(/真题[\d&]+/)?.[0]||''})
+// Display numbers in source order. Shared recordings may belong to several papers.
+const papers={"1": [115, 61, 136, 101],
+ "2": [115, 87, 58, 23],
+ "3": [137, 115],
+ "4": [165, 73, 7, 110],
+ "5": [20, 75, 140, 141],
+ "6": [50, 75, 74, 125],
+ "7": [83, 73, 30, 14],
+ "8": [71, 82, 57, 62],
+ "9": [97, 126, 132, 16],
+ "10": [96, 144, 70, 133],
+ "11": [147, 12, 89, 103],
+ "12": [46, 21, 142, 103],
+ "13": [99, 26, 108, 65],
+ "14": [13, 1, 64, 56],
+ "15": [49, 143, 63, 45],
+ "16": [134, 47, 66, 148],
+ "17": [138, 117, 106, 123],
+ "18": [145, 27, 19, 149],
+ "19": [29, 28, 112, 145],
+ "20": [31, 2, 102, 17],
+ "21": [150, 25, 88, 118],
+ "22": [3, 111, 48, 86],
+ "23": [18, 151, 127, 24],
+ "24": [32, 100, 121, 128],
+ "25": [152, 90, 153, 129],
+ "26": [33, 55, 85, 166],
+ "27": [34, 124, 35, 36],
+ "28": [119, 116, 120, 4],
+ "29": [5, 6, 139, 154],
+ "30": [130, 91, 76, 109],
+ "31": [92, 77, 155, 68],
+ "32": [37, 15, 51, 156],
+ "33": [78, 107, 157, 93],
+ "34": [158, 94, 95, 38],
+ "35": [131, 39, 146, 104],
+ "36": [72, 59, 60, 56],
+ "37": [57, 26, 22, 129],
+ "38": [113, 160, 159, 40],
+ "39": [114, 116, 52, 161],
+ "40": [162, 67, 53, 54],
+ "41": [98, 122, 77, 8],
+ "42": [41, 80, 163, 9],
+ "43": [164, 81, 84, 42],
+ "44": [43, 44, 10, 11],
+ "45": [14, 33, 69, 105],
+ "46": [167, 168, 169, 170],
+ "47": [171, 172, 173, 174],
+ "48": [175, 176, 177, 178],
+ "49": [179, 180, 181, 182],
+ "50": [183, 184, 185, 186],
+ "51": [187, 188, 189, 190],
+ "52": [191, 192, 193, 194],
+ "53": [195, 196, 197, 198]}
+let recentOnly=false
+const paperSelect=el('paper')
+for(const n of Object.keys(papers).reverse()){
+ paperSelect.add(new Option('真题第 '+n+' 套',n))
+}
+paperSelect.add(new Option('未归套','0'))
+papers[0]=[135]
+library.forEach((x,i)=>{
+ x.num=String(x.number??i+1).padStart(3,'0')
+ x.sets=Object.keys(papers).map(Number).filter(n=>n&&papers[n].includes(x.number))
+ x.test=x.sets.length?'真题'+x.sets.join('、'):'未归套'
+ x.isNew=x.number>=167&&x.number<=198
+})
+const badge=x=>x.isNew?'<em class="fresh">新增</em>':''
+paperSelect.onchange=()=>{
+ recentOnly=false
+ list()
+ el('list').scrollTop=0
+}
+el('recent').onclick=()=>{
+ recentOnly=!recentOnly
+ paperSelect.value=''
+ list()
+ el('list').scrollTop=0
+}
+// Shared links open the matching list and its first talk.
+const entry=new URLSearchParams(location.search)
+if(Object.hasOwn(papers,entry.get('paper'))){
+ paperSelect.value=entry.get('paper')
+ current=library.find(x=>x.number===papers[paperSelect.value][0])||current
+}else if(entry.get('new')==='1'){
+ recentOnly=true
+ current=library.find(x=>x.isNew)||current
+}
 function subjects(){
  el('cats').innerHTML=['全部','人文','社科','自然科学'].map(c=>`<button class="${category===c?'on':''}">${c}</button>`).join('')
  const subs=library.filter(x=>category==='全部'||x.cat===category).map(x=>x.sub)
@@ -41,9 +128,14 @@ function subjects(){
 }
 function list(){
  const q=el('query').value.trim().toLowerCase(),sub=el('subject'),status=el('status').selectedIndex
- filtered=library.filter(x=>(!fav||record(x).star)&&(category==='全部'||x.cat===category)&&(!sub.selectedIndex||sub.value===x.sub)&&(!status||Boolean(record(x).done)===(status===2))&&[x.title,x.file,x.sub,x.cat,x.num,...x.body].join(' ').toLowerCase().includes(q))
+ const paper=el('paper').value, members=papers[paper]
+ const exact=q.match(/^真题\s*0*(\d+)$/)
+ filtered=library.filter(x=>(!members||members.includes(x.number))&&(!recentOnly||x.isNew)&&(!fav||record(x).star)&&(category==='全部'||x.cat===category)&&(!sub.selectedIndex||sub.value===x.sub)&&(!status||Boolean(record(x).done)===(status===2))&&(exact?x.sets.includes(+exact[1]):[x.title,x.file,x.sub,x.cat,x.num,...x.body].join(' ').toLowerCase().includes(q)))
+ if(members)filtered.sort((a,b)=>members.indexOf(a.number)-members.indexOf(b.number))
+ el('recent').setAttribute('aria-pressed',String(recentOnly))
+ el('paper').classList.toggle('on',!!paper)
  el('total').textContent=filtered.length
- el('list').innerHTML=filtered.map(x=>`<button class="item ${current===x?'active':''}" data-id="${x.id}"><b>${current===x?icon(x.textOnly?'text':'sound'):x.num}</b><span>${esc(x.title)}<small>${esc(x.sub)}　·　${x.textOnly?'暂无音频':clock(x.d)}　${x.test}</small></span>${record(x).star?icon('star'):''}${record(x).done?icon('check'):''}</button>`).join('')||'<div class="empty">没有符合条件的讲座<button id="clear">查看全部</button></div>'
+ el('list').innerHTML=filtered.map(x=>`<button class="item ${current===x?'active':''}" data-id="${x.id}"><b>${current===x?icon(x.textOnly?'text':'sound'):x.num}</b><span>${esc(x.title)}<small>${esc(x.sub)}　·　${x.textOnly?'暂无音频':clock(x.d)}　${x.test}${badge(x)}</small></span>${record(x).star?icon('star'):''}${record(x).done?icon('check'):''}</button>`).join('')||'<div class="empty">没有符合条件的讲座<button id="clear">查看全部</button></div>'
  const i=filtered.indexOf(current)
  el('prev').disabled=i<=0;el('next').disabled=!filtered.length||i===filtered.length-1
  el('favorites').classList.toggle('on',fav)
@@ -85,7 +177,7 @@ function render(){
  el('hide').hidden=quiz||!!x.textOnly;el('hide').innerHTML=icon('hide')+(state.hide?'显示原文':'隐藏原文')
  el('content').style.setProperty('--font',state.size?state.size+'px':'')
  if(!quiz){
- el('content').innerHTML=state.hide&&!x.textOnly?'<div class="empty">正在盲听，逐字稿已隐藏<button id="show">显示原文</button></div>':`<div class="intro">${icon('head')}${esc(x.intro)}</div>${x.note?'<small class="versionNote">'+esc(x.note)+'</small>':''}`+x.body.map((s,i)=>`<p class="paragraph"><small>${pad(i+1)}</small><span>${esc(s)}</span></p>`).join('')
+ el('content').innerHTML=state.hide&&!x.textOnly?'<div class="empty">正在盲听，逐字稿已隐藏<button id="show">显示原文</button></div>':`${x.intro?'<div class="intro">'+icon('head')+esc(x.intro)+'</div>':''}${x.note?'<small class="versionNote">'+esc(x.note)+'</small>':''}`+x.body.map((s,i)=>`<p class="paragraph"><small>${pad(i+1)}</small><span>${esc(s)}</span></p>`).join('')
  }else{
  el('content').innerHTML=quizView(x,r)
  }
@@ -112,7 +204,7 @@ function load(x){
  $('main').classList.remove('open')
  $('[role=alert]').textContent=''
  $('h1').textContent=x.title
- el('meta').innerHTML=`<b>TALK ${x.num}</b>${esc([x.cat,x.sub,x.test].filter(Boolean).join('　/　'))}`
+ el('meta').innerHTML=`<b>TALK ${x.num}</b><span class="details">${esc([x.cat,x.sub,x.test].filter(Boolean).join('　/　'))}</span>${badge(x)}`
  $('.player').classList.toggle('textOnly',!!x.textOnly)
  el('noAudio').hidden=!x.textOnly
  if(x.textOnly){
@@ -132,7 +224,7 @@ function seek(n){if(current.textOnly)return;audio.currentTime=Math.max(0,Math.mi
 function tab(m){answersOnly=false;mode=m;render();el('content').scrollTop=0}
 function hide(){if(current.textOnly)return;state.hide=!state.hide;save();tab('text')}
 el('list').onclick=e=>{
- if(e.target.id==='clear'){category='全部';fav=false;el('query').value='';el('status').selectedIndex=0;subjects();list();return}
+ if(e.target.id==='clear'){category='全部';fav=false;recentOnly=false;el('paper').value='';el('query').value='';el('status').selectedIndex=0;subjects();list();return}
  const b=e.target.closest('[data-id]')
  if(b){if(+b.dataset.id===current.id)$('main').classList.remove('open');else load(library.find(x=>x.id===+b.dataset.id))}
 }
