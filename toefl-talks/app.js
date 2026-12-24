@@ -1,3 +1,35 @@
+const form=document.querySelector('#access'), pass=form.querySelector('input')
+const feedback=form.querySelector('#feedback'), submit=form.querySelector('button')
+const decode=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0))
+const dots=form.querySelector('.secret span')
+function mask(){dots.textContent='•'.repeat(Math.min(pass.value.length,24))}
+pass.oninput=()=>{mask();feedback.textContent=''}
+pass.onchange=mask
+mask()
+form.onsubmit=async event=>{
+ event.preventDefault()
+ if(submit.disabled)return
+ submit.disabled=true
+ feedback.textContent='正在验证…'
+ try{
+  const key=await crypto.subtle.importKey('raw',new TextEncoder().encode(pass.value),'PBKDF2',false,['deriveKey'])
+  const aes=await crypto.subtle.deriveKey({name:'PBKDF2',salt:decode(pack.salt),iterations:600000,hash:'SHA-256'},key,{name:'AES-GCM',length:256},false,['decrypt'])
+  const data=await crypto.subtle.decrypt({name:'AES-GCM',iv:decode(pack.iv)},aes,decode(pack.data))
+  const library=JSON.parse(new TextDecoder().decode(data))
+  pass.value='';mask()
+  form.remove()
+  document.body.classList.remove('locked')
+  startPractice(library)
+ }catch(error){
+  feedback.textContent=error.name==='OperationError'?'密码不正确，请重新输入':'加载失败，请刷新页面后重试'
+  pass.value='';mask()
+  submit.disabled=false
+  pass.focus()
+ }
+}
+window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()})
+
+function startPractice(library){
 const $=s=>document.querySelector(s), el=id=>$('#'+id)
 const audio=$('audio'), slider=$('#wave input'), canvas=$('canvas')
 const paths={
@@ -86,7 +118,8 @@ const papers={"1": [115, 61, 136, 101],
  "50": [183, 184, 185, 186],
  "51": [187, 188, 189, 190],
  "52": [191, 192, 193, 194],
- "53": [195, 196, 197, 198]}
+ "53": [195, 196, 197, 198],
+ "54": [199, 200, 201, 202]}
 let recentOnly=false
 const paperSelect=el('paper')
 for(const n of Object.keys(papers).reverse()){
@@ -98,7 +131,7 @@ library.forEach((x,i)=>{
  x.num=String(x.number??i+1).padStart(3,'0')
  x.sets=Object.keys(papers).map(Number).filter(n=>n&&papers[n].includes(x.number))
  x.test=x.sets.length?'真题'+x.sets.join('、'):'未归套'
- x.isNew=x.number>=167&&x.number<=198
+ x.isNew=x.number>=167&&x.number<=202
 })
 const badge=x=>x.isNew?'<em class="fresh">新增</em>':''
 paperSelect.onchange=()=>{
@@ -323,4 +356,6 @@ split.onkeydown=e=>{
  if(!Object.hasOwn(values,e.key))return
  e.preventDefault();e.stopPropagation()
  adjustHeading(values[e.key],true)
+}
+
 }
