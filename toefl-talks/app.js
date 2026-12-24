@@ -6,9 +6,19 @@ function mask(){dots.textContent='•'.repeat(Math.min(pass.value.length,24))}
 pass.oninput=()=>{mask();feedback.textContent=''}
 pass.onchange=mask
 mask()
+const reveal=form.querySelector('#reveal')
+function showPassword(visible){
+ reveal.checked=visible
+ pass.type=visible?'text':'password'
+ dots.hidden=visible
+ mask()
+}
+reveal.onchange=()=>showPassword(reveal.checked)
+showPassword(false)
 form.onsubmit=async event=>{
  event.preventDefault()
  if(submit.disabled)return
+ showPassword(false)
  submit.disabled=true
  feedback.textContent='正在验证…'
  try{
@@ -119,7 +129,9 @@ const papers={"1": [115, 61, 136, 101],
  "51": [187, 188, 189, 190],
  "52": [191, 192, 193, 194],
  "53": [195, 196, 197, 198],
- "54": [199, 200, 201, 202]}
+ "54": [199, 200, 201, 202],
+ "55": [203, 204, 205, 206],
+ "56": [207, 208, 209, 210]}
 let recentOnly=false
 const paperSelect=el('paper')
 for(const n of Object.keys(papers).reverse()){
@@ -131,7 +143,7 @@ library.forEach((x,i)=>{
  x.num=String(x.number??i+1).padStart(3,'0')
  x.sets=Object.keys(papers).map(Number).filter(n=>n&&papers[n].includes(x.number))
  x.test=x.sets.length?'真题'+x.sets.join('、'):'未归套'
- x.isNew=x.number>=167&&x.number<=202
+ x.isNew=x.number>=167&&x.number<=210
 })
 const badge=x=>x.isNew?'<em class="fresh">新增</em>':''
 paperSelect.onchange=()=>{

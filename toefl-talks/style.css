@@ -213,5 +213,10 @@ body.locked{display:grid;place-items:center;min-height:100dvh;overflow:auto;padd
 #access button:hover{background:#184ba9}
 #access button:disabled{opacity:.65}
 .secret{position:relative}
-#access .secret input{color:transparent;-webkit-text-fill-color:transparent;caret-color:var(--ink)}
+#access .secret input[type=password]{color:transparent;-webkit-text-fill-color:transparent;caret-color:var(--ink)}
 .secret span{position:absolute;inset:0 12px;overflow:hidden;pointer-events:none;line-height:46px;letter-spacing:3px;font:16px/46px -apple-system,sans-serif;white-space:nowrap}
+
+#access .reveal{display:flex;align-items:center;gap:8px;margin:6px 0 0;min-height:36px;font-weight:400;cursor:pointer;width:fit-content}
+#access #reveal{width:16px;height:16px;margin:0;padding:0;accent-color:var(--blue);cursor:pointer}
+#access #pass[type=text]{letter-spacing:1px}
+#feedback:empty{min-height:12px}
