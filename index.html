@@ -1708,7 +1708,7 @@ XXX</pre></div>
   <div id="modeReading" hidden>
     <div class="sub-tab-switch">
       <button class="sub-tab-btn is-active" id="rSubComprehensionBtn" type="button">📖 阅读理解 (8)</button>
-      <button class="sub-tab-btn" id="rSubFillblankBtn" type="button">✏️ 拼词填空 (241)</button>
+      <a class="sub-tab-btn" id="rSubFillblankBtn" href="./fillblank/" style="text-decoration:none">✏️ 拼词填空 (241)</a>
     </div>
 
   <div id="rSubComprehension">
@@ -16660,7 +16660,7 @@ function setReadingSubMode(sub){
   else renderFbOverallProgress();
 }
 els.rSubComprehensionBtn.addEventListener('click', ()=>setReadingSubMode('comprehension'));
-els.rSubFillblankBtn.addEventListener('click', ()=>setReadingSubMode('fillblank'));
+
 
 /* ================= 本机识别:提示条 + 设置里那一行(状态和判断都在 REC-ENGINE 块里,这里只管画) ================= */
 const REC_BANNER_TEXT = {
